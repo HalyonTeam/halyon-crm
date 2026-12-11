@@ -1,0 +1,69 @@
+# Revisión automática del CRM en cada push o PR que toque crm/.
+# No usa ninguna clave: no toca bases, WhatsApp ni producción.
+# - App: tipos, lint, compilación y pruebas.
+# - API: sintaxis, lint y pruebas que no necesitan la base de desarrollo,
+#   más las garantías de la base (aislamiento entre empresas, turnos sin
+#   superponer, tope de IA, bandeja de trabajos, permisos) sobre un Postgres
+#   descartable en memoria con todas las migraciones (test-base/).
+# La suite completa de la API (contra la base de desarrollo y el emulador de
+# login) se corre en la compu: pnpm --dir crm/api test.
+name: CRM
+
+on:
+  push:
+    paths: ['crm/**', '.github/workflows/crm.yml']
+  pull_request:
+    paths: ['crm/**', '.github/workflows/crm.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  app:
+    name: App (tipos, lint, compilación y pruebas)
+    runs-on: ubuntu-latest
+    # Las pruebas corren en la hora de Argentina (como el CRM) y con una configuración
+    # de Firebase de mentira (proyecto "demo-", no es una clave): sin ella, los módulos
+    # que arman el login cortan al importarse.
+    env:
+      TZ: America/Argentina/Buenos_Aires
+      VITE_FIREBASE_PROJECT_ID: demo-halyon
+      VITE_FIREBASE_API_KEY: demo-clave-de-prueba
+      VITE_FIREBASE_AUTH_DOMAIN: demo-halyon.firebaseapp.com
+    defaults:
+      run:
+        working-directory: crm/app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: crm/app/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm test
+
+  api:
+    name: API (sintaxis, lint, pruebas y garantías de la base)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: crm/api
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: crm/api/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: node --check ../db/backup/diario.mjs && node --check ../db/backup/programador.mjs
+      - run: pnpm test:ci

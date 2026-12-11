@@ -1,0 +1,38 @@
+{
+  "name": "halyon-crm-api",
+  "version": "1.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch src/server.js",
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "check": "node --check src/server.js",
+    "test": "node scripts/run-tests.mjs",
+    "audit-queries": "node scripts/audit-queries.mjs",
+    "lint": "eslint .",
+    "build": "node --check src/server.js && eslint .",
+    "test:ci": "node --test \"test-base/*.test.mjs\" test/smtp-cache.test.mjs test/casilla-errores.test.mjs test/casilla-caida.test.mjs test/consultas.test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.133.0",
+    "@supabase/supabase-js": "^2.117.1",
+    "date-holidays": "^3.37.0",
+    "firebase-admin": "^14.5.1",
+    "google-auth-library": "^11.1.0",
+    "imapflow": "^2.12.2",
+    "nodemailer": "^10.6.4",
+    "web-push": "^3.6.7",
+    "ws": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.8",
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^17.12.0"
+  }
+}

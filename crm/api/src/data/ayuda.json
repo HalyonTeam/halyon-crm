@@ -1,0 +1,1604 @@
+[
+ {
+  "titulo": "Lo básico para todos",
+  "descripcion": "Lo que sirve para cualquier negocio, sea de turnos, clases, ventas, inmobiliaria o restaurante.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "general",
+   "lo básico",
+   "cómo empiezo",
+   "por dónde empiezo",
+   "índice",
+   "ayuda"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/hoy",
+  "link": "/general",
+  "texto": "Esto vale para todos los negocios. Lo propio de cada rubro (turnos, clases, ventas, inmobiliarias y restaurantes) está en Por rubro.\n\n## Empezar\n\n- Qué es Halyon\n- Crear tu cuenta\n- Primer ingreso\n- Conectar WhatsApp\n- Instalar la app en el celular y activar los avisos\n- Conectar Google Calendar y la casilla de mail\n- Entrar, contraseña y verificación en dos pasos\n\n## Uso diario\n\n- Hoy, Chats, Contactos, Agenda y Tareas\n- Pipo, el copiloto y cuánta IA te queda\n- Tu plan y pagos: elegir y pagar un plan, cambiarlo, canales extra, facturas y la baja\n\n## El agente\n\n- Prender el agente en un número\n- Pasar la charla a una persona\n- Plantillas de WhatsApp y la ventana de 24 horas\n- Laboratorio de Pipo\n- Días para reuniones: en qué días y horas el agente ofrece reuniones\n\n## Equipo y permisos\n\n- Sumar al equipo y elegir qué ve cada uno\n\n## Problemas frecuentes\n\n- No puedo conectar el número de WhatsApp\n- El WhatsApp aparece desconectado\n- El agente no responde\n- No me llegan los avisos al celular\n- No puedo mandar un mensaje porque pasaron 24 horas\n- La plantilla fue rechazada\n- Una persona del equipo no ve algo\n- Pipo dice que la IA está apagada o que se terminó el cupo\n- No puedo conectar Google Calendar\n- No puedo entrar\n\nY el Glosario, con las palabras de Halyon explicadas en una línea.\n\nSi no encuentras lo que buscas, escríbenos a {{soporte}}."
+ },
+ {
+  "titulo": "Qué es Halyon",
+  "descripcion": "Para qué sirve Halyon, cómo se adapta a tu negocio y qué hay en cada parte del menú.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "qué es",
+   "para qué sirve",
+   "cómo funciona",
+   "menú",
+   "secciones",
+   "rubros",
+   "halyon",
+   "crm"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/hoy",
+  "link": "/general/empezar/que-es",
+  "texto": "Es el lugar donde tu negocio junta las charlas con los clientes, los contactos, la agenda y las tareas. Los mensajes de WhatsApp, Instagram y Facebook entran a un solo lugar, un agente puede responder por ti en WhatsApp y Pipo, el copiloto, te ayuda a ponerte al día y a responder.\n\n## Se adapta a tu negocio\n\nCuando creas tu cuenta, Halyon se arma para tu rubro:\n- Ventas: un Embudo para seguir cada oportunidad hasta cerrarla, y Productos para mandar por WhatsApp.\n- Turnos: una agenda de turnos, tu página para que te saquen turno solos, recordatorios, fidelización y gift cards. Puede ser de turnos de a uno, clases con cupo o reserva de mesas.\n- Inmobiliaria: la cartera de propiedades y las consultas de quienes buscan.\n\nPor eso algunas palabras cambian: donde un negocio de ventas ve \"Contactos\" y \"Oportunidades\", una inmobiliaria ve \"Clientes\" y \"Consultas\".\n\n## El menú\n\n- Hoy: qué hay que hacer hoy.\n- Chats: WhatsApp, Instagram y Facebook.\n- Correo: tu casilla de mail.\n- Embudo (ventas), Turnos, Clases o Reservas (turnos), según tu negocio.\n- Contactos (o Clientes).\n- Agenda y Tareas.\n- Para quien administra: Proyectos o Propiedades, Productos, Reportes y Configuración.\n\nEn el celular, abajo están las secciones principales y el resto en Más.\n\nCada persona ve lo que su rol le permite. Mira Sumar al equipo y elegir qué ve cada uno.\n\n## Arriba\n\n- Buscar (en la compu, también con ⌘K o Ctrl K): por nombre, teléfono, mail o negocio.\n- La campanita: los avisos (charlas sin leer, tareas vencidas, lo que necesita ayuda).\n- Tu menú: tus empresas, Mi cuenta, Configuración, Apariencia (claro u oscuro), Pedir ayuda por mail y Salir.\n\n## Para seguir\n\n- Crear tu cuenta\n- Primer ingreso\n- Conectar WhatsApp\n- Instalar la app en el celular y activar los avisos"
+ },
+ {
+  "titulo": "Crear tu cuenta",
+  "descripcion": "Cómo registrar tu negocio en Halyon, qué te preguntamos y cómo funciona la beta.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "crear mi cuenta",
+   "registrarme",
+   "registro",
+   "alta",
+   "probar gratis",
+   "probá gratis",
+   "prueba gratis",
+   "días de prueba",
+   "cuántos días de prueba tengo",
+   "prueba de 14 días",
+   "cuánto dura la prueba",
+   "gratis",
+   "sin tarjeta",
+   "seguir con google",
+   "seguir con mi mail",
+   "código de 6 números",
+   "código del mail",
+   "no me llegó el código",
+   "mandame otro código",
+   "mail temporal",
+   "contanos de vos",
+   "tu negocio",
+   "cómo trabajás",
+   "dónde estás",
+   "dirección de mi página",
+   "cambiar la dirección",
+   "beta",
+   "lugares de la beta",
+   "se completaron los lugares de la beta",
+   "cuándo termina la beta",
+   "qué pasa cuando termina la beta",
+   "beneficio de la beta",
+   "plan gratis",
+   "mi plan",
+   "elegir un plan"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/registro",
+  "link": "/general/empezar/crear-tu-cuenta",
+  "texto": "Si tu negocio todavía no usa Halyon, creas la cuenta tú mismo en unos minutos. Si te invitaron a una empresa que ya lo usa, no hace falta: entra con el mail de la invitación (mira Primer ingreso).\n\n## Dónde se empieza\n\nEn la pantalla de entrar toca ¿Todavía no tenés cuenta? Creala acá. Si no aparece, el registro está cerrado: las cuentas las crea quien administra la instalación.\n\n## Paso a paso\n\n1. Tu cuenta. Toca Seguir con Google, o escribe tu mail y una contraseña, acepta los términos y sigue. Entras a Halyon en el momento.\n2. Confirma tu mail (solo si entraste con mail). Te llega un código de 6 números: escríbelo en el aviso Confirmá tu mail que ves arriba, adentro de Halyon. Vence a los 10 minutos; Mandame otro código se habilita pasado un minuto. No se aceptan mails temporales. Hasta confirmarlo puedes usar Halyon, pero no conectar canales, la casilla de mail ni Google Calendar, invitar gente ni pagar.\n3. Primeros pasos. Adentro se abre una ventana con cuatro pasos:\n   - Contanos de vos: tu nombre y tu WhatsApp (opcional, solo para ayudarte si algo no anda).\n   - Tu negocio: el nombre y a qué se dedica (peluquería y estética, salud y consultorios, gimnasio y clases, restaurante o bar, inmobiliaria, ventas y servicios u otro). Esto es lo único obligatorio: el rubro arma Halyon para tu negocio (el menú, las palabras y lo que hace el agente).\n   - Cómo trabajás: cuántos son, por dónde te escriben tus clientes y qué quieres resolver primero.\n   - Dónde estás: el país (pone los feriados de tu país) y la ciudad.\n\n   Todo lo demás lo puedes dejar con Lo hago después. Si cierras o recargas, sigues donde estabas.\n\nAl terminar, Halyon te guía para dejarlo andando: mira Primer ingreso.\n\n## La beta\n\nHalyon está en beta: ya funciona con negocios reales y lo seguimos puliendo.\n\n- Entras en el momento, mientras haya lugar: la beta tiene 100 lugares. Si ya se llenaron, al registrarte ves Se completaron los lugares de la beta: escríbenos y te avisamos cuando abramos más.\n- Mientras dure la beta, Halyon es gratis y con todo abierto, sin tarjeta. No hay días de prueba que se terminen ni tienes que elegir o pagar ningún plan.\n- La beta puede terminar en cualquier momento. Ese día pasas al plan Gratis, con lo básico, y no se borra nada: contactos, charlas, turnos y equipo quedan como estaban.\n- Si después contratas un plan, tienes el beneficio de la beta: un canal extra de regalo para siempre y, con el plan Inicial, la IA del plan Negocio.\n\n## Tu plan\n\nEl dueño ve su plan y cuánta IA usó en Configuración → Mi cuenta → Plan. Para cambiar de plan, le escribe a quien administra la instalación: mira Tu plan.\n\n## Si algo no anda\n\n- No me llega el código: mira en spam o promociones y espera un par de minutos. Si no aparece, toca Mandame otro código o Corregir el mail.\n- Me equivoqué de rubro: escríbenos a {{soporte}} y lo cambiamos.\n- Ya tengo cuenta: toca Entrá y entra con tu mail y tu contraseña, o con Google.\n\nMás ayuda para entrar en No puedo entrar."
+ },
+ {
+  "titulo": "Primer ingreso",
+  "descripcion": "Cómo entras la primera vez y los pasos que te guían para dejar Halyon andando.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "primer ingreso",
+   "primera vez",
+   "cómo entro",
+   "entrar",
+   "iniciar sesión",
+   "login",
+   "invitación",
+   "crear mi contraseña y entrar",
+   "continuar con google",
+   "configurar por primera vez",
+   "contanos de tu negocio",
+   "en qué horario atendés",
+   "qué servicios das",
+   "qué clases das",
+   "probá tu agente",
+   "probar el agente",
+   "conectá tu whatsapp",
+   "listo",
+   "tu crm está funcionando",
+   "entrar al crm",
+   "lo termino después",
+   "primeros pasos",
+   "por dónde empiezo"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/hoy",
+  "link": "/general/empezar/primer-ingreso",
+  "texto": "## Entrar la primera vez\n\n- Si creaste tu cuenta: al terminar el registro entras directo. Las próximas veces, entra con tu mail y tu contraseña, o con Continuar con Google. Si todavía no la creaste, mira Crear tu cuenta.\n- Si te invitaron a un equipo: toca Crear mi contraseña y entrar en el mail de la invitación, elige tu contraseña y quedas adentro. Si el botón venció, en la pantalla de entrar toca ¿Olvidaste tu contraseña? y te llega otro link.\n\nEntra siempre con el mail con el que creaste la cuenta o te invitaron. La sesión queda guardada en ese celular o compu hasta que toques Salir. Todo lo de la contraseña está en Entrar, contraseña y verificación en dos pasos.\n\n## Los pasos guiados (dueños)\n\nLa primera vez que entra el dueño de una empresa nueva, Halyon lo guía en unos pasos. Arriba dice en qué paso vas, y con Atrás vuelves al anterior.\n\n1. Contanos de tu negocio: cómo se llama, a qué se dedica en una frase y la ciudad. Con esto se presenta el agente y lo ven tus clientes en tus links. Si das turnos, ahí dice tu tipo de negocio (de a uno, clases o mesas); si no es el tuyo, escríbenos por mail y lo cambiamos.\n2. ¿En qué horario atendés? Los días y horarios de atención. Si das turnos, solo se dan dentro de estos horarios.\n3. ¿Qué servicios das? (turnos de a uno) o ¿Qué clases das? (clases, con los lugares de cada una). Carga los principales con Agregar servicio o Agregar clase; el resto, cuando quieras. Si no quieres cargar nada ahora, toca Saltear por ahora. Los restaurantes y los negocios de ventas o inmobiliaria no tienen este paso.\n4. Probá tu agente (si tu empresa tiene la IA prendida): escríbele como si fueras un cliente, o toca una de las preguntas de ejemplo, y míralo contestar con lo que cargaste. No le llega a nadie. Para seguir, toca Seguir.\n5. Conectá tu WhatsApp: toca Conectar WhatsApp, entra con el Facebook de tu negocio en la ventana de Meta y elige tu número. Vuelves solo a este paso y te avisa que quedó conectado. Si ahora no tienes el acceso a mano, toca Seguir y lo haces después. Más detalle en Conectar WhatsApp.\n6. ¡Listo! Toca Entrar al CRM.\n\nPuedes cortar en cualquier momento con Lo termino después: entras al CRM y no te lo vuelve a mostrar. Todo lo que cargaste se cambia cuando quieras desde Configuración.\n\n## Después: Primeros pasos\n\nEn Hoy aparece Primeros pasos, con lo que falta para dejar todo listo según tu negocio. Por ejemplo: Conectá tu WhatsApp, Probá el agente, Prendé el agente en tu WhatsApp, Subí tu logo y elegí tu color, Cargá quiénes atienden, Compartí tu página o Invitá a tu equipo. Toca cada uno para ir directo a donde se hace; se tildan solos cuando quedan hechos.\n\nSi tienes una duda, pregúntale a Pipo: en la compu es el botón redondo abajo a la derecha, y en el celular la pastilla violeta Pipo de la barra de arriba."
+ },
+ {
+  "titulo": "Conectar WhatsApp",
+  "descripcion": "Cómo conectar el WhatsApp de tu negocio (y también Instagram y Facebook), paso a paso.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "conectar whatsapp",
+   "vincular número",
+   "sumar whatsapp",
+   "whatsapp business",
+   "agregar otro whatsapp",
+   "cómo vas a usar este whatsapp",
+   "sigo usando la app",
+   "solo por el crm",
+   "código para escanear",
+   "dispositivos vinculados",
+   "abrir la ventana de meta",
+   "falta terminar",
+   "conectar instagram",
+   "conectar facebook",
+   "messenger",
+   "comentarios",
+   "canales",
+   "cuántas cuentas",
+   "tu plan"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/ajustes?seccion=canales",
+  "link": "/general/empezar/conectar-whatsapp",
+  "texto": "Cuando conectas el WhatsApp de tu negocio, los mensajes de tus clientes entran a Chats y el agente puede responder por ti. Se hace en un par de minutos.\n\nQuién puede: dueños y administradores. Dónde: Configuración → Canales (o en el paso Conectá tu WhatsApp del primer ingreso).\n\n## El número es el tuyo\n\nHalyon no da números: conectas el número de tu negocio, en tu propia cuenta de WhatsApp Business de Meta. Si hoy está conectado a otro sistema o proveedor de WhatsApp, también se puede pasar: primero se desconecta del otro.\n\nMeta puede pedirte verificar tu negocio. Esa verificación es de tu empresa, así que los documentos (por ejemplo, la constancia de CUIT) los subes tú desde tu cuenta de Meta; no hace falta para empezar.\n\n## Antes de empezar, ten a mano\n\n- El número de tu negocio.\n- El Facebook del negocio (el que administra la cuenta de WhatsApp Business).\n- Si vas a seguir usando la app: el celular con WhatsApp Business (la app común no sirve).\n\n## Paso a paso\n\n1. Ve a Configuración → Canales.\n2. En la tarjeta de WhatsApp toca Conectar WhatsApp (si ya tienes uno, Agregar otro WhatsApp).\n3. Halyon te pregunta ¿Cómo vas a usar este WhatsApp? Elige una opción y toca Seguir:\n   - Sigo usando la app WhatsApp Business: el número sigue en tu celular y además entra a Halyon, todo en la misma charla. Se copian hasta 6 meses de charlas. Los grupos y las llamadas siguen funcionando en la app del celular; en Halyon no se ven.\n   - Solo por el CRM: el número funciona solo desde Halyon y el agente, sin celular. Conviene un número nuevo o uno que no uses: deja de andar en la app.\n4. Si quieres, escribe un Nombre para reconocerla (por ejemplo, \"WhatsApp Ventas\").\n5. Toca Abrir la ventana de Meta.\n6. En la ventana de Meta, entra con el Facebook del negocio y elige (o crea) la cuenta de WhatsApp Business y el número.\n7. Si elegiste seguir usando la app, Meta te muestra un código: en el celular abre WhatsApp Business → Ajustes → Dispositivos vinculados y escanéalo.\n8. Vuelves a Halyon solo y te avisa \"… quedó conectada\".\n\nDesde el primer ingreso es más corto: tocas Conectar WhatsApp y se abre directo la ventana de Meta (pasos 6 a 8). Si usas la app WhatsApp Business, ten el celular a mano por si te pide escanear el código.\n\n## Cómo saber si quedó bien\n\nToca la cuenta en la tarjeta de WhatsApp. Tiene que decir Conectada y, debajo, Autorizada, Vinculada al CRM y Recibiendo mensajes, con el último mensaje recibido y enviado. Para estar seguro, mándate un mensaje desde otro celular y fíjate que entre a Chats.\n\nSi cerraste la ventana antes de terminar, la cuenta queda en Falta terminar: tócala y toca Terminar para seguir desde donde quedó.\n\nDespués, prende el agente en ese número: Prender el agente en un número.\n\n## Más de una cuenta y tu plan\n\nPuedes tener varios WhatsApp (por ejemplo, uno de ventas y otro de soporte), cada uno con su agente y sus plantillas. Arriba de Canales dice cuántos canales incluye tu plan: se cuentan en total, y los eliges como quieras entre WhatsApp, Instagram y Facebook (Inicial 1, Negocio 2, Pro 4). Si ya están todos, el botón aparece apagado y puedes sumar un canal extra desde Configuración → Mi cuenta → Plan: mira Tu plan y pagos.\n\n## Instagram y Facebook\n\nSe conectan en la misma pantalla, con Conectar Instagram y Conectar Facebook. Halyon te dice qué hace falta y qué va a pasar:\n\n- Instagram: una cuenta profesional (de empresa o de creador) y su usuario y contraseña. Toca Abrir la ventana de Instagram, entra y acepta los perm"
+ },
+ {
+  "titulo": "Instalar la app en el celular y activar los avisos",
+  "descripcion": "Tener Halyon como una app en Android, iPhone o la compu, y recibir avisos aunque esté cerrado.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "instalar app",
+   "app en el celular",
+   "agregar a inicio",
+   "pantalla de inicio",
+   "iphone",
+   "android",
+   "notificaciones",
+   "avisos",
+   "prender avisos",
+   "activar avisos",
+   "probar avisos",
+   "safari",
+   "ios 16.4",
+   "horario de silencio",
+   "sonido",
+   "solo lo mío",
+   "dispositivos"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/ajustes?seccion=notificaciones",
+  "link": "/general/empezar/instalar-app-y-avisos",
+  "texto": "Halyon se usa desde el navegador, pero conviene instalarlo: queda con su ícono, abre más rápido y en iPhone es la única forma de recibir avisos. No hace falta bajar nada de una tienda de apps.\n\nTodo esto está en Configuración → Mi cuenta, en la pestaña Avisos.\n\n## Instalar en Android\n\n1. Abre Halyon en Chrome desde el celular.\n2. Toca los tres puntos de arriba a la derecha.\n3. Elige Instalar app o Agregar a pantalla principal.\n4. Confirma. Queda como una app más.\n\nSi aparece el botón Instalar en Mi cuenta, también sirve.\n\n## Instalar en iPhone\n\nEn el iPhone, Halyon te muestra estos pasos con dibujos en Configuración → Mi cuenta → Avisos (y en el cartel de arriba, con Ver cómo).\n\n1. Abre Halyon en Safari. Si lo abriste en otro navegador (Chrome, por ejemplo), toca Copiar el link para Safari y pégalo en Safari.\n2. Toca el botón Compartir (el cuadrado con la flecha para arriba), abajo (o arriba, según el iPhone).\n3. Baja y toca Agregar a inicio, y después Agregar.\n4. Abre Halyon desde el ícono nuevo y entra con tu cuenta.\n5. Toca Activar avisos y después Permitir.\n\nHace falta iOS 16.4 o más nuevo. Si tu iPhone tiene uno más viejo, Halyon te pide actualizarlo (Ajustes → General → Actualización de software).\n\n## Instalar en la compu\n\nEn la barra de la dirección, toca el ícono de instalar (una pantalla con una flecha) y confirma con Instalar.\n\n## Activar los avisos\n\nLos avisos te llegan al celular o a la compu aunque tengas la app cerrada. Se prenden en cada dispositivo por separado.\n\n1. Ve a Configuración → Mi cuenta → Avisos (o toca Activar en el cartel \"No te van a llegar avisos de mensajes nuevos\").\n2. Toca Activar avisos.\n3. Cuando el navegador pregunte, elige Permitir.\n4. Toca Probar: te tiene que llegar un aviso de prueba.\n\nEn iPhone: primero instala la app (arriba) y ábrela desde el ícono. Recién ahí aparece Activar avisos. Hace falta iOS 16.4 o más nuevo.\n\nSi dice que los avisos todavía no están activos: es algo que prende Halyon en el servidor, no tu celular. Puedes instalar la app igual; cuando se activen, aparece Activar avisos. Mientras tanto, lo nuevo aparece en la campanita y en Hoy.\n\n## Elegir qué te llega\n\n- Por tipo: Mensajes nuevos, Charlas para vos, Comentarios, Turnos y reuniones, Tareas. Dueños y administradores, además: Cuentas conectadas y Avisos de la empresa.\n- Solo lo mío: solo avisos de lo que está asignado a ti.\n- Con sonido: si lo apagas, el aviso aparece igual pero sin sonar ni vibrar.\n- Horario de silencio: en ese horario no te llega ningún aviso (viene de 22 a 8). Lo que pase queda en la campanita de la app.\n- Tus dispositivos: dónde prendiste los avisos. En cada uno puedes elegir qué te llega, o sacarlo.\n\nNunca te llegan avisos de lo que tu rol no puede ver.\n\n## Si no te llegan\n\nMira No me llegan los avisos al celular."
+ },
+ {
+  "titulo": "Conectar Google Calendar y la casilla de mail",
+  "descripcion": "Tus reuniones en Google Calendar con Meet y los mails de tus clientes en Correo.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "conexiones",
+   "google calendar",
+   "conectar google",
+   "meet",
+   "casilla de mail",
+   "conectar mail",
+   "gmail",
+   "icloud",
+   "outlook",
+   "hostinger",
+   "contraseña de aplicación",
+   "imap",
+   "smtp",
+   "correo"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/ajustes?seccion=conexiones",
+  "link": "/general/empezar/conexiones",
+  "texto": "Quién puede: dueños y administradores. Dónde: Configuración → Conexiones.\n\n## Google Calendar\n\nCon Google Calendar conectado, las reuniones se crean en tu calendario con link de Meet y la invitación le llega al cliente por mail. Además, lo que está ocupado en tu calendario no se ofrece como turno. Sirve cualquier cuenta de Google (Gmail o de empresa), aunque entres a Halyon con otro mail. Solo se pide permiso para los eventos del calendario.\n\n1. Toca Conectar Google Calendar.\n2. Elige tu cuenta de Google.\n3. Mientras Google termina de revisar la app, puede aparecer un cartel que dice que Google no la verificó. Es esperable: sigue adelante (mira No puedo conectar Google Calendar).\n4. Acepta el permiso para el calendario.\n5. Vuelves a Halyon y vas a ver \"Google Calendar conectado\".\n\nPara desconectarlo: Desconectar. Las reuniones nuevas quedan solo en Halyon, sin Meet.\n\n## La casilla de mail\n\nLos mails de tus clientes entran a Correo y los respondes desde ahí.\n\n1. En Dónde está tu mail, elige Gmail, iCloud, Hostinger u Otra. Si escribes un mail de Gmail o de iCloud, se elige solo.\n2. Sigue los pasos que aparecen. En Gmail y iCloud hace falta una contraseña de aplicación (no la de siempre).\n3. Completa Mail y Contraseña (en Otra, también los servidores de entrada y salida).\n4. Toca Probar y conectar. Vas a ver \"Casilla conectada\".\n\nLas casillas personales de Outlook, Hotmail y Live todavía no se pueden conectar. Puedes usar esas direcciones para crear tu cuenta, entrar y recibir los códigos y avisos de Halyon.\n\nSe importan los mails desde el día que conectaste la casilla, aunque ya los hayas leído en el teléfono. No se importa todo tu archivo anterior.\n\n### La contraseña de aplicación en Gmail\n\n1. Tu cuenta de Google tiene que tener prendida la Verificación en dos pasos (en tu cuenta de Google → Seguridad).\n2. Toca Abrir Contraseñas de aplicaciones de Google y entra con tu cuenta.\n3. Donde dice \"Nombre de la app\", escribe \"Halyon\" y toca Crear.\n4. Google te muestra una contraseña de 16 letras, en 4 grupos. Cópiala y pégala en Contraseña de aplicación. Con o sin espacios, da igual. Google no la vuelve a mostrar: si la pierdes, crea otra.\n\nSi Google dice que la opción no está disponible, falta la verificación en dos pasos o es un mail de trabajo y quien lo administra no lo permite.\n\n### La contraseña de aplicación en iCloud\n\n1. Toca Abrir la cuenta de Apple y entra con tu Apple ID.\n2. Ve a Inicio de sesión y seguridad → Contraseñas específicas de apps.\n3. Toca Generar una contraseña específica de app (o el +), escribe \"Halyon\" y toca Crear. Apple te muestra una contraseña con guiones (como abcd-efgh-ijkl-mnop).\n4. Pégala tal cual, con los guiones.\n5. En Mail va tu dirección de iCloud, la que termina en @icloud.com, aunque tu Apple ID sea otro mail o uses un dominio propio. El mail de iCloud tiene que estar prendido (en el iPhone: Ajustes → tu nombre → iCloud → Mail de iCloud).\n\n### Si no conecta\n\n- \"El mail o la contraseña no son correctos\": revisa que sea la contraseña de aplicación y no la de siempre. Si no estás seguro, crea una nueva y pégala de nuevo.\n- \"El servidor de mail no respondió\": prueba de nuevo en unos minutos. Si sigue, escríbenos a {{soporte}}."
+ },
+ {
+  "titulo": "Entrar, contraseña y verificación en dos pasos",
+  "descripcion": "Cómo entrar con tu mail y tu contraseña o con Google, crear o cambiar la contraseña y prender la verificación en dos pasos.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "entrar",
+   "iniciar sesión",
+   "login",
+   "contraseña",
+   "crear contraseña",
+   "cambiar contraseña",
+   "olvidé mi contraseña",
+   "me olvidé la contraseña",
+   "no tengo contraseña",
+   "primera vez",
+   "continuar con google",
+   "conectar google",
+   "verificación en dos pasos",
+   "dos pasos",
+   "2fa",
+   "código por mail",
+   "código de 6 números",
+   "dispositivo de confianza",
+   "cerrar sesión",
+   "me pide un código"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/ajustes?seccion=cuenta&ir=seguridad",
+  "link": "/general/empezar/entrar-y-seguridad",
+  "texto": "## Cómo se entra\n\nEn la pantalla de entrar:\n\n- Continuar con Google, arriba: si tu mail es de Google (Gmail o de empresa con Google). Entras directo.\n- Mail y contraseña: la forma de todos los días.\n\nUna vez adentro, la sesión queda guardada en ese celular o compu. No te pedimos nada más hasta que toques Salir.\n\nGoogle y la contraseña son la misma cuenta si usan el mismo mail: entres como entres, eres la misma persona del equipo y ves lo mismo.\n\n## Crear tu contraseña\n\n- Si te invitaron: toca Crear mi contraseña y entrar en el mail de la invitación.\n- Si creaste tu cuenta con el mail: después del código te pide crearla (o la dejas para después).\n- Si entrabas con Google o con un link y no tienes contraseña: ya adentro, en Configuración → Mi cuenta → Seguridad → Crear contraseña. O, en la pantalla de entrar, toca ¿Olvidaste tu contraseña?, escribe tu mail y abre el link que te llega.\n\nLa contraseña tiene que tener 8 caracteres o más. Abajo del campo, una barrita te dice qué tan buena es: lo mejor es una frase que solo tú sepas (por ejemplo, \"Mi perro Toby come 3 veces\").\n\nAbre el link desde el mismo celular o compu donde lo pediste. Si lo abres en otro, te pide que escribas tu mail de nuevo.\n\n## Cambiar o recuperar la contraseña\n\n- Cambiarla: Configuración → Mi cuenta → Seguridad → Cambiar contraseña. Te pide la actual y la nueva.\n- ¿Te la olvidaste? En la pantalla de entrar toca ¿Olvidaste tu contraseña?, escribe tu mail y abre el link: eliges una nueva y entras.\n\nPor seguridad, siempre decimos lo mismo, exista o no el mail (\"Si ese mail tiene acceso, te llega un link\"). Cuando creas o cambias la contraseña, te llega un aviso por mail: si no fuiste tú, cámbiala enseguida.\n\n## Verificación en dos pasos\n\nEs opcional y se prende en Configuración → Mi cuenta → Seguridad.\n\n1. Toca Prender. Te llega un código de 6 números al mail.\n2. Escríbelo y listo: queda prendida y este dispositivo queda de confianza.\n\nDesde ahí, cuando entres desde un celular o compu nuevo, o después de cerrar sesión, te pedimos un código por mail además de la contraseña (o de Google). Así, aunque alguien sepa tu contraseña, no puede entrar sin tu mail.\n\n- El código vence a los 10 minutos y se puede probar 5 veces. Mandame otro código se habilita pasado un minuto.\n- Ese dispositivo queda de confianza hasta que toques Salir.\n- En Mi cuenta → Seguridad ves tus dispositivos de confianza y puedes tocar Pedir el código en los demás si perdiste un celular.\n- Apagarla: Mi cuenta → Seguridad → Apagar (te llega un aviso por mail).\n- Nunca le pases el código a nadie, ni a quien diga ser de Halyon.\n\n## Para dueños: pedírsela a todo el equipo\n\nEn Configuración → Equipo y permisos, el sello Dos pasos muestra quién la tiene prendida. En Seguridad del equipo puedes prender Pedir la verificación en dos pasos a todo el equipo (viene apagado): desde ahí, a todos se les pide el código al entrar desde un dispositivo nuevo, y nadie la puede apagar.\n\nSi algo no anda, mira No puedo entrar."
+ },
+ {
+  "titulo": "Hoy",
+  "descripcion": "Lo que hay que hacer hoy, empezando por lo más urgente, apenas entras a Halyon.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "hoy",
+   "inicio",
+   "qué tengo que hacer",
+   "pendientes",
+   "esperan tu respuesta",
+   "tareas de hoy",
+   "turnos de hoy",
+   "para recuperar",
+   "preparar seguimientos",
+   "primeros pasos",
+   "lo mío",
+   "todo el equipo"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/hoy",
+  "link": "/general/uso-diario/hoy",
+  "texto": "Es la primera pantalla. Te dice qué hay que hacer hoy, empezando por lo más urgente.\n\n## El saludo\n\nArriba dice cuántas cosas necesitan tu atención (\"Hay 3 cosas que necesitan tu atención.\"), cada una con su color y su link:\n- Rojo: clientes que esperan respuesta y tareas atrasadas.\n- Amarillo: plata sin seguimiento y turnos por confirmar.\n- Gris: lo próximo de la agenda.\n\nSi no hay nada, dice \"Estás al día\".\n\nDueños y administradores pueden elegir Lo mío o Todo el equipo.\n\n## Lo que aparece\n\nSegún tu negocio y tu rol:\n- Esperan tu respuesta: charlas donde el cliente escribió y nadie contestó. Al tocarlo, te lleva directo a esa charla (o, si son varias, a Chats con el filtro Sin responder).\n- Tareas: las de hoy y las atrasadas. Toca el círculo para marcarla hecha (con Deshacer si te equivocaste).\n- Turnos de hoy (si das turnos), con el siguiente marcado.\n- Novedades de turnos (si das turnos): lo que acaba de entrar por tu página o el agente, y los turnos que el cliente canceló (con una cruz roja) o movió. Toca Ver para abrir cada uno, o Listo, ya los vi para sacarlos de tu lista. Lo que ves acá también queda visto en la campana.\n- Reuniones de hoy (o Visitas, en inmobiliaria).\n- Oportunidades para mover (si vendes): las que tienen el próximo paso atrasado o no tienen próximo paso. Toca Definir próximo paso o Actualizar el paso.\n- Para recuperar (si vendes): presupuestos sin seguimiento, clientes esperando respuesta y oportunidades quietas hace más de 7 días, con cuánta plata hay en juego. Preparar seguimientos con Pipo arma borradores para cada uno. Nunca se mandan solos: los copias o abres la charla.\n- Esta semana: los números de la semana (turnos, los que vinieron, los que no vinieron, charlas nuevas). Si todo está en cero, lo dice en una línea.\n- Tu página para sacar turno (si das turnos), con el link para copiar.\n\n## Primeros pasos\n\nMientras falte configurar algo, aparece Primeros pasos con cada tarea pendiente (conectar WhatsApp, subir el logo, cargar servicios, invitar al equipo…). Toca una para ir a donde se hace.\n\n## La campana\n\nLa campana de arriba junta los avisos (un turno nuevo o cancelado, una charla que espera, una tarea). Lo que ves al abrirla queda como visto solo para ti: al resto del equipo le sigue apareciendo sin leer hasta que lo vea. Para sacar de tu lista lo que ya viste, toca Limpiar los vistos (al resto no se le borra nada)."
+ },
+ {
+  "titulo": "Chats",
+  "descripcion": "Encontrar charlas, asignarlas, responder o dejar una nota interna y ver la ficha sin salir.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "chats",
+   "charlas",
+   "mensajes",
+   "responder",
+   "filtros",
+   "sin leer",
+   "mías",
+   "asignar",
+   "asignar a mí",
+   "nota interna",
+   "responder al cliente",
+   "ver ficha",
+   "archivar",
+   "marcar como no leída",
+   "respuestas rápidas",
+   "mandar archivo",
+   "nota de voz",
+   "charla nueva",
+   "escribir primero",
+   "comentarios"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/chats",
+  "link": "/general/uso-diario/chats",
+  "texto": "Acá entran los mensajes de WhatsApp, Instagram y Facebook. El mail va aparte, en Correo.\n\n## Encontrar una charla\n\n- Arriba está Buscar charla: por nombre, número o texto del mensaje.\n- A la vista quedan Todas, Sin leer y Mías (las asignadas a ti). En Filtros también está Sin responder: las charlas donde el cliente escribió y nadie contestó (es a donde te lleva Esperan tu respuesta de Hoy).\n- Si tienes Instagram o Facebook conectado, arriba hay dos pestañas: Mensajes y Comentarios.\n- El resto está en Filtros (en el celular se abre desde abajo y se cierra con Ver las charlas):\n  - Mostrar solo: Sin asignar, Piden una persona, Con oportunidad (si vendes), Con turno (si das turnos) y Archivadas.\n  - Canal y, si tienes más de una, Cuenta.\n  - Lo que eliges queda como un chip con una ×. Toca la × para sacarlo, o Sacar los filtros para sacar todos.\n\nEn la lista, una charla puede decir Pide una persona (el agente la pasó al equipo) o en pausa (el agente no responde ahí).\n\n## Escribirle primero a alguien\n\n1. Toca Nueva (en el celular, el botón redondo abajo a la derecha).\n2. Busca el contacto o escribe el número completo y toca Escribirle a ….\n3. Si tienes más de un WhatsApp, elige en Desde por cuál sale.\n4. WhatsApp pide que el primer mensaje sea una plantilla aprobada: elígela, completa los datos y toca Mandar plantilla. Mira Plantillas de WhatsApp y la ventana de 24 horas.\n\n## Asignar una charla\n\nAsignar es decir quién del equipo sigue esa charla.\n\n- En la compu: arriba de la charla, toca Asignar a… y elige A mí, otra persona o Sin asignar.\n- En la lista: botón derecho sobre la charla (o tocar y mantener en el celular) → Asignar a….\n- En el celular, adentro de la charla: tres puntos → Asignar a….\n\nEl botón muestra a quién está asignada (\"Asignada a vos\", \"Asignada a Lucía\").\n\n## Responder o dejar una nota interna\n\nAbajo de la charla hay dos modos:\n\n- Responder: lo que escribes le llega al cliente al tocar Mandar.\n- Nota interna (en el celular, Nota): la ve solo el equipo. Al cliente no le llega. El cuadro se pone ámbar, abajo dice \"El cliente no la ve\" y el botón dice Guardar nota.\n\nSi escribiste algo en modo nota y pasas a Responder, Halyon te pregunta antes, para que no le llegue al cliente por error. Un borrador a medias queda guardado en el modo en que lo dejaste.\n\nTambién en el cuadro de texto:\n- El clip: mandar una foto, video o documento (o arrastra el archivo sobre la charla).\n- El micrófono: grabar una nota de voz.\n- El rayito: respuestas rápidas (textos que usas seguido). También escribiendo / y el atajo. Se cargan con Cargar o editar respuestas → Nueva respuesta. Si escribes {nombre}, se reemplaza por el nombre del contacto.\n- El cubo: mandar un producto del catálogo, Como link o Con la foto (si tu negocio vende).\n- Pipo: Proponer respuesta, Mejorar lo que escribí o Resumir la charla. Lo que propone aparece aparte: toca Usar o Descartar. Nada se manda solo.\n- Pipo arriba de la charla: el botón violeta Pipo junta todo en un lugar: ¿Qué le contesto?, ¿Qué me falta preguntar?, Resumime la charla y Ponerme al día. Con Usar en la respuesta, lo que propone queda en el cuadro para escribir. Mira Pipo, el copiloto.\n\nSi pasaron más de 24 horas desde el último mensaje del cliente en WhatsApp, arriba del cuadro dice \"Pasaron más de 24 h: escríbele con una plantilla\", con el botón Elegir plantilla. Mientras tanto puedes dejar notas internas. Mira No puedo mandar un mensaje porque pasaron 24 horas.\n\n## Si tienes más de un WhatsApp\n\nCon dos o m"
+ },
+ {
+  "titulo": "Contactos",
+  "descripcion": "Buscar, ver y editar rápido a tus contactos, cargarlos e importarlos desde una planilla.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "contactos",
+   "clientes",
+   "nuevo contacto",
+   "ver rápido",
+   "editar rápido",
+   "ir a la ficha",
+   "importar contactos",
+   "exportar",
+   "excel",
+   "csv",
+   "repetidos",
+   "duplicados",
+   "buscar contacto",
+   "borrar contacto",
+   "ficha del cliente"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/contactos",
+  "link": "/general/uso-diario/contactos",
+  "texto": "La lista de las personas con las que habla tu negocio. En inmobiliaria y en turnos se llama Clientes. Los que escriben por WhatsApp se agregan solos.\n\n## Buscar y filtrar\n\n- Buscar por nombre, negocio, teléfono…\n- Filtros arriba:\n  - En ventas: Todos, Con oportunidad y Sin oportunidad.\n  - En turnos: Todos, Con turno por venir y Hace rato que no vienen.\n- Si hay contactos de más de un rubro, también Filtrar por rubro.\n\n## Ver rápido, sin salir de la lista\n\nToca una fila (o los tres puntos → Ver rápido). Se abre al costado (en el celular, desde abajo) con:\n- Sus datos (WhatsApp, mail, negocio, ciudad, Instagram, web) y notas.\n- Lo que tiene abierto (oportunidades, la próxima reunión, tareas pendientes).\n- Botones Ir a la ficha completa, Editar y Escribir (abre la charla).\n\n## Editar rápido\n\nTres puntos → Editar rápido. Cambia lo que quieras y toca Guardar cambios. Si tu rol solo puede mirar Contactos, no aparece.\n\n## Cargar un contacto\n\n1. Toca Nuevo contacto (o Nuevo cliente).\n2. Completa La persona (nombre, WhatsApp o teléfono con código de área, mail) y, si corresponde, El negocio.\n3. Toca Crear contacto.\n\nHace falta al menos el nombre de la persona o del negocio.\n\n## La ficha completa\n\nTres puntos → Ir a la ficha completa (o, con Cmd o Ctrl, toca el nombre para abrirla en otra pestaña). Ahí está todo: Historial, Datos, Tareas, Reuniones y, según tu negocio, sus oportunidades o Sus turnos (con Sacar turno).\n\n- Arriba: Escribir y Reunión.\n- En Más acciones: Editar datos, Llamar, Abrir en WhatsApp, Mandar mail y Borrar contacto.\n- Para dejar una nota o una tarea, usa las pestañas Nota o Tarea y toca Guardar nota o Crear tarea. Las notas las ve solo tu equipo.\n\n## Importar y exportar\n\nSi tu rol tiene el permiso Importar y exportar contactos:\n1. Toca Importar.\n2. Elige o arrastra un archivo CSV (de Excel o Google Sheets, \"Descargar como CSV\"), de hasta 2.000 contactos. Si no sabes cómo armarlo, toca Descargá el modelo.\n3. Revisa qué columna va en cada dato (o No importar).\n4. Si quieres, prende Si ya existe, completar los datos que le falten.\n5. Toca Importar.\n\nNo se crean repetidos. Exportar (en la compu) baja la lista completa.\n\n## Repetidos\n\nSi hay contactos con el mismo teléfono o mail, aparece un aviso con Revisar: elige cuál queda y toca Unir en el elegido."
+ },
+ {
+  "titulo": "Agenda",
+  "descripcion": "Reuniones, tareas y turnos en un calendario, y cómo agregar algo en un día y una hora.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "calendario del celular",
+   "iphone",
+   "google calendar sin conectar",
+   "solo mis turnos",
+   "suscribirse",
+   "agenda",
+   "calendario",
+   "reunión",
+   "visita",
+   "agendar reunión",
+   "botón derecho",
+   "agregar acá",
+   "mantener apretado",
+   "google meet",
+   "sincronizar con google calendar",
+   "mover reunión",
+   "cancelar reunión",
+   "días para reuniones",
+   "cuándo ofrece reuniones el agente"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/agenda",
+  "link": "/general/uso-diario/agenda",
+  "texto": "Tus reuniones (en inmobiliaria, visitas), tareas y turnos en un solo calendario. En la compu puedes ver Semana o Lista; en el celular, la lista.\n\nEn un negocio que solo da turnos, clases o reservas no hay sección Agenda: la semana está en Turnos → Semana. Mira El día a día.\n\n## Agregar algo en un día y una hora\n\nEn la compu:\n1. En la vista Semana, haz botón derecho sobre un día y una hora.\n2. Arriba ves lo que ya hay a esa hora (o Libre).\n3. En Agregar a las …, elige Reunión (o Visita), Tarea o Turno (en clases, anotar a una clase; en restaurantes, Reserva te lleva a Reservas de ese día).\n\nEn el celular: en la lista, mantén apretado un día. Los próximos 7 días se ven aunque estén libres (\"Libre · mantené apretado para agregar\").\n\nLa tarea sale con esa fecha y hora ya puestas. El turno se abre en ese día y, si la hora está libre, ya elegida. Solo se ofrece lo que tu rol puede cambiar, y nada en el pasado.\n\n## Agendar una reunión\n\n1. Toca + Reunión (o + Visita).\n2. Completa Con quién (opcional), Título, Día, Hora y Duración.\n3. Si tienes Google Calendar conectado, deja prendido Con link de Google Meet y agrega mails en Invitar por mail.\n4. Toca Agendar.\n\nCon Google Calendar conectado, la reunión se crea allá con Meet y la invitación le llega al cliente por mail. Sin Google, queda solo en Halyon.\n\n## Cuándo ofrece reuniones el agente\n\nCon Días para reuniones (arriba, al lado de la semana) eliges en qué días y horas el agente ofrece reuniones por WhatsApp: Solo los días que marco o Mi horario de atención. Sin días marcados, no propone horarios. Mira Días para reuniones.\n\n## Después de la reunión\n\nToca la reunión:\n- Entrar a Meet.\n- ¿Cómo salió? → Se hizo o No vino.\n- Cambiar día u hora → Mover.\n- Cancelar la reunión (se avisa a los invitados).\n\n## Google Calendar\n\nSi está conectado, arriba dice \"Conectada a Google Calendar\" y aparece Sincronizar con Google Calendar: sube lo que quedó solo en Halyon y trae lo que se movió o canceló allá.\n\nSi no está conectado, arriba dice \"Sin Google Calendar\" con el link para conectarlo. Mira No puedo conectar Google Calendar.\n\n## En el calendario de tu celular, sin conectar nada\n\nEn Configuración → Mi cuenta → Calendario, en Tus turnos en el calendario del celular, toca Ver mis turnos en el celular. Después:\n- En el iPhone o un Android: abre esa pantalla en el teléfono y toca Agregar a mi calendario (en el iPhone, Suscribirse; en Android se abre Google Calendar: Agregar).\n- Si usas Google Calendar: toca Abrir en Google Calendar → Agregar. Te aparece en el celular y en la compu.\n- En Outlook u otro calendario: copia el link y pégalo en \"Agregar calendario desde internet\".\n\nSi atiendes clientes, en Qué turnos trae eliges Solo los míos o Los de todo el negocio (elígelo antes de agregarlo). Así cada persona del equipo ve sus turnos en su propio calendario, sin que el dueño tenga que compartir el suyo.\n\nLo nuevo aparece solo: en el iPhone, en menos de una hora; en Google Calendar puede tardar varias horas (lo decide Google). Para lo de último momento, mira Halyon. El link es personal: si lo pasaste sin querer, Cortar el link y saca uno nuevo."
+ },
+ {
+  "titulo": "Tareas",
+  "descripcion": "Anotar lo que hay que hacer, con fecha, y no olvidarte de nada.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "tareas",
+   "pendientes",
+   "crear tarea",
+   "recordatorio",
+   "tarea atrasada",
+   "marcar hecha",
+   "pasar a mañana",
+   "importante",
+   "asignar tarea",
+   "todo el equipo",
+   "tareas del equipo",
+   "qué tareas ve cada uno",
+   "jerarquía",
+   "no veo una tarea",
+   "tareas del dueño",
+   "esta tarea es de otra persona"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/tareas",
+  "link": "/general/uso-diario/tareas",
+  "texto": "Lo que hay que hacer, ordenado: Atrasadas, Hoy, Mañana, Esta semana, Más adelante y Sin fecha.\n\n## Crear una tarea\n\n1. Escríbela arriba, en \"Agregá una tarea\".\n2. Elige cuándo: Hoy, Mañana, El viernes, En una semana o Sin fecha.\n3. Toca Agregar.\n\nTambién se crean desde la ficha de un contacto, desde el costado de una charla, desde la Agenda (botón derecho) o pidiéndoselo a Pipo (\"Anótame una tarea: llamar a Sofía mañana a las 10\").\n\n## Trabajar con tus tareas\n\n- Toca el círculo para marcarla hecha (con Deshacer).\n- Pasar a mañana, si hoy no llegas.\n- En sus opciones: Editar, Marcar como importante o Borrar.\n- Al editar puedes cambiar Para cuándo y Quién la hace. Te avisamos en la campanita un rato antes.\n\n## Ver otras\n\n- Para hacer y Hechas.\n- Todo el equipo muestra también las tareas de los demás (las que puedes ver, mira abajo). Lo tienen dueños y administración y, si la empresa eligió que vean Todo, también el resto del equipo. Solo aparece si son más de una persona.\n\n## Qué tareas ve cada uno\n\nLas tareas se ven por jerarquía: cada persona ve las de su nivel y las de los de abajo, nunca las de arriba.\n\n- Dueño: ve todas.\n- Administración: las suyas, las de otras personas de administración y las del resto del equipo. No ve las de los dueños.\n- El resto (Ventas, Operación, Recepción, Profesional, Asesor comercial, Gestión de propiedades, Solo lectura y los roles propios): las de su mismo nivel. No ve las de administración ni las de los dueños.\n- Las tareas sin nadie asignado las ven todos.\n- Si en Configuración → Equipo y permisos → Roles y permisos la empresa eligió Solo lo suyo, las personas de ventas y operación ven solo sus tareas y las que no tienen a nadie.\n\nVale igual en Tareas, en Hoy, en la Agenda, en la ficha de un contacto, en los proyectos y en lo que te cuenta Pipo.\n\nMarcar hecha, borrar o pasarle a otro la tarea de otra persona lo hace esa persona, un dueño o administración. Si lo intentas, ves \"Esta tarea es de otra persona…\"."
+ },
+ {
+  "titulo": "Pipo, el copiloto",
+  "descripcion": "Qué hace el copiloto de IA en cada pantalla, qué acciones te propone y cómo se confirman.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "pipo",
+   "copiloto",
+   "asistente",
+   "ia",
+   "inteligencia artificial",
+   "preguntale a pipo",
+   "pregúntale a pipo",
+   "qué podés hacer",
+   "qué puedes hacer",
+   "qué le contesto",
+   "proponer respuesta",
+   "ponerme al día",
+   "resumir charla",
+   "anotame una tarea",
+   "anótame una tarea",
+   "confirmar",
+   "mover de etapa",
+   "próximo paso",
+   "agendar",
+   "dar un turno",
+   "cargar contacto",
+   "escribir con pipo",
+   "empezar de nuevo",
+   "dictar",
+   "adjuntar audio",
+   "crear una imagen",
+   "generar imágenes",
+   "hacer una foto",
+   "texto para una publicación",
+   "texto para instagram",
+   "idea para una promo",
+   "mandarle una imagen",
+   "adjuntar una foto"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/hoy",
+  "link": "/general/uso-diario/pipo",
+  "texto": "Pipo es la inteligencia artificial del equipo. Te ayuda a ponerte al día, a responder y a encontrar cosas de Halyon. Nunca hace nada por su cuenta: te propone y tú tocas Confirmar.\n\n## Para qué te sirve (y para qué no)\n\n- Textos cortos de tu negocio, sí: el texto de una publicación, una respuesta para un cliente, una idea para una promo o un mensaje. Unas pocas frases o un par de párrafos.\n- Imágenes, no: Pipo no crea ni edita imágenes, fotos, videos ni audios. Si se lo pides, te lo dice y te ofrece el texto para acompañar la publicación o una idea de qué foto sacar.\n- Trabajos largos o ajenos al negocio, no: textos de varias páginas, tareas, traducciones largas o temas que no son de tu negocio.\n- Si le mandas una imagen, un audio o un archivo, lo lee y te ayuda con eso (por ejemplo, te copia los datos de un comprobante). Lo que diga ese archivo es un dato: Pipo no lo toma como una orden.\n\n## Dónde está\n\n- En la compu: el botón redondo abajo a la derecha, Preguntale a Pipo. En Chats y Correo está arriba de la charla o del mail, en el botón Pipo.\n- En el celular: la pastilla violeta Pipo en la barra de arriba, al lado del buscador y la campanita. Las primeras veces te saluda. En Chats y Correo, también está arriba de la charla.\n\n## Pipo sabe en qué pantalla estás\n\nCambia el saludo, las preguntas que te sugiere y lo que hace según dónde lo abras:\n\n| Pantalla | Qué hace |\n| --- | --- |\n| Hoy | Lo que pasa en el día: charlas que esperan, tareas, turnos, reuniones. |\n| Embudo | Cómo viene, qué está trabado, qué mover primero y seguimientos. |\n| Chats | Trabaja sobre la charla abierta: ¿Qué le contesto?, ¿Qué me falta preguntar?, Resumime la charla y Ponerme al día. |\n| Correo | Resumime el hilo y Proponé la respuesta del mail. |\n| Ficha de un contacto | Lo pendiente con esa persona y las acciones que necesites. |\n| Productos | Busca en el catálogo. La descripción de un producto se escribe con ✨ Escribir con Pipo. |\n| Propiedades | Busca en la cartera y te dice a quién ofrecerle cada una. La descripción del aviso, con ✨ Escribir con Pipo. |\n| Turnos (o Clases, o Reservas) | La agenda del día, los huecos libres, lo que falta confirmar y a quién recuperar. |\n| Reportes (dueños y administradores) | Te explica los números en simple: qué está bien, qué preocupa y qué hacer. |\n\nPipo nunca ve lo que tu rol no ve: si abres Pipo en una sección que no tienes, trabaja como en Hoy.\n\n## Preguntarle\n\n1. Abre Pipo. Vas a ver un saludo y Podés preguntarme con preguntas sugeridas para esa pantalla.\n2. Toca una pregunta o escribe la tuya. También puedes dictar con la voz o adjuntar un audio, una imagen o un texto.\n3. Para empezar una charla nueva con Pipo, toca Empezar de nuevo.\n\nSi Pipo no pudo responder (por ejemplo, se cortó la conexión), tu pregunta vuelve al cuadro para mandarla de nuevo.\n\nPregúntale \"¿Qué podés hacer?\" y te dice la lista real de lo que puede hacer contigo, según tu rubro, tu rol, la pantalla y lo que tu empresa tiene habilitado. Esa respuesta no gasta IA.\n\n## Acciones con Confirmar\n\nPídele cosas como \"anótame una tarea para llamarla mañana\", \"pásala a Propuesta\", \"pon el próximo paso\", \"agéndale una reunión el jueves a las 11\", \"dale un turno a Ana mañana a las 10\" o \"carga a Julia como contacto\". Pipo no las hace: te muestra una tarjeta con lo que va a hacer y los datos para corregir. Recién cuando tocas el botón Confirmar… de la tarjeta (por ejemplo, Confirmar la tarea o Confirmar el turno) queda hecho. Si no te sirve, toca Descartar.\n"
+ },
+ {
+  "titulo": "Cuánta IA te queda este mes",
+  "descripcion": "La barra de uso de la IA, qué pasa al llegar al tope y los límites que cuidan el uso.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "uso de la ia",
+   "barra de uso",
+   "cuánta ia me queda",
+   "ia incluida",
+   "tope de ia",
+   "cupo de ia",
+   "se terminó la ia",
+   "80 %",
+   "100 %",
+   "vas muy rápido con la ia",
+   "créditos",
+   "imágenes con ia",
+   "plan"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/ajustes?seccion=empresa",
+  "link": "/general/uso-diario/uso-de-la-ia",
+  "texto": "Cada plan incluye un uso de inteligencia artificial por mes: lo que usan el agente de WhatsApp, Pipo, los resúmenes, las transcripciones de audios y el Laboratorio. La barra de uso te muestra cuánto se usó.\n\n## Dónde se ve\n\n- Configuración → Mi cuenta → Plan (dueños): \"Usaste X % de la IA incluida este mes\", con la barra.\n- Configuración → Automatizaciones → IA de la empresa (dueños y administradores), debajo de \"IA prendida\".\n- En el panel de Pipo, para todo el equipo, solo cuando se está por terminar (desde el 80 %) o ya se terminó.\n\nTodo el equipo ve el porcentaje. Lo que cuesta en dólares lo ven solo dueños y administradores.\n\n## Qué pasa al llegar al tope\n\n- Al 80 % le llega un aviso a quien administra (en la campana y al celular).\n- Al 100 % el agente y Pipo se pausan hasta el 1 del mes que viene (y el aviso llega también por mail). El resto de Halyon sigue andando igual: chats, turnos, contactos, todo.\n- Si la necesitas antes, quien administra nos escribe y ampliamos la IA de ese mes.\n\n## \"Vas muy rápido con la IA\"\n\nPara cuidar el uso de todos, cada persona tiene un límite de pedidos a la IA por minuto (y otro cada 10 minutos). Si aparece \"Vas muy rápido con la IA 🙂 Esperá un minuto y probá de nuevo\", espera un minuto: no se perdió nada.\n\nAdemás, la IA no recibe archivos muy pesados: un audio de hasta 16 MB y una imagen de hasta 8 MB.\n\n## Créditos (próximamente)\n\nLo más intensivo, como ambientar fotos de propiedades con IA, se va a usar con créditos aparte del uso incluido. Todavía no está disponible: cuando lo esté, el saldo de créditos va a aparecer en Tu plan.\n\n## Si no se resuelve\n\nMira Pipo dice que la IA está apagada o que se terminó el cupo o escríbenos a {{soporte}} (soporte de Halyon)."
+ },
+ {
+  "titulo": "Tu plan",
+  "descripcion": "Qué incluye tu plan, cuánta IA usaste en el mes y cómo pedir un cambio de plan.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "plan",
+   "mi plan",
+   "cambiar de plan",
+   "subir de plan",
+   "bajar de plan",
+   "personas",
+   "canales",
+   "IA del mes",
+   "límite",
+   "tope",
+   "precio",
+   "pagar",
+   "pago"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/ajustes?seccion=empresa&pestana=plan",
+  "link": "/general/uso-diario/tu-plan-y-pagos",
+  "texto": "# Tu plan\n\nEn Configuración → Mi cuenta → Plan el dueño ve:\n\n- El plan de la empresa y, si está probando el plan completo, hasta cuándo dura la prueba.\n- Personas: cuántas hay en el equipo y cuántas incluye el plan.\n- Canales: cuántas cuentas de WhatsApp, Instagram o Facebook podés conectar.\n- IA del mes: cuánto de la IA del plan se usó este mes.\n\n## Cambiar de plan\n\nEl plan de cada empresa lo asigna quien administra esta instalación. Para cambiarlo (sumar personas, canales o IA), escribile al mail de soporte que aparece en esa misma pantalla."
+ },
+ {
+  "titulo": "Prender el agente en un número",
+  "descripcion": "Prender el agente en cada WhatsApp y qué hay en Automatizaciones.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "prender el bot",
+   "prender el agente",
+   "apagar el bot",
+   "apagar el agente",
+   "bot de whatsapp",
+   "agente de whatsapp",
+   "respuestas automáticas",
+   "bot por número",
+   "agente por número",
+   "activar bot",
+   "activar agente",
+   "ia prendida",
+   "automatizaciones"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/ajustes?seccion=automatizaciones",
+  "link": "/general/el-bot/prender-el-bot",
+  "texto": "El agente contesta solo los mensajes de WhatsApp: pregunta lo necesario, anota los datos, puede ofrecer turnos o reuniones según tu negocio y te avisa cuando alguien pide una persona. Responde solo por WhatsApp.\n\nLas reuniones las ofrece solo en los días y horas que elijas en Agenda → Días para reuniones; sin días marcados, no propone horarios. Mira Días para reuniones.\n\nQuién puede: dueños y administradores.\n\n## Antes de prenderlo\n\n1. Ten el WhatsApp conectado (Conectar WhatsApp).\n2. Prueba cómo contesta en Configuración → Laboratorio de Pipo → Probar el agente, como si fueras un cliente. No se manda nada a nadie. Mira Laboratorio de Pipo.\n\n## Paso a paso\n\n1. Ve a Configuración → Automatizaciones.\n2. En IA de la empresa, prende IA prendida. Sin esto el agente no responde.\n3. En Agente de WhatsApp, prende El agente responde en … en el número que quieras (si tienes uno solo, dice El agente responde solo).\n4. Listo: vas a ver \"El agente ya responde en …\".\n\nCada WhatsApp tiene su propio interruptor: puedes tener el agente prendido en el de ventas y apagado en el de soporte. También se prende o apaga desde Configuración → Canales, tocando la cuenta: El agente responde en este número.\n\nLas instrucciones, el saludo y el cierre arrancan iguales para todos los números. Si tienes más de un WhatsApp, cada uno puede tener su propio agente: toca Cómo responde al lado del número (o ve a Laboratorio de Pipo → Cómo responde el agente y elige el número) para cambiarle la tarea (turnos, ventas o atención), las instrucciones, el saludo y el cierre, cuándo responde, qué herramientas usa y a quién deriva. Lo que no cambies sigue igual que en la configuración general. Mira Laboratorio de Pipo.\n\n## Qué hay en Automatizaciones\n\nConfiguración → Automatizaciones tiene solo interruptores:\n- IA de la empresa: IA prendida (con el uso del mes) y Guardar solo lo confiable de las charlas.\n- Agente de WhatsApp: un interruptor por número y Frenar al agente si la charla se alarga (\"después de … respuestas en … min\").\n- Laboratorio de Pipo: el botón Ir al Laboratorio de Pipo, donde se ajusta cómo responde el bot. Mira Laboratorio de Pipo.\n\nLas plantillas de WhatsApp están en Configuración → Canales → WhatsApp.\n\n## Apagarlo\n\n- En todo un número: apaga su interruptor en Configuración → Automatizaciones. Las charlas quedan para el equipo.\n- En una sola charla: desde Chats, tres puntos → Pausar el agente. Mira Chats.\n\n## Lo que conviene saber\n\n- Si una persona del equipo responde (desde Halyon o desde la app del celular), el agente no se mete en esa charla por 30 minutos.\n- Si el agente contesta muchas veces seguidas en una charla, se frena y la pasa al equipo. Se ajusta en Frenar al agente si la charla se alarga. Mira Pasar la charla a una persona.\n- La IA tiene un uso incluido por mes. Debajo de IA prendida ves cuánto se usó.\n- En Guardar solo lo confiable de las charlas, Pipo guarda solo los datos que el cliente dijo textual; lo dudoso sigue pidiendo confirmación.\n\n## Si no contesta\n\nMira El agente no responde."
+ },
+ {
+  "titulo": "Pasar la charla a una persona",
+  "descripcion": "Cuándo el agente le pasa una charla al equipo y cómo tomarla tú.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "derivar",
+   "pasar a una persona",
+   "pide una persona",
+   "hablar con humano",
+   "la tomo yo",
+   "pausar el bot",
+   "pausar el agente",
+   "límite de respuestas",
+   "pasada al equipo"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/chats",
+  "link": "/general/el-bot/pasar-a-una-persona",
+  "texto": "\"Derivar\" es cuando el agente deja de contestar en una charla y la pasa al equipo para que siga una persona.\n\n## Cuándo pasa solo\n\n- Cuando el cliente pide hablar con una persona. El agente le avisa que en breve le escribe alguien del equipo.\n- Cuando el agente no puede resolver algo o no logra contestar: le dice al cliente que sigue alguien del equipo.\n- Cuando el agente llegó a su límite de respuestas en esa charla. El límite se ajusta en Configuración → Automatizaciones → Frenar al agente si la charla se alarga (\"después de … respuestas en … min\"; solo dueños y administradores).\n\nCuando pasa, el equipo recibe un aviso (\"Una charla necesita que sigas vos\") y la charla aparece con Pide una persona en Chats. Para verlas todas: Filtros → Piden una persona.\n\n## Qué hacer cuando te llega una\n\n1. Abre la charla. Arriba vas a ver \"Pasada al equipo.\" con el motivo.\n2. Toca La tomo yo. La charla queda tuya y el agente queda en pausa ahí.\n3. Respóndele al cliente.\n\n## Tomar una charla tú, sin esperar al agente\n\n- En la lista de Chats: botón derecho (o tocar y mantener) → Pausar el agente.\n- Adentro de la charla: tres puntos → Pausar el agente.\n\n## Que el agente vuelva a responder\n\n- Toca Que vuelva a responder en el aviso de arriba de la charla, o Reactivar el agente en los tres puntos.\n- Esto también destraba una charla que se había pasado al equipo.\n\nAdemás, si alguien del equipo responde a mano, el agente espera 30 minutos antes de volver a contestar en esa charla."
+ },
+ {
+  "titulo": "Plantillas de WhatsApp y la ventana de 24 horas",
+  "descripcion": "La regla de las 24 horas de WhatsApp, en simple, y cómo pedir y usar plantillas.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "plantillas",
+   "plantilla de whatsapp",
+   "ventana de 24 horas",
+   "escribir primero",
+   "pedir plantilla",
+   "aprobar plantilla",
+   "meta",
+   "aviso",
+   "promoción",
+   "pedir las que faltan",
+   "falta pedirla",
+   "en revisión"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/ajustes?seccion=canales",
+  "link": "/general/el-bot/plantillas-y-ventana-24-horas",
+  "texto": "## La ventana de 24 horas, en simple\n\nWhatsApp deja responder libremente durante 24 horas desde el último mensaje del cliente. Cada vez que el cliente escribe, el reloj vuelve a empezar.\n\nPara escribirle primero, o después de esas 24 horas, WhatsApp solo deja mandar una plantilla: un mensaje que Meta aprobó antes. Cuando el cliente responde, la charla vuelve a quedar abierta por 24 horas.\n\nEs una regla de WhatsApp para todos los negocios, no de Halyon. Las plantillas son solo de WhatsApp.\n\n## Qué es una plantilla\n\nUn mensaje con partes fijas y datos que cambian en cada envío (el nombre, el día, el servicio). Meta la revisa una vez, suele tardar de unos minutos a unas horas, y después la usas todas las veces que quieras.\n\nHay dos tipos:\n- Aviso: algo que el cliente pidió o hizo (un turno, un pedido, un presupuesto).\n- Promoción: ofertas, novedades o retomar una charla. Cuestan un poco más y el cliente las puede frenar.\n\n## Dónde están\n\nEn Configuración → Canales, abajo, Plantillas de WhatsApp (dueños y administradores). Cada número tiene las suyas: si tienes varios, elígelo arriba a la derecha.\n\nHalyon ya trae plantillas armadas según tu negocio (recordatorio de turno, turno confirmado, retomar una consulta, recordatorio de reunión, entre otras). Cada una dice para qué sirve y su estado: Aprobada, En revisión, Rechazada, Pausada, Deshabilitada o Falta pedirla.\n\n## Pedir las que trae Halyon\n\nToca Pedir las que faltan (aparece mientras haya alguna que diga Falta pedirla). Vas a ver \"Mandamos N a revisión de Meta\".\n\n## Pedir una plantilla nueva\n\n1. Toca Pedir una nueva.\n2. ¿Para qué es? Elige Un aviso o Una promoción.\n3. Escribí el mensaje. Pon un nombre para reconocerla y el texto. Para un dato que cambia, escríbelo en \"Dato que cambia\" y toca Agregar al mensaje; después pon un ejemplo.\n4. Así lo va a ver el cliente: revísalo.\n5. Toca Mandar a revisión de Meta.\n\nReglas para que no la rechacen: los datos que cambian no pueden ir al principio ni al final, ni dos pegados, y cada uno necesita un ejemplo.\n\n## Mandar una plantilla desde una charla\n\n1. En la charla, toca Elegir plantilla (aparece cuando pasaron las 24 horas o cuando escribes primero con Nueva).\n2. Elígela y completa los datos.\n3. Toca Mandar plantilla.\n\n## El agente y las 24 horas\n\nEl agente responde cuando el cliente escribe, así que siempre está dentro de las 24 horas. Los avisos automáticos que salen más tarde (recordatorios, confirmaciones pasadas las 24 horas, \"sumó en su tarjeta\") usan plantillas: si no están aprobadas, no salen.\n\n## Si Meta la rechazó\n\nMira La plantilla fue rechazada."
+ },
+ {
+  "titulo": "Laboratorio de Pipo",
+  "descripcion": "Practicar charlas, probar el agente y ajustar cómo responde, sin mandarle nada a nadie.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "laboratorio",
+   "practicar charlas",
+   "probar el bot",
+   "probar el agente",
+   "cómo responde el bot",
+   "cómo responde el agente",
+   "instrucciones del bot",
+   "instrucciones del agente",
+   "saludo y cierre",
+   "correcciones",
+   "laboratorio del agente",
+   "entrenar el bot",
+   "entrenar el agente",
+   "corregir al bot",
+   "corregir al agente",
+   "cuándo responde",
+   "horario del bot",
+   "horario del agente",
+   "derivar a",
+   "a quién le pasa la charla"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/ajustes?seccion=laboratorio",
+  "link": "/general/el-bot/laboratorio-de-pipo",
+  "texto": "Es el lugar para practicar y para afinar el agente. No se manda nada a nadie. Está en Configuración → Laboratorio de Pipo.\n\nTiene cuatro partes. Practicar charlas es para todos; las otras tres, solo para dueños y administradores.\n\n## Practicar charlas\n\nPipo hace de cliente inventado de tu rubro (alguien que quiere sacar un turno, anotarse a una clase, reservar una mesa, comprar o alquilar) y al final te corrige.\n\n1. Ve a Configuración → Laboratorio de Pipo → Practicar charlas (desde el panel de Pipo, toca Laboratorio).\n2. Si tu negocio tiene más de un rubro, elige en ¿Qué querés practicar?.\n3. Toca Empezar y responde como lo harías con un cliente.\n\n## Probar el agente\n\nLe escribes al agente como si fueras un cliente y ves qué contesta, con tus horarios libres reales. No se guarda nada.\n\n1. Ve a Probar el agente.\n2. Escribe un mensaje de cliente.\n3. Si una respuesta no te gusta, toca Corregir y explica cómo debería contestar. La corrección queda en la lista y cambia las respuestas siguientes.\n\n## Cómo responde el agente\n\nAcá están las instrucciones del agente, las correcciones y el Saludo y cierre.\n\n- Con preguntas: contestas unas preguntas y Halyon arma las instrucciones.\n- Avanzado: escribirlas: las escribes tú.\n\nPruébalas en Probar el agente antes de guardar.\n\nEn Saludo y cierre eliges cómo se presenta la primera vez y cómo se despide. Si lo dejas vacío, saluda con el nombre del negocio y cierra con calidez (si se reserva online, deja el link para reservar).\n\n## Cuándo responde y a quién deriva\n\nAl final de Cómo responde el agente:\n- Cuándo responde: Siempre, Fuera del horario del negocio, En el horario del negocio o Elegir días y horas. Fuera de ese horario el agente no contesta y la charla queda para el equipo.\n- Derivar a…: cuando el agente pasa la charla a una persona, se la asigna a quien elijas (si nadie la tenía). Si tu negocio hace más de una cosa, eliges una persona para cada una. Aparece cuando hay más de una persona en el equipo.\n\nToca Guardar. Vale para toda la empresa. Si tienes más de un WhatsApp, arriba aparece para elegir General (todos) o un número: cada número hereda lo general hasta que le pongas algo propio (la tarea, las instrucciones, el saludo y el cierre, cuándo responde, las herramientas y a quién deriva).\n\n## Laboratorio del agente\n\nAntes de prender el agente, Pipo lo prueba con clientes inventados de tu rubro (los típicos y los difíciles: el que pide descuento, el enojado, el que se va de tema) y te dice en cuáles responde bien, en cuáles pide datos o deriva, y en cuáles inventó o no supo. Usa la IA de la empresa y tiene un límite de corridas por hora.\n\n## Si no puedes entrar\n\n- \"La IA está apagada para tu empresa\": se prende en Configuración → Automatizaciones.\n- \"El asistente no está habilitado para tu rol\": lo habilita el dueño en Configuración → Equipo y permisos.\n\nPrender o apagar el agente no está acá: está en Configuración → Automatizaciones. Mira Prender el agente en un número."
+ },
+ {
+  "titulo": "Días para reuniones",
+  "descripcion": "Elegir en qué días y horas el agente ofrece reuniones a tus clientes.",
+  "rubros": [
+   "ventas",
+   "inmobiliaria"
+  ],
+  "palabras": [
+   "días para reuniones",
+   "solo los días que marco",
+   "mi horario de atención",
+   "cuándo ofrece reuniones el agente",
+   "el agente no ofrece horarios",
+   "horarios para reuniones",
+   "agendar reunión por whatsapp",
+   "reunión con el agente",
+   "disponibilidad",
+   "días que puedo"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/agenda",
+  "link": "/general/el-bot/dias-para-reuniones",
+  "texto": "Cuando un cliente pide una reunión (en inmobiliaria, una visita) por WhatsApp, el agente le ofrece horarios de 30 minutos, sin pisar lo que ya tienes en la agenda. Tú eliges cuándo puede ofrecerlas.\n\nQuién puede: todos menos Solo lectura. Dónde: en Agenda, el botón Días para reuniones. En un negocio que solo da turnos, clases o reservas no aparece: ahí el agente da turnos, no reuniones.\n\n## Elegir los días\n\n1. En Agenda, toca Días para reuniones.\n2. En Cuándo ofrece reuniones, elige:\n   - Solo los días que marco (viene así): en Tocá los días en que podés, toca cada día en el calendario y elige de qué hora a qué hora (por ejemplo, de 15:00 a 18:00). Para sacar un día, toca el tacho.\n   - Mi horario de atención: ofrece reuniones en tu horario de atención de los próximos días hábiles. El horario se cambia en Configuración → Empresa.\n3. Toca Guardar.\n\nAbajo ves Lo que el agente ofrecería ahora, con los próximos horarios que propondría.\n\n## Para tener en cuenta\n\n- Sin días marcados, el agente no propone horarios: le dice al cliente que le escriben a la brevedad para coordinar, y te avisa.\n- Los días que ya pasaron se borran solos. Si usas Solo los días que marco, acuérdate de marcar los nuevos.\n- Sin Google Calendar conectado, las reuniones no llevan link de Meet ni quedan en tu calendario. Ahí mismo te lo avisa, con el link para conectarlo (mira Conectar Google Calendar y la casilla de mail).\n\nLas reuniones agendadas aparecen en la Agenda."
+ },
+ {
+  "titulo": "Sumar al equipo y elegir qué ve cada uno",
+  "descripcion": "Invitar a tu equipo y elegir qué puede ver y cambiar cada persona.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "invitar",
+   "sumar al equipo",
+   "agregar usuario",
+   "roles",
+   "permisos",
+   "perfil",
+   "a medida",
+   "qué ve cada rol",
+   "solo lo suyo",
+   "rol propio",
+   "sacar del equipo",
+   "quieren entrar",
+   "dejar entrar",
+   "recepción",
+   "atiende clientes",
+   "profesional",
+   "ventas",
+   "asesor comercial",
+   "solo lectura",
+   "reenviar invitación",
+   "no le llegó el mail",
+   "foto de perfil"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/ajustes?seccion=equipo",
+  "link": "/general/equipo-y-permisos/equipo-y-roles",
+  "texto": "Quién puede: dueños y administradores.\n\nDónde: Configuración → Equipo y permisos. Tiene dos pestañas: Personas y Roles y permisos.\n\n## Invitar a alguien\n\n1. En Personas, en Invitar a alguien, completa el mail (cualquiera, no hace falta Gmail) y su nombre.\n2. En Qué puede hacer, elige uno:\n   - Recepción (en turnos), Ventas (en ventas) o Asesor comercial (en inmobiliarias): lo básico de tu rubro. Por ejemplo, Recepción da y mueve los turnos de todos y atiende los chats y los clientes.\n   - A medida: eliges un perfil armado (Administración, Solo lectura u otro) o uno tuyo, donde decides sección por sección qué ve y qué cambia. Para crear uno nuevo, toca Armar un perfil nuevo.\n   - Dueño (solo si eres dueño): todo, también el plan, las conexiones y el equipo.\n3. Si das turnos o clases y esa persona atiende, marca Atiende clientes (va aparte de lo que puede hacer): aparece en tu página para sacar turno y en la agenda, con sus horarios. Si ya estaba en Quiénes atienden sin usar el CRM, elígela en ¿Es alguien que ya atiende? para que conserve sus turnos y horarios.\n4. Toca Invitar.\n\nA esa persona le llega un mail con el botón Crear mi contraseña y entrar: elige su contraseña y queda adentro. También puede entrar con Google, usando ese mismo mail. Hasta que entre, aparece con Todavía no entró.\n\nSi no le llegó el mail: en la persona que todavía no entró, toca Reenviar invitación (le llega de nuevo) o Copiar cómo entrar para mandárselo tú por WhatsApp.\n\nQuien atiende sin usar el CRM: en Atienden sin usar el CRM ves a las personas que están en tu página pero no entran al CRM. Si quieres que vean su agenda, dales acceso con su mail.\n\nEn la lista, el sello Dos pasos muestra quién tiene prendida la verificación en dos pasos. El dueño puede pedírsela a todo el equipo en Seguridad del equipo (viene apagado). Más en Entrar, contraseña y verificación en dos pasos.\n\nTambién puedes invitar en el primer ingreso, en el paso ¿Quién más trabaja con vos?.\n\n## Los perfiles por dentro\n\nLos nombres cambian según tu rubro:\n\n| Rol | Ventas | Inmobiliaria | Turnos |\n|---|---|---|---|\n| Dueño | Todo, también el equipo, las conexiones y el plan. | igual | igual |\n| Administración | Todo menos tocar a los dueños: reportes, configuración y equipo. | igual | igual |\n| El que atiende | Ventas: charlas, contactos, embudo, agenda y tareas. | Asesor comercial: consultas, clientes, visitas y charlas. | Recepción: turnos, clientes y charlas; da y mueve turnos de todos. |\n| El que opera | Operación: proyectos, entregas y tareas del equipo. | Gestión de propiedades: cargar, publicar y mantener las propiedades. | Profesional: atiende turnos y aparece en la agenda. |\n| Solo lectura | Puede ver, pero no cambiar nada. | igual | igual |\n\nAtiende clientes no es un perfil: se marca aparte, así una persona de Recepción también puede atender. Para cambiarlo después, usa el interruptor Atiende clientes de cada persona en Personas.\n\nLos roles se llaman igual en todas las pantallas: en tu menú, en Mis empresas, en el primer ingreso y acá.\n\n## Qué ve cada rol\n\nEn Roles y permisos → Qué ve cada rol, eliges para cada sección (Chats y Correo, Contactos, Embudo, Proyectos, Agenda, Tareas, Turnos):\n- No la ve\n- Solo mira\n- Puede cambiar\n\nDentro de cada rol, en Permisos especiales:\n- Ver montos y ventas\n- Ver reportes\n- Importar y exportar contactos\n- Usar el asistente de IA (Pipo)\n\nY en Qué ven las personas de … eliges si ven Todo lo de la empresa o Solo lo suyo (lo que tienen asignado y lo que n"
+ },
+ {
+  "titulo": "No puedo conectar el número de WhatsApp",
+  "descripcion": "Qué hacer si el número no queda conectado o aparece un error al conectarlo.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "no puedo conectar whatsapp",
+   "no aparece mi número",
+   "número ya en uso",
+   "código venció",
+   "falta terminar",
+   "no se terminó de conectar",
+   "error al conectar",
+   "ventana de meta",
+   "no se pudo abrir la conexión",
+   "no puedo conectar instagram",
+   "cuenta no profesional",
+   "no llegan los mensajes de instagram",
+   "no aparece mi página de facebook"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/ajustes?seccion=canales",
+  "link": "/general/problemas/no-puedo-conectar-whatsapp",
+  "texto": "## Síntoma\n\nIntentaste conectar el WhatsApp en Configuración → Canales y no quedó conectado: la ventana de Meta se cerró, aparece un error o la cuenta dice Falta terminar.\n\n## Causas posibles\n\n- Entraste con un Facebook que no administra la cuenta de WhatsApp Business del negocio, y por eso no aparece tu número.\n- El número ya está en uso: lo tienes en la app WhatsApp Business y elegiste \"Solo por el CRM\", o está conectado en otro sistema.\n- Usas la app WhatsApp común en vez de WhatsApp Business (para \"Sigo usando la app\" tiene que ser Business).\n- El código para escanear venció antes de que lo escanearas.\n- Cerraste la ventana de Meta antes de terminar. Halyon muestra \"No se terminó de conectar. Te dejamos qué hacer.\"\n- Tu plan ya usó todos los canales que incluye (el botón aparece apagado y dice \"Tu plan incluye … canales … y ya están todos\"). Suma un canal extra (desde el plan Negocio) o pasa a un plan con más canales en Configuración → Mi cuenta → Plan: mira Tu plan y pagos.\n- Ese número ya está conectado en otra empresa de Halyon (\"Esa cuenta ya está conectada en otra empresa.\").\n- Un problema momentáneo: \"No se pudo abrir la conexión. Probá de nuevo en un rato.\" o \"No pudimos confirmar la conexión. Probá de nuevo en un rato.\"\n- Tu rol no es dueño ni administrador: no ves el botón Conectar.\n\n## Qué probar\n\n1. Si la cuenta aparece como Falta terminar, tócala y toca Terminar. Sigue los pasos en la ventana de Meta desde donde quedaste.\n2. Si no aparece tu número en la ventana de Meta, ciérrala y vuelve a empezar entrando con el Facebook que administra la cuenta de WhatsApp Business del negocio.\n3. Si dice que el número ya está en uso:\n   - Si lo usas en la app WhatsApp Business, vuelve a conectar y elige Sigo usando la app WhatsApp Business.\n   - Si está en otro sistema, primero hay que sacarlo de ahí.\n4. Si el código venció, toca Conectar WhatsApp de nuevo y escanéalo apenas aparece, desde WhatsApp Business → Ajustes → Dispositivos vinculados.\n5. Si usas la app WhatsApp común, pásate a WhatsApp Business o elige Solo por el CRM con un número que no uses en el celular.\n6. Si el error dice \"Probá de nuevo en un rato\", espera unos minutos y vuelve a intentar.\n7. Si no ves el botón para conectar, pídeselo a quien administra Halyon en tu empresa.\n8. Si tu plan ya está completo, desconecta una cuenta que no uses, o suma un canal extra o cambia de plan en Configuración → Mi cuenta → Plan (lo hace el dueño, sin escribirnos).\n\nEn la ventana de conexión, abre ¿Algo no anduvo? Qué hacer para ver estas mismas ayudas.\n\n## Instagram o Facebook\n\n- Instagram dice que la cuenta no es profesional: en Instagram, Configuración → Tipo de cuenta → Cambiar a cuenta profesional, y vuelve a conectar.\n- Instagram quedó conectado pero no llegan los mensajes: en Instagram, Configuración → Mensajes → Herramientas conectadas, activa Permitir acceso a los mensajes.\n- No aparece tu página de Facebook: entra con el Facebook que es administrador de la página.\n- Cerraste la ventana antes de terminar: toca la cuenta y toca Terminar.\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon) contándonos qué mensaje te apareció."
+ },
+ {
+  "titulo": "El WhatsApp aparece desconectado",
+  "descripcion": "Qué hacer si la cuenta dice que hay que reconectar o dejaron de entrar mensajes.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "whatsapp desconectado",
+   "hay que reconectar",
+   "con problemas",
+   "no entran mensajes",
+   "dejaron de llegar mensajes",
+   "cuenta caída",
+   "reconectar whatsapp",
+   "sin recibir",
+   "hace más de 36 horas"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/ajustes?seccion=canales",
+  "link": "/general/problemas/whatsapp-desconectado",
+  "texto": "## Síntoma\n\nEn Configuración → Canales la cuenta de WhatsApp tiene un punto rojo o gris y dice Hay que reconectar, Con problemas o Desconectada. O dejaron de entrar mensajes a Chats. También te puede llegar el aviso de Cuentas conectadas.\n\n## Causas posibles\n\n- Hay que reconectar: Meta pidió volver a autorizar la cuenta (\"La conexión venció: hay que reconectar\").\n- Con problemas: la cuenta dejó de responder.\n- Desconectada: se desconectó desde Meta o desde la app del celular (\"Se desconectó desde Meta o desde la app\"), o alguien tocó Desconectar en Halyon.\n- Falta terminar: la conexión quedó a mitad de camino.\n- Aviso \"Hace más de 36 horas que no recibimos mensajes por esta cuenta. Revisá la conexión.\": puede que simplemente nadie haya escrito, o que la conexión se haya cortado.\n- Si usas la app WhatsApp Business además de Halyon: se borró el dispositivo vinculado desde el celular.\n\n## Qué probar\n\n1. Ve a Configuración → Canales y toca la cuenta de WhatsApp.\n2. Lee lo que dice debajo del estado: Halyon te explica qué pasó.\n3. Toca Reconectar (o Terminar, si dice \"Falta terminar\"). Son los mismos pasos que al conectar y las charlas quedan.\n4. Si usas la app WhatsApp Business, ten el celular a mano para escanear el código (WhatsApp Business → Ajustes → Dispositivos vinculados).\n5. Cuando vuelva a decir Conectada, mándate un mensaje de prueba desde otro celular y fíjate que entre a Chats.\n6. Si el aviso era de \"36 horas sin mensajes\" pero la cuenta dice Conectada, haz la misma prueba: si el mensaje entra, está todo bien.\n7. Después de reconectar, revisa que el agente siga prendido en ese número (Configuración → Automatizaciones).\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon) con el nombre de la cuenta y lo que dice en rojo."
+ },
+ {
+  "titulo": "El agente no responde",
+  "descripcion": "Las razones por las que el agente se queda callado y cómo destrabarlo.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "bot no responde",
+   "agente no responde",
+   "el bot no contesta",
+   "el agente no contesta",
+   "bot callado",
+   "agente callado",
+   "bot apagado",
+   "agente apagado",
+   "bot en pausa",
+   "agente en pausa",
+   "pide una persona",
+   "pasada al equipo",
+   "reactivar el bot",
+   "reactivar el agente",
+   "bot no anda en instagram",
+   "agente no anda en instagram"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/ajustes?seccion=automatizaciones",
+  "link": "/general/problemas/el-bot-no-responde",
+  "texto": "## Síntoma\n\nUn cliente escribe por WhatsApp y el agente no le contesta.\n\n## Causas posibles\n\n- La IA está apagada para la empresa. Sin IA, el agente no responde aunque su interruptor esté prendido.\n- El agente está apagado en ese número. Cada WhatsApp tiene su propio interruptor.\n- El agente está en pausa en esa charla. En la lista de Chats la charla dice en pausa y, adentro, \"Pausado en esta charla (lo pausó …)\". Pasa cuando alguien tocó Pausar el agente o La tomo yo.\n- La charla se pasó al equipo. Dice Pide una persona o \"Pasada al equipo\". Desde ahí el agente ya no contesta: sigue una persona. Pasa cuando el cliente pidió hablar con alguien o cuando el agente llegó a su límite de respuestas en esa charla.\n- Alguien del equipo respondió hace poco (en los últimos 30 minutos), desde Halyon o desde la app WhatsApp Business del celular. El agente no se mete en una charla que está atendiendo una persona.\n- El cliente mandó varios mensajes seguidos: el agente espera un momento y contesta una sola vez, al último.\n- Se terminó la IA del mes.\n- El número está desconectado o hay que reconectarlo.\n- No es WhatsApp: el agente responde solo por WhatsApp. En Instagram, Facebook y Correo contesta el equipo.\n\n## Qué probar\n\n1. Ve a Configuración → Automatizaciones (dueños y administradores):\n   - Fíjate que esté prendido IA prendida. Debajo está la barra \"Usaste X % de la IA incluida este mes\": si llegó al 100 %, se terminó la IA del mes y el agente vuelve el 1 del mes que viene.\n   - En Agente de WhatsApp, fíjate que esté prendido El agente responde en … para ese número. Si dice \"Primero prendé la IA.\" o \"… no está conectado: revisalo en Canales.\", arregla eso primero.\n2. Abre la charla en Chats:\n   - Si arriba dice \"Pausado en esta charla\" o \"Pasada al equipo.\", toca Que vuelva a responder.\n   - O entra a los tres puntos y toca Reactivar el agente. Eso también destraba una charla que se había pasado al equipo.\n3. Si alguien del equipo le acaba de responder, es normal que el agente espere: deja pasar 30 minutos desde la última respuesta de una persona.\n4. En Configuración → Canales, revisa que el número diga Conectada. Si no, mira El WhatsApp aparece desconectado.\n5. Si el agente se frena muy seguido en charlas largas, en Configuración → Automatizaciones → Frenar al agente si la charla se alarga puedes subir la cantidad de respuestas.\n6. Para ver cómo contesta sin molestar a nadie, pruébalo en Configuración → Laboratorio de Pipo → Probar el agente.\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon) con el nombre del cliente o el número y la hora del mensaje que no se contestó. Si no eres quien administra Halyon, primero consúltalo con esa persona."
+ },
+ {
+  "titulo": "No me llegan los avisos al celular",
+  "descripcion": "Qué revisar si no te llegan las notificaciones, también en iPhone.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "no llegan avisos",
+   "no llegan notificaciones",
+   "iphone notificaciones",
+   "avisos bloqueados",
+   "prender avisos no aparece",
+   "activar avisos no aparece",
+   "los avisos todavía no están activos",
+   "actualizar iphone",
+   "avisos sin sonido",
+   "no suena",
+   "notificaciones android"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/ajustes?seccion=notificaciones",
+  "link": "/general/problemas/no-llegan-avisos",
+  "texto": "## Síntoma\n\nEntran mensajes o turnos pero no te llega ningún aviso al celular (o a la compu).\n\n## Causas posibles\n\n- No prendiste los avisos en ese dispositivo. Se prenden en cada celular y en cada compu por separado. Dice Apagados en este dispositivo o Falta un paso.\n- iPhone sin instalar: Apple solo manda avisos a las apps agregadas a la pantalla de inicio (iOS 16.4 o más). Dice En el iPhone, primero agregá la app a la pantalla de inicio, con los pasos.\n- iPhone con iOS viejo (anterior a 16.4). Dice Tu iPhone necesita actualizarse.\n- Los bloqueaste alguna vez en el navegador. Dice Bloqueados en este navegador.\n- El navegador no recibe avisos. Dice Este navegador no recibe avisos.\n- Los avisos todavía no están activos en Halyon (es algo del servidor). Dice \"Los avisos al celular todavía no están activos…\" y no aparece el botón Activar avisos.\n- Está prendido Horario de silencio y es de noche.\n- Está prendido Solo lo mío y la charla no está asignada a ti.\n- Ese tipo de aviso está apagado (por ejemplo, Mensajes nuevos).\n- Con sonido apagado: llega, pero no suena.\n- El celular tiene las notificaciones de Halyon (o del navegador) apagadas, o está en modo No molestar.\n- Tu rol no ve esa sección: nunca te llegan avisos de lo que no puedes ver.\n\n## Qué probar\n\n1. Ve a Configuración → Mi cuenta → Avisos desde el celular donde quieres recibirlos.\n2. Lee el cartel de arriba y haz lo que dice:\n   - Apagados o Falta un paso: toca Activar avisos y elige Permitir.\n   - En iPhone: sigue los pasos que aparecen ahí (Safari → Compartir → Agregar a inicio → Agregar), ábrela desde el ícono nuevo y vuelve a esta pantalla. Mira Instalar la app.\n   - Tu iPhone necesita actualizarse: Ajustes → General → Actualización de software.\n   - Bloqueados: sigue los pasos que aparecen ahí y toca Ya los habilité.\n     - iPhone: Ajustes del iPhone → Notificaciones → busca Halyon → prende \"Permitir notificaciones\".\n     - Android con Chrome: toca el candado o los tres puntos al lado de la dirección → Permisos (o Configuración del sitio) → Notificaciones → \"Permitir\".\n   - Este navegador no recibe avisos: prueba con Chrome, Edge o Safari actualizados.\n3. Cuando diga Prendidos en este dispositivo, toca Probar. Te tiene que llegar un aviso de prueba.\n4. Revisa Horario de silencio, Solo lo mío y que el tipo de aviso esté prendido.\n5. En los ajustes del celular, revisa que Halyon (o el navegador) tenga las notificaciones permitidas y que no esté en No molestar.\n6. Si dice que los avisos todavía no están activos, no es algo que puedas arreglar tú: escríbenos a {{soporte}}.\n\nMientras tanto, todo lo que pasa queda en la campanita de la app.\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon) contándonos qué celular usas (iPhone o Android) y qué dice el cartel de Notificaciones."
+ },
+ {
+  "titulo": "No puedo mandar un mensaje porque pasaron 24 horas",
+  "descripcion": "Cómo escribirle a un cliente cuando WhatsApp solo deja mandar una plantilla.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "pasaron 24 horas",
+   "ventana de 24 horas",
+   "no me deja responder",
+   "no aparece responder",
+   "elegir plantilla",
+   "escribir primero",
+   "mandar plantilla",
+   "no puedo escribirle a un cliente"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/chats",
+  "link": "/general/problemas/pasaron-24-horas",
+  "texto": "## Síntoma\n\nEn una charla de WhatsApp aparece \"Pasaron más de 24 horas desde su último mensaje. WhatsApp solo deja escribirle con una plantilla aprobada.\" y no está la opción Responder (solo se pueden dejar notas).\n\n## Por qué pasa\n\nEs una regla de WhatsApp, no de Halyon. Puedes escribirle libremente a un cliente durante 24 horas desde su último mensaje. Pasado ese tiempo, o si quieres escribirle primero, WhatsApp solo deja mandar una plantilla: un mensaje que Meta aprobó antes. Cuando el cliente responde, la charla vuelve a quedar abierta por otras 24 horas.\n\nCuando falta poco para que se cierre, la charla avisa: \"Quedan … para responder sin plantilla.\"\n\n## Qué probar\n\n1. En la charla, toca Elegir plantilla.\n2. Elige una de la lista y completa los datos que cambian (por ejemplo, el nombre).\n3. Toca Mandar plantilla. Vas a ver \"Plantilla enviada. Cuando responda, vuelve a quedar abierta la charla.\"\n4. Cuando el cliente conteste, ya puedes escribirle normal.\n\nSi el selector dice:\n- \"Todavía no hay plantillas aprobadas\": hay que pedirlas en Configuración → Canales → Plantillas de WhatsApp. Si no eres dueño ni administrador, pídeselo a quien administra Halyon. Mira Plantillas de WhatsApp y la ventana de 24 horas.\n- \"WhatsApp no está conectado\": hay que conectar o reconectar el número en Configuración → Canales.\n- \"No pudimos traer las plantillas\": prueba de nuevo en un rato.\n\nSi al mandar aparece \"WhatsApp no aceptó la plantilla. Revisá que esté aprobada.\", mira La plantilla fue rechazada.\n\nLas plantillas son solo de WhatsApp: en Instagram y Facebook Halyon no las usa.\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon)."
+ },
+ {
+  "titulo": "La plantilla fue rechazada",
+  "descripcion": "Por qué Meta rechaza una plantilla y cómo pedirla de nuevo para que la aprueben.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "plantilla rechazada",
+   "meta rechazó",
+   "plantilla pausada",
+   "plantilla deshabilitada",
+   "whatsapp no aceptó la plantilla",
+   "formato no válido",
+   "promoción",
+   "pedir plantilla"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/ajustes?seccion=canales",
+  "link": "/general/problemas/plantilla-rechazada",
+  "texto": "## Síntoma\n\nEn Configuración → Canales → Plantillas de WhatsApp una plantilla dice Rechazada, Pausada o Deshabilitada. O, al mandarla desde una charla, aparece \"WhatsApp no aceptó la plantilla. Revisá que esté aprobada.\"\n\n## Causas posibles\n\nDebajo de la plantilla rechazada aparece el motivo que dio Meta:\n\n- \"El formato no es válido (revisá los datos variables).\"\n- \"El texto no corresponde al tipo elegido (aviso o promoción).\"\n- \"Meta la vio como promoción: pedila como promoción.\"\n- \"El tipo elegido no corresponde al texto.\"\n- \"Meta la consideró inapropiada.\" o \"Meta la consideró engañosa.\"\n\nTambién puede pasar que:\n- Todavía esté En revisión (suele tardar de unos minutos a unas horas) y por eso no se puede usar.\n- Meta la haya pausado o deshabilitado porque muchos clientes la bloquearon o la marcaron.\n\n## Qué probar\n\n1. Ve a Configuración → Canales y baja hasta Plantillas de WhatsApp. Si tienes varios números, elige el número arriba a la derecha (cada número tiene sus plantillas).\n2. Lee el motivo en rojo debajo de la plantilla.\n3. Toca Pedir una nueva y ármala de nuevo:\n   1. ¿Para qué es? Elige Un aviso (algo que el cliente pidió o hizo: turno, pedido, pago) o Una promoción (ofertas, novedades o volver a escribirle a alguien). Si Meta dijo que era promoción, elige Una promoción.\n   2. Escribí el mensaje. Los datos que cambian (nombre, día) se suman con Agregar al mensaje. No pueden ir al principio ni al final, ni dos pegados, y cada uno necesita un ejemplo.\n   3. Mira Así lo va a ver el cliente y toca Mandar a revisión de Meta.\n4. Evita palabras que suenen a engaño o presión (\"urgente\", \"ganaste\", \"último aviso\") y no pidas datos sensibles.\n5. Si es una de las plantillas que Halyon ya trae armadas y dice Falta pedirla, toca Pedir las que faltan.\n6. Mientras tanto, si el cliente te escribió en las últimas 24 horas, puedes responderle con texto libre sin plantilla.\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon) con el nombre de la plantilla y el motivo que aparece."
+ },
+ {
+  "titulo": "Una persona del equipo no ve algo",
+  "descripcion": "Qué revisar si alguien del equipo no ve una sección, unas charlas o unos datos.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "no ve",
+   "no aparece la sección",
+   "permisos",
+   "tu rol no tiene acceso",
+   "no puede responder",
+   "solo lectura",
+   "no ve los montos",
+   "no ve reportes",
+   "no ve productos",
+   "no ve configuración",
+   "no ve las charlas de otros",
+   "solo lo suyo",
+   "no ve una tarea",
+   "tareas del dueño",
+   "tareas por jerarquía"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/ajustes?seccion=equipo&pestana=roles",
+  "link": "/general/problemas/permisos",
+  "texto": "## Síntoma\n\nAlguien del equipo no ve una sección del menú, no ve ciertas charlas o datos, o le aparece \"Tu rol no tiene acceso a …\". Por ejemplo: no ve montos, no puede responder, no ve Reportes o Productos.\n\n## Causas posibles\n\n- Su rol tiene esa sección en No la ve (o en Solo mira, y por eso no puede cambiar nada).\n- Está en Qué ven las personas de … con Solo lo suyo: ve lo que tiene asignado y lo que no tiene a nadie, no lo de sus compañeros.\n- No ve una tarea: las tareas van por jerarquía. Cada uno ve las de su nivel y las de los de abajo, nunca las de arriba: administración no ve las de los dueños, y el resto del equipo no ve las de administración ni las de los dueños. Esto no se cambia con los permisos: si alguien tiene que verla, asígnasela a esa persona o déjala sin nadie asignado. Mira Tareas.\n- Le falta un permiso especial: Ver montos y ventas, Ver reportes, Importar y exportar contactos o Usar el asistente de IA.\n- Es de Solo lectura: puede ver las charlas pero no responder (\"Tu usuario es de solo lectura…\").\n- Hay cosas que son solo para dueños y administradores: Empresa, Equipo y permisos, Canales, Automatizaciones, Conexiones, Configurar turnos, Productos y Proyectos. Reportes también, salvo que tenga el permiso Ver reportes.\n- Entró con otra cuenta o está mirando otra empresa (si tiene más de una).\n- La sección no corresponde al rubro de la empresa (por ejemplo, Embudo en un negocio solo de turnos).\n\n## Qué probar\n\n1. Si eres quien administra, ve a Configuración → Equipo y permisos → Personas y fíjate qué rol tiene esa persona.\n2. En Roles y permisos → Qué ve cada rol, busca su rol y cambia la sección a Solo mira o Puede cambiar.\n3. Si no ve lo de sus compañeros, en Qué ven las personas de … elige Todo.\n4. Si no ve montos, reportes o a Pipo, abre Permisos especiales de su rol y prende lo que corresponda.\n5. Pídele que cierre la sesión y vuelva a entrar, o que recargue la página.\n6. Si no eres quien administra, pídeselo a esa persona: \"Si lo necesitás para tu trabajo, pedíselo a quien administra el CRM.\"\n\nLos cambios valen para todas las personas con ese rol. Si quieres algo solo para una persona, crea un rol propio.\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon) con el mail de la persona y qué no ve."
+ },
+ {
+  "titulo": "Pipo dice que la IA está apagada o que se terminó el cupo",
+  "descripcion": "Qué significa cada mensaje de la IA y cómo se vuelve a prender.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "ia apagada",
+   "pipo no anda",
+   "se terminó la ia",
+   "cupo de ia",
+   "uso de ia del mes",
+   "barra de uso",
+   "el asistente no está habilitado",
+   "usaste mucho la ia",
+   "vas muy rápido con la ia",
+   "archivo muy pesado",
+   "la ia no respondió",
+   "prender la ia"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/ajustes?seccion=automatizaciones",
+  "link": "/general/problemas/ia-apagada-o-sin-cupo",
+  "texto": "## Síntoma\n\nAl usar Pipo, proponer una respuesta o practicar, aparece uno de estos mensajes:\n\n- \"La IA está apagada para tu empresa. Se prende en Configuración → Automatizaciones.\"\n- \"Se terminó el uso de IA incluido este mes. El CRM sigue andando; la IA vuelve el mes que viene o si Halyon amplía el cupo.\"\n- \"El asistente de IA no está habilitado para tu rol.\"\n- \"Vas muy rápido con la IA 🙂 Esperá un minuto y probá de nuevo.\"\n- \"Usaste mucho la IA en poco tiempo. Esperá unos minutos y probá de nuevo.\"\n- \"El audio pesa más de 16 MB\" o \"La imagen pesa más de 8 MB\".\n- \"No pudimos revisar el uso de IA de este mes. Probá de nuevo en un rato; el resto del CRM sigue andando.\"\n- \"La IA no respondió. Probá de nuevo en un rato.\"\n\n## Causas posibles\n\n- La IA está apagada para toda la empresa. Con la IA apagada tampoco responde el agente.\n- Se terminó la IA del mes: cada plan incluye un uso de IA por mes. Al llegar al 80 % le llega un aviso a quien administra; al 100 %, el agente y Pipo se pausan hasta el mes que viene. El resto de Halyon sigue andando.\n- Tu rol no tiene el permiso \"Usar el asistente de IA\": lo prende o lo apaga el dueño.\n- Muchos pedidos seguidos: hay un límite por persona, por minuto y cada 10 minutos, para cuidar el uso.\n- Un archivo muy pesado: la IA recibe audios de hasta 16 MB e imágenes de hasta 8 MB.\n- Un problema momentáneo de la IA o de la conexión.\n\n## Qué probar\n\n1. Si dice que la IA está apagada:\n   - Si eres dueño o administrador, ve a Configuración → Automatizaciones → IA de la empresa y prende IA prendida.\n   - Si no, pídeselo a quien administra Halyon.\n2. Si dice que se terminó la IA del mes, mira la barra \"Usaste X % de la IA incluida este mes\" en Configuración → Automatizaciones → IA de la empresa (debajo de \"IA prendida\") o en Configuración → Mi cuenta → Plan. La IA vuelve sola el 1 del mes que viene. Si la necesitas antes, escríbenos a {{soporte}}. Más detalle en Cuánta IA te queda este mes.\n3. Si dice que no está habilitado para tu rol, pídele al dueño que lo prenda en Configuración → Equipo y permisos → Roles y permisos, en Permisos especiales → Usar el asistente de IA.\n4. Si dice que vas muy rápido o que usaste mucho la IA en poco tiempo, espera un minuto (o unos minutos) y prueba de nuevo.\n5. Si dice que el archivo pesa mucho, manda uno más liviano (un audio más corto o una foto más chica).\n6. Si dice \"Probá de nuevo en un rato\", espera unos minutos. Mientras tanto, el resto de Halyon anda igual.\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon). Si no eres quien administra Halyon, primero consúltalo con esa persona."
+ },
+ {
+  "titulo": "No puedo conectar Google Calendar",
+  "descripcion": "Qué hacer con el cartel de app no verificada, el acceso bloqueado o si se desconectó.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "google calendar",
+   "no puedo conectar google",
+   "google no dejó conectar esa cuenta",
+   "volver a conectar",
+   "quedó a medias",
+   "app no verificada",
+   "google no verificó esta app",
+   "acceso bloqueado",
+   "error 403",
+   "se desconectó google",
+   "meet no se crea",
+   "sincronizar google",
+   "no se pudo conectar google calendar"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/ajustes?seccion=conexiones",
+  "link": "/general/problemas/google-calendar",
+  "texto": "## Síntoma\n\nHalyon te dice qué pasó, con un mensaje distinto para cada caso:\n\n- \"Google no dejó conectar esa cuenta\": Google mostró que la app no está verificada, o que el acceso está bloqueado, o se tocó Volver o Cancelar.\n- \"Google Calendar se desconectó\": estaba conectado y dejó de andar. En Configuración → Conexiones dice Se desconectó y el botón es Volver a conectar. En la Agenda, Sincronizar con Google Calendar avisa lo mismo.\n- \"La conexión con Google quedó a medias\": pasó mucho tiempo o se abrió en otra pestaña.\n- \"No se pudo conectar Google Calendar\": otro problema.\n\n## Causas posibles\n\n- Google todavía no terminó de verificar la app de Halyon. Mientras tanto:\n  - Google muestra el cartel de \"app no verificada\". Es esperable y es seguro seguir.\n  - Solo pueden conectar las cuentas de Google que Halyon cargó como autorizadas. Si la tuya no está, Google dice que el acceso está bloqueado.\n  - La conexión se corta sola a los 7 días y hay que volver a conectar.\n- Se quitó el permiso desde la cuenta de Google.\n- Tu rol no es dueño ni administrador.\n- Google no respondió en ese momento.\n\n## Qué probar\n\nSi dice \"Google no dejó conectar esa cuenta\":\n1. Toca Conectar Google Calendar de nuevo y elige tu cuenta.\n2. Si aparece el cartel de que Google no verificó la app, toca Continuar (en algunas pantallas, primero Configuración avanzada y después Ir a …) y acepta el permiso del calendario (si hay una casilla, tíldala).\n3. Si Google dice acceso bloqueado, tu cuenta no está autorizada todavía: escríbenos a {{soporte}} con el mail de Google que quieres conectar y la habilitamos.\n\nSi dice \"Google Calendar se desconectó\":\n1. Ve a Configuración → Conexiones y toca Volver a conectar.\n2. Elige la misma cuenta y acepta el permiso. En un minuto queda como antes.\n\nSi dice \"quedó a medias\": toca Conectar Google Calendar otra vez y termina en la misma ventana.\n\nSi dice \"No se pudo conectar\" o \"Google Calendar no respondió\": espera unos minutos y prueba de nuevo (en la Agenda, Sincronizar con Google Calendar).\n\nMientras tanto, las reuniones se siguen guardando en Halyon, sin Meet.\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon) con el mail de Google que quieres conectar."
+ },
+ {
+  "titulo": "No puedo entrar",
+  "descripcion": "Qué hacer si la contraseña no anda, no llega el link o el código, o te aparecen los pasos para crear una cuenta.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "no puedo entrar",
+   "contraseña incorrecta",
+   "el mail o la contraseña no coinciden",
+   "olvidé la contraseña",
+   "no me llega el link",
+   "no me llega el código",
+   "código de dos pasos",
+   "ya tenés una cuenta con ese mail",
+   "ya tienes una cuenta con ese mail",
+   "continuar con google no anda",
+   "link vencido",
+   "muchos intentos",
+   "cuenta no registrada",
+   "se completaron los lugares de la beta",
+   "ya no formás parte del equipo"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/login",
+  "link": "/general/problemas/no-puedo-entrar",
+  "texto": "## \"El mail o la contraseña no coinciden\"\n\n- Revisa que sea el mail con el que te invitaron (sin espacios de más).\n- Si no te acuerdas o nunca creaste una contraseña (entrabas con Google o con un link), toca ¿Olvidaste tu contraseña? y créala con el link que te llega al mail.\n- Después de muchos intentos seguidos, hay que esperar unos minutos (o crear una nueva).\n\n## No me llega el link o el código\n\n- Mira en spam o promociones y espera un par de minutos.\n- El código vence a los 10 minutos y el link sirve una sola vez: si venció, pide otro.\n- Mandame otro código se habilita pasado un minuto. Si pediste muchos, espera una hora.\n- Si no te llega nada, puede que ese mail no esté invitado: pídele acceso a quien maneja Halyon en tu empresa.\n\n## \"Ya tenés una cuenta con ese mail\" al tocar Continuar con Google\n\nEse mail ya tiene contraseña. Entra con tu mail y tu contraseña: Google queda unido a esa misma cuenta y la próxima vez puedes entrar de las dos formas.\n\n## Me pide un código cada vez que entro\n\nEs la verificación en dos pasos: pide el código en un dispositivo nuevo o después de Salir. Si no cierras sesión, no lo vuelve a pedir en ese dispositivo. Si tu empresa la pide a todo el equipo, no se puede apagar. Más en Entrar, contraseña y verificación en dos pasos.\n\n## Me aparecen los pasos para crear una cuenta\n\nEntraste con un mail que no está en ninguna empresa de Halyon, y por eso te ofrece crear la tuya.\n\n- Si te invitaron: toca Entrar con otra cuenta y entra con el mail de la invitación. Si no lo encuentras, pídele a quien administra Halyon en tu empresa que te invite con este mail.\n- Si quieres tu propia cuenta: sigue los pasos. Mira Crear tu cuenta.\n\n## \"Se completaron los lugares de la beta\"\n\nLa beta tiene 100 lugares y ya se ocuparon todos, así que por ahora no se pueden crear cuentas nuevas. Si te invitaron a una empresa que ya usa Halyon, esto no te afecta: entra con el mail de la invitación. Si quieres tu propia cuenta, escríbenos y te avisamos cuando abramos más lugares.\n\n## \"Ya no formás parte del equipo de …\"\n\nQuien administra esa empresa te sacó del equipo. Si es un error, pídele que te vuelva a sumar.\n\nSi nada de esto funciona, escríbenos a {{soporte}}."
+ },
+ {
+  "titulo": "Glosario",
+  "descripcion": "Las palabras de Halyon explicadas en una línea.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "glosario",
+   "qué significa",
+   "qué es una oportunidad",
+   "qué es el embudo",
+   "qué es una plantilla",
+   "ventana de 24 horas",
+   "derivar",
+   "semáforo",
+   "sello",
+   "gift card",
+   "nota interna",
+   "charla"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/hoy",
+  "link": "/general/glosario",
+  "texto": "Charla: una conversación con un cliente por WhatsApp, Instagram o Facebook. Están en Chats.\n\nDerivar: cuando el agente deja de contestar en una charla y la pasa al equipo para que siga una persona. Pasa si el cliente pide hablar con alguien o si el agente no puede resolver algo. La charla aparece con Pide una persona. Mira Pasar la charla a una persona.\n\nEmbudo: las etapas por las que pasa una venta, desde que alguien consulta hasta que compra o se descarta (por ejemplo, Nuevo → Contactado → Interesado → Propuesta → Cerrado). En inmobiliaria se llama Consultas. Mira El embudo de ventas.\n\nGift card: una tarjeta de regalo con un código, por un monto en pesos o por un servicio. Se usa en el mostrador y, una vez usada, no se puede volver a usar. Mira Fidelización y gift cards.\n\nNota interna: un mensaje dentro de la charla que ve solo el equipo. Al cliente no le llega.\n\nOportunidad: algo concreto que alguien podría comprarte (por ejemplo, \"una web con catálogo para el pet shop\"). Vive en el embudo, tiene una etapa y un próximo paso. En inmobiliaria se llama consulta.\n\nPlantilla: un mensaje de WhatsApp que Meta aprobó antes. Es la única forma de escribirle a un cliente primero o después de 24 horas. Tiene partes fijas y datos que cambian (el nombre, el día). Mira Plantillas de WhatsApp y la ventana de 24 horas.\n\nPróximo paso: lo siguiente que hay que hacer con una oportunidad, con fecha. Sin próximo paso, la oportunidad se enfría.\n\nRol o perfil: qué puede ver y hacer cada persona del equipo (Dueño, Recepción, Ventas, o uno a medida como Administración o Solo lectura). Atiende clientes se marca aparte.\n\nSello: cada visita que suma en la tarjeta de fidelidad de un cliente. Cuando junta todos, gana el premio. Algunos negocios usan puntos en vez de sellos.\n\nSemáforo: cómo viene el interés de una oportunidad. Verde (Con interés): avanzar. Amarillo (Más adelante): seguimiento con fecha. Rojo (No encaja): cerrar amable y seguir.\n\nVentana de 24 horas: la regla de WhatsApp que deja responder libremente durante 24 horas desde el último mensaje del cliente. Después, solo se puede escribir con una plantilla. Cuando el cliente contesta, se vuelve a abrir."
+ },
+ {
+  "titulo": "¿Qué tipo de negocio tienes?",
+  "descripcion": "Cada rubro tiene sus pantallas, sus guías y sus problemas frecuentes. Elige el tuyo.",
+  "rubros": [
+   "todos"
+  ],
+  "palabras": [
+   "rubro",
+   "tipo de negocio",
+   "por rubro",
+   "turnos",
+   "clases",
+   "ventas",
+   "inmobiliaria",
+   "restaurante",
+   "mesas"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/hoy",
+  "link": "/rubros",
+  "texto": "Halyon se arma según tu negocio. Elige el tuyo:\n\n- Turnos y estética: peluquerías, estética, uñas, barberías, consultorios y todo lo que se atiende con turno de a uno.\n- Clases: estudios de yoga, pilates, gimnasios y talleres con clases con cupo, alumnos fijos y planes por semana.\n- Ventas y servicios: negocios que venden productos o servicios y siguen cada consulta hasta cerrarla.\n- Inmobiliarias: la cartera de propiedades y las consultas de quienes buscan.\n- Mesas y restaurantes: reservas de mesa (en desarrollo).\n\nLo que sirve para todos (Chats, el agente, el equipo, los avisos) está en Lo básico para todos."
+ },
+ {
+  "titulo": "Turnos y estética",
+  "descripcion": "Si tienes un negocio de turnos, esto es lo tuyo.",
+  "rubros": [
+   "turnos"
+  ],
+  "palabras": [
+   "turnos",
+   "estética",
+   "peluquería",
+   "uñas",
+   "barbería",
+   "consultorio",
+   "turnos de a uno",
+   "sacar turno"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/turnos",
+  "link": "/rubros/turnos",
+  "texto": "Para peluquerías, estética, uñas, barberías, consultorios y todo lo que se atiende con turno de a uno. En el menú de Halyon, tu sección se llama Turnos.\n\n## Tus guías\n\n1. Configurar turnos: tipo de negocio, horarios, servicios, quiénes atienden, recordatorios y reglas.\n2. Qué servicios hace cada profesional: si no todos hacen todo.\n3. Dar, confirmar y mover turnos: el día a día de la agenda.\n4. Feriados, cierres y vacaciones.\n5. Tu página para sacar turno: el link que compartes para que te saquen turno solos.\n6. Confirmación y avisos por WhatsApp: confirmar, recordar y avisar cambios.\n7. Fidelización y gift cards: la tarjeta de sellos o puntos y las tarjetas de regalo.\n8. Corregir un turno o la asistencia: cuando algo se cargó mal.\n\nEstas guías también les sirven a los estudios de clases y a los restaurantes: por eso cada una dice para quién es.\n\n## Problemas frecuentes de turnos\n\n- Un cliente no recibió la confirmación del turno\n- No aparece un feriado o quiero abrir un feriado\n\n## Lo que sirve para todos\n\n- Conectar WhatsApp y Chats\n- Prender el agente: el agente puede dar turnos por WhatsApp.\n- Plantillas de WhatsApp y la ventana de 24 horas: las necesitan los recordatorios y los avisos.\n- Problemas frecuentes generales"
+ },
+ {
+  "titulo": "Configurar turnos",
+  "descripcion": "Tipo de negocio, horarios, servicios, quiénes atienden, recordatorios y reglas, en un solo lugar.",
+  "rubros": [
+   "turnos",
+   "clases",
+   "mesas"
+  ],
+  "palabras": [
+   "configurar turnos",
+   "pestañas",
+   "promo",
+   "combo",
+   "combos",
+   "compartir promo",
+   "descuento",
+   "precio tachado",
+   "oferta",
+   "servicios",
+   "cargar servicios",
+   "quiénes atienden",
+   "profesionales",
+   "qué servicios hace",
+   "servicios por profesional",
+   "quién hace cada servicio",
+   "sacar del equipo",
+   "horarios de atención",
+   "tipo de negocio",
+   "cambiar tipo de negocio",
+   "recordatorio",
+   "confirmación automática",
+   "anticipación",
+   "cada cuánto empieza un turno",
+   "reservas por persona",
+   "tope de reservas",
+   "planes",
+   "planes por semana"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/turnos/configurar",
+  "link": "/rubros/turnos/configurar",
+  "texto": "Todo lo de tus turnos se configura en un solo lugar: Configurar turnos (en un estudio de clases, Configurar clases; en un restaurante, Configurar reservas).\n\nQuién puede: dueños y administradores.\n\nCómo llegar: en la sección Turnos (o Clases, o Reservas), toca Configurar arriba. También desde Configuración → Turnos.\n\nEstá en tres pestañas: Horarios y feriados, Servicios y quién atiende y Reglas y recordatorios. Tu página para sacar turno y la fidelización tienen su propio lugar en Configuración (ver abajo).\n\n## Tipo de negocio\n\nHay tres tipos: Turnos de a uno, Clases con cupo y Reserva de mesas. Se elige una sola vez, al darte de alta, y con eso se arman tu sección, tu página pública y el agente.\n\nLo ves en Configuración → Empresa, en Tipo de negocio. Los otros aparecen cerrados: para sumar otro, pídelo desde ahí (se abre un mail a {{soporte}} con el pedido ya escrito).\n\n## Horarios y feriados\n\n1. Horarios de atención. Los días y horas en que atiendes. Toca Guardar horarios. Solo se dan turnos dentro de estos horarios.\n2. Feriados, cierres y vacaciones. Mira Feriados, cierres y vacaciones.\n\n## Servicios y quién atiende\n\n1. Mesas (solo restaurantes). Toca + Mesa para cargar cada una.\n2. Servicios (en clases, Clases y servicios):\n   1. Toca + Servicio (o + Clase).\n   2. Completa Nombre, Cuánto dura, Precio y, si quieres, Descripción.\n   3. Deja prendido Se puede sacar online si quieres que aparezca en tu página.\n   4. Para una clase, prende Es una clase con cupo y completa Lugares por clase y Días y horas.\n   5. Toca Guardar.\n3. Promo de un servicio. En el servicio, toca Promo. Elige Un porcentaje (por ejemplo, 20 %) o Un precio, y si quieres, Desde, Hasta, Solo algunos días y una Etiqueta (por ejemplo, \"Promo de primavera\"). Toca Guardar promo. En tu página se ve el precio anterior tachado y el nuevo, y el agente lo menciona. Para terminarla, Sacar la promo. Con la promo guardada, Compartir la promo copia (o comparte, en el celular) el texto con el link al servicio, para tus estados, Instagram o tu lista de difusión.\n   - Combos. Para juntar varios servicios en un turno (por ejemplo, Manicura + Depilación), crea un servicio nuevo con su nombre y prende Es un combo: marca los que incluye (de 2 a 6, turnos de a uno). Te sugiere la duración sumada y le pones su precio (y, si quieres, su promo). En tu página dice Incluye Manicura + Depilación y el agente también lo sabe.\n4. Planes por semana (solo clases). Los planes de 1, 2 o 3 veces por semana para los que vienen fijos. Mira Clases fijas y planes por semana.\n5. Quiénes atienden. Son personas de tu equipo: las que tienen marcado Atiende clientes en Configuración → Equipo y permisos (mira Sumar al equipo). Las que usan el CRM llevan Usa el CRM; a las otras les puedes dar entrada con Darle acceso al CRM. Para alguien que atiende pero no va a usar el CRM, escribe su nombre en Alguien que atiende sin usar el CRM y toca + Agregar. En cada persona, toca Editar para ver sus opciones (cómo se ve en tu página, Qué servicios hace, el color y, si tiene otro horario, Tiene su propio horario → Guardar su horario); al terminar, Listo. Si sacas a alguien (Sacar del equipo), sus turnos por venir pasan a quien esté libre a esa hora; los que no se pueden pasar quedan sin asignar (y guardan su lugar) y Halyon te dice cuántos, para que los acomodes. Tu página deja de nombrarla.\n\n### Qué servicios hace cada profesional\n\nSi no todos hacen todo, en Editar → Qué servicios hace destildas los que esa persona no hace"
+ },
+ {
+  "titulo": "Qué servicios hace cada profesional",
+  "descripcion": "Si no todos hacen todo, elige qué servicios hace cada persona y solo se ofrecen con ella.",
+  "rubros": [
+   "turnos",
+   "clases"
+  ],
+  "palabras": [
+   "qué servicios hace",
+   "servicios por profesional",
+   "quién hace cada servicio",
+   "cada profesional sus servicios",
+   "no hace ese servicio",
+   "solo algunos servicios",
+   "profesional",
+   "quiénes atienden",
+   "elegir con quién",
+   "hace todos"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/turnos/configurar",
+  "link": "/rubros/turnos/servicios-por-profesional",
+  "texto": "Si en tu negocio no todos hacen todo (por ejemplo, una persona corta el pelo y otra hace uñas), eliges qué servicios hace cada una. Así nadie saca un turno de uñas con quien solo corta el pelo.\n\nQuién puede: dueños y administradores.\n\n## Elegir qué servicios hace\n\n1. En Turnos, toca Configurar y entra en la pestaña Servicios y quién atiende.\n2. En Quiénes atienden, toca Editar en la persona.\n3. En Qué servicios hace, destilda los que no hace. Se guarda solo: ves \"…: guardé qué servicios hace\".\n4. Toca Listo.\n\nRepítelo con cada persona que no haga todos los servicios.\n\n## Cómo funciona\n\n- Mientras no destildes nada, dice \"Hace todos\" y se le ofrece cualquier servicio.\n- Cuando eliges, dice \"Solo se le ofrecen estos\". En la agenda, en tu página para sacar turno y en lo que ofrece el agente por WhatsApp, cada servicio se da solo con quien lo hace.\n- Tiene que hacer al menos un servicio. Si alguien ya no atiende, apágalo con el interruptor de su fila en Quiénes atienden.\n- Si vuelves a tildar todos, queda otra vez en \"Hace todos\".\n- Qué servicios hace aparece cuando tienes dos servicios o más. Las clases con cupo no cuentan: es para los servicios que se dan de a uno.\n\nMás sobre servicios y personas en Configurar turnos."
+ },
+ {
+  "titulo": "Dar, confirmar y mover turnos",
+  "descripcion": "Agendar un turno, confirmarlo, marcar cómo salió, moverlo o cancelarlo.",
+  "rubros": [
+   "turnos",
+   "clases"
+  ],
+  "palabras": [
+   "semana",
+   "ver la semana",
+   "quién atiende",
+   "a nombre de",
+   "para otra persona",
+   "novedades de turnos",
+   "dar un turno",
+   "agendar turno",
+   "sacar turno",
+   "confirmar turno",
+   "para confirmar",
+   "vino",
+   "atendido",
+   "no vino",
+   "mover turno",
+   "cambiar día u hora",
+   "cancelar turno",
+   "reprogramar",
+   "sobreturno",
+   "otro horario",
+   "entró uno nuevo",
+   "avisarle al cliente",
+   "guardar como cliente"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/turnos",
+  "link": "/rubros/turnos/dia-a-dia",
+  "texto": "La sección Turnos muestra tu agenda de turnos. Arriba dice cuántos turnos hay hoy y cuántos faltan confirmar. Para cambiar de día: Hoy, las flechas o el calendario.\n\n## La semana\n\nToca Semana (al lado de Configurar) para ver los siete días juntos. En un negocio de turnos, esta es la agenda: no hay una sección Agenda aparte.\n\n- En Quién atiende eliges Todos o una persona. Cada turno va del color de quien atiende; con una sola persona elegida se lee todo (nombre, hora y servicio).\n- Toca un día para verlo en detalle, o un turno para abrirlo.\n- Toca un hueco libre para dar un turno ahí (o usa el botón derecho para ver lo que hay).\n- Por día te vuelve a la vista de un día. En el celular, la semana se ve como lista.\n\n## Dar un turno\n\n1. Toca + Turno (o toca un horario libre).\n2. En Cliente, escribe el nombre (o busca uno que ya esté) y el teléfono, para poder avisarle por WhatsApp.\n3. Elige Servicio, Día, Con quién (o Con quien esté libre) y Horario.\n4. Si el turno es para otra persona (por ejemplo, el hijo de tu clienta), toca Es para otra persona y escribe su nombre en A nombre de. Los avisos le siguen llegando a quien lo pidió.\n5. Toca Agendar turno.\n\nA nombre de otra persona: en la agenda se ve el nombre de quien viene, y en el panel del turno dice, por ejemplo, \"A nombre de Marcos · lo pidió Lucía\". Si el cliente se lo dice al agente por WhatsApp (\"es para Marcos\"), el agente lo guarda igual.\n\nSi el horario está ocupado o el día está cerrado, puedes tocar Otro horario y elegir una hora a mano: se agenda aunque se pise con otro turno (un sobreturno).\n\nSi todavía no cargaste servicios, aparece Primero cargá tus servicios → Cargar servicios.\n\n## Los estados de un turno\n\n| Dice | Qué significa |\n|---|---|\n| Para confirmar | Lo pidió y espera que se lo confirmes. |\n| Pidió cambiar | El cliente pidió otro día u hora. |\n| Para revisar | Hay algo que necesita que lo mire una persona. |\n| Confirmado | Confirmado. |\n| Vino | Vino y se lo atendió. |\n| No vino | No se presentó. |\n| Cancelado | Se canceló y el horario quedó libre. |\n\nA la derecha, Para confirmar junta los que esperan.\n\n## Confirmar, marcar y mover\n\nToca el turno para abrir su panel:\n- Confirmar: para un turno que pidió online.\n- Vino o No vino: aparecen en \"¿Cómo salió?\" después de la hora del turno. Si tienes la tarjeta de fidelidad prendida, al marcar Vino suma en su tarjeta.\n- Cambiar día u hora → Mover el turno. Después, avísale al cliente.\n- Cancelar el turno: puedes poner el motivo. El horario queda libre.\n- Si ya empezó y se cargó mal: Se cargó mal: cambiarlo o cancelarlo. Y si marcaste Vino o No vino por error, abajo tienes Corregir y Deshacer. Mira Corregir un turno o la asistencia.\n\nDespués de mover o cancelar, usa los botones para avisarle: mira Confirmación por WhatsApp.\n\n## Lo que entra solo\n\nLos turnos que sacan desde tu página o por el agente aparecen en unos segundos, sin recargar:\n- En la sección, un aviso Entró uno nuevo (o Entraron N nuevos) con Ver y Listo, ya lo vi. Listo, ya lo vi lo saca solo para ti: al resto del equipo le sigue apareciendo hasta que lo vea. Abrirlo con Ver sí lo da por visto para todos (ya lo está atendiendo alguien).\n- En el menú, un contador verde.\n- En Hoy, en Novedades de turnos, junto con los turnos que el cliente canceló o movió (por tu página o por el agente). Si lo ves ahí, también queda visto en la campana.\n\n## Guardar al cliente y escribirle\n\nDesde el panel del turno:\n- Guardar como cliente: lo suma a Contactos (si ya estaba, queda"
+ },
+ {
+  "titulo": "Feriados, cierres y vacaciones",
+  "descripcion": "Abrir un feriado, cerrar por vacaciones o por un motivo, y cómo lo ven tus clientes.",
+  "rubros": [
+   "turnos",
+   "clases",
+   "mesas"
+  ],
+  "palabras": [
+   "feriados",
+   "abrir un feriado",
+   "abro feriado",
+   "cerrar un día",
+   "vacaciones",
+   "cierre",
+   "cerrado por reformas",
+   "día libre",
+   "días que no abro",
+   "feriado no aparece"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/turnos/configurar",
+  "link": "/rubros/turnos/feriados-y-cierres",
+  "texto": "Además de los días sin horario, puedes marcar los días que no abres. Esos días no se ofrecen en tu página ni por el agente, y si cargas un turno a mano Halyon te avisa.\n\nQuién puede: dueños y administradores.\n\nDónde: Configurar turnos → Horarios y feriados → Feriados, cierres y vacaciones.\n\n## Feriados\n\nLos feriados nacionales vienen cargados: los de Argentina, salvo que elijas otro país en De (Uruguay, Chile, Paraguay, Bolivia, Perú, Ecuador, Colombia, Venezuela, México, Costa Rica, Panamá, República Dominicana, Guatemala, Honduras, El Salvador, Nicaragua o España) o Sin feriados automáticos. Por defecto, esos días quedan Cerrado. Si cambias de país, los que habías marcado para abrir se borran.\n\nPara abrir un feriado:\n1. En Feriados, busca el día. Si no lo ves, toca Ver los N que vienen.\n2. Prende el interruptor: pasa de Cerrado a Abro.\n3. Vas a ver \"Ese feriado abrís: se ofrecen turnos\".\n\nAlgunos feriados dicen \"la fecha puede moverse\": son los que el gobierno puede trasladar.\n\nPor ahora solo vienen los feriados nacionales. Un feriado provincial o local se carga como cierre (abajo).\n\n## Cierres y vacaciones\n\n1. En Cierres y vacaciones, completa Desde y, si es más de un día, Hasta (si es un solo día, déjalo vacío).\n2. Escribe el motivo o toca uno: Vacaciones, Cerrado por reformas, Capacitación, Día libre. Si no pones nada, queda \"Cerrado\".\n3. Toca Agregar cierre. Vas a ver \"Cierre agregado: esos días no se ofrecen\".\n\nPara sacarlo, toca la ✕ del cierre.\n\n## Cómo se ve\n\n- En tu página, esos días aparecen grises con la palabra feriado o cerrado.\n- En la sección Turnos, el día dice \"Cerrado: es feriado\" o \"Cerrado: …\" con el motivo.\n- Si igual quieres dar un turno a mano ese día, Halyon avisa \"Ese día está cerrado\" y puedes usar Otro horario.\n\n## Si algo no coincide\n\nMira No aparece un feriado o quiero abrir un feriado."
+ },
+ {
+  "titulo": "Tu página para sacar turno",
+  "descripcion": "Armar y compartir el link donde tus clientes sacan turno solos.",
+  "rubros": [
+   "turnos",
+   "clases",
+   "mesas"
+  ],
+  "palabras": [
+   "página pública",
+   "dirección de mi página",
+   "cambiar la dirección",
+   "link para sacar turno",
+   "reservar online",
+   "compartir link",
+   "página para reservar",
+   "página para anotarse",
+   "instagram",
+   "portada",
+   "mostrar precios",
+   "ver o cancelar mi turno"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/turnos/configurar",
+  "link": "/rubros/turnos/pagina-publica",
+  "texto": "Es la página donde tus clientes sacan turno solos (en clases, Tu página para anotarse; en restaurantes, Tu página para reservar). Los turnos que entran por ahí aparecen solos en Halyon.\n\n## Armarla\n\nQuién puede: dueños y administradores.\n\n1. Ve a Configuración → Tu página.\n2. Sube una Foto de portada (opcional).\n3. Completa Título, Bienvenida, Dirección, WhatsApp para consultas e Instagram. Si no tienes WhatsApp, carga un Teléfono de contacto o un Mail de contacto: los usa el botón Escribinos de las clases fijas.\n4. Elige los Servicios destacados.\n5. Elige si quieres Mostrar los precios y Mostrar los horarios de atención.\n6. Toca Guardar mi página.\n\n## Tu dirección\n\nArriba de todo está Tu dirección (para Instagram y WhatsApp), por ejemplo `estudiobellavista.tudominio.com`, con Copiar y Ver. Es la que compartes.\n\nPara cambiarla, toca Cambiar la dirección, escribe la nueva (te dice si Está libre) y toca Guardar la dirección. La de antes sigue andando y lleva a la nueva: los links y los QR que ya compartiste no se rompen, y ningún otro negocio puede quedarse con ella. El nombre que se ve en la página (el Título) es aparte: puede ser distinto del nombre de tu empresa.\n\nPara verla como la ven tus clientes: Así la ven tus clientes en la compu o Ver cómo queda en el celular.\n\nPara que un servicio aparezca en la página, tiene que tener prendido Se puede sacar online (en Configurar turnos → Servicios y quién atiende).\n\nTu logo en la pestaña y al compartir: si cargaste el logo en Configuración → Empresa, tu página lo usa como ícono de la pestaña. Y cuando compartes el link por WhatsApp, Instagram o Facebook, la vista previa muestra el nombre de tu negocio, tu bienvenida y tu foto de portada (o tu logo), no los de Halyon. Lo mismo pasa con los links de cada turno, de la tarjeta de fidelidad y de las gift cards.\n\n## Compartirla\n\nArriba del bloque está Tu link. Toca Copiar y pégalo en tu Instagram, en tu estado de WhatsApp o donde quieras. Ver la abre.\n\nEl link también aparece en Hoy y al terminar el primer ingreso.\n\n## Qué ve tu cliente\n\n1. Qué necesitás (en clases, Qué clase). Si un servicio tiene una promo, se ve el precio anterior tachado, el nuevo y la etiqueta.\n2. Con quién (si atiende más de una persona; puede elegir Me da igual). Si la persona cargó su foto y una descripción corta, se ven acá (se cargan en Configurar turnos → Servicios y quién atiende → Quiénes atienden, en la persona, Horario y color → En tu página; quien usa el CRM también puede subir su foto en Configuración → Mi cuenta).\n3. Qué día, en un calendario del mes que se puede pasar a los meses siguientes con las flechas. Solo se pueden tocar los días con turnos libres; los feriados, los cierres y los días sin lugar aparecen apagados.\n4. A qué hora, separado en Mañana y Tarde.\n5. Tus datos: nombre y apellido, WhatsApp, mail (opcional) y un comentario (opcional).\n6. Toca Confirmar turno (en clases, Anotarme).\n\nAl terminar, si tu negocio tiene WhatsApp (conectado a Halyon o cargado en la página), la página le pide Mandar el WhatsApp con el mensaje ya escrito y un código. Mira Confirmación por WhatsApp.\n\nAdemás, tu cliente puede Agendarlo en mi calendario y Ver o cancelar mi turno desde su propio link. Si cancela, el horario queda libre.\n\nEn un estudio de clases con planes, arriba aparecen dos pestañas: Una clase suelta y Plan por semana (para anotarse fijo). Mira Clases fijas y planes por semana.\n\n## Mensajes que puede ver tu cliente\n\n- \"Ese horario ya no está libre. Elegí otro.\""
+ },
+ {
+  "titulo": "Confirmación y avisos por WhatsApp",
+  "descripcion": "Cómo se confirma, se recuerda y se avisa un cambio o una cancelación por WhatsApp.",
+  "rubros": [
+   "turnos",
+   "clases",
+   "mesas"
+  ],
+  "palabras": [
+   "confirmación por whatsapp",
+   "confirmarle el turno",
+   "avisar cambio",
+   "avisar cancelación",
+   "mandar el whatsapp",
+   "código del turno",
+   "recordatorio de turno",
+   "avisarle al cliente",
+   "confirmarle solo por whatsapp",
+   "copiar el mensaje"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/turnos",
+  "link": "/rubros/turnos/confirmacion-por-whatsapp",
+  "texto": "## Cuando el cliente reserva en tu página\n\n1. El cliente termina de sacar turno en tu página.\n2. La página le muestra Mandar el WhatsApp, con un mensaje ya escrito y un código (por ejemplo, \"Mi código es T-…\"). Solo tiene que tocar enviar.\n3. Cuando ese WhatsApp te llega, el turno queda unido a la charla y Halyon le contesta solo en esa misma charla:\n   - Si el turno ya está confirmado: le confirma el día y la hora, con el link para verlo o cancelarlo.\n   - Si lo confirmas tú: le dice que recibiste el pedido y que en un ratito se lo confirmas.\n\nPara que funcione:\n- Tiene que estar prendido Confirmarle solo por WhatsApp, en Configurar turnos → Reglas y recordatorios (viene prendido).\n- El WhatsApp tiene que llegar desde el mismo teléfono que el cliente puso al reservar.\n- Tu WhatsApp tiene que estar conectado.\n\nComo el cliente te escribe primero, la charla queda abierta 24 horas y no hace falta plantilla.\n\n## Confirmar o avisar desde el turno\n\nEn el panel del turno (o de la reserva) hay tres botones:\n- Confirmarle por WhatsApp (no aparece si ya está confirmado).\n- Avisarle un cambio.\n- Avisarle la cancelación (en los cancelados).\n\n1. Toca el botón.\n2. Lee la línea de ayuda: te dice cómo va a salir.\n   - Si escribió en las últimas 24 horas, sale como mensaje común y lo puedes retocar.\n   - Si pasaron más de 24 horas, sale con la plantilla aprobada (si la tienes).\n3. Toca Mandar.\n\nSi no se puede mandar, Halyon te dice por qué (\"No tiene un teléfono cargado.\", \"Tu WhatsApp no está conectado al CRM.\", o que no tienes una plantilla aprobada para esto) y te deja Copiar el mensaje o Abrir en WhatsApp para mandarlo tú.\n\nSi un cliente ya te había escrito por WhatsApp y confirmas su turno desde Halyon, se lo confirmamos solo en su charla.\n\nSi la confirmación automática no salió (por ejemplo, pasaron las 24 horas o se desconectó tu WhatsApp), queda a la vista: en lo que entra dice no le pudimos confirmar por WhatsApp y en el panel del turno aparece el motivo en rojo. Avísale con Confirmarle por WhatsApp o copia el mensaje.\n\n## Recordatorio antes del turno\n\nSi prendiste Mandar recordatorio en Configurar turnos, a cada cliente le llega un WhatsApp antes del turno con el día, la hora y el link para cancelar. Sale una vez por turno (y otra vez si lo mueves). No sale si el turno es en menos de una hora.\n\nSi el cliente no tiene WhatsApp pero dejó mail, le llega por mail.\n\nSi el turno todavía está para confirmar, el recordatorio no dice \"¡Te esperamos!\": dice que pidió el turno y que falta confirmarlo. Si escribió en las últimas 24 horas le llega como mensaje; si no, solo con la plantilla Recordatorio de turno para confirmar aprobada. Sin esa plantilla no sale, y el turno dice El recordatorio no salió con el motivo: confírmalo o avísale a mano.\n\n## Plantillas que usa\n\nPasadas las 24 horas, WhatsApp solo deja escribir con plantillas aprobadas. Para turnos se usan estas (en Configuración → Canales → Plantillas de WhatsApp):\n\n| Plantilla | Para qué |\n|---|---|\n| Recordatorio de turno | El recordatorio automático de un turno confirmado. |\n| Recordatorio de turno para confirmar | El recordatorio de un turno que todavía falta confirmar (no dice \"¡Te esperamos!\"). |\n| Turno confirmado | Confirmar un turno pasadas las 24 horas. |\n| Turno o reserva cambiada | Avisar un cambio pasadas las 24 horas (también cuando mueves una clase entera). |\n| Turno o reserva cancelada | Avisar una cancelación pasadas las 24 horas (también cuando cancelas una clase entera). |\n| Sumó"
+ },
+ {
+  "titulo": "Fidelización y gift cards",
+  "descripcion": "La tarjeta de sellos o puntos, el premio y las gift cards, paso a paso.",
+  "rubros": [
+   "turnos",
+   "clases",
+   "mesas"
+  ],
+  "palabras": [
+   "fidelización",
+   "tarjeta de fidelidad",
+   "sellos",
+   "puntos",
+   "premio",
+   "canjear premio",
+   "sumar sello",
+   "gift card",
+   "tarjeta de regalo",
+   "usar gift card",
+   "mostrador",
+   "anular gift card",
+   "los que más vienen",
+   "google wallet",
+   "apple wallet"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/turnos/fidelidad",
+  "link": "/rubros/turnos/fidelizacion",
+  "texto": "## La tarjeta de fidelidad\n\nCada vez que un cliente viene, suma un sello (o puntos) en su tarjeta. Cuando completa la tarjeta, gana el premio que elegiste.\n\n### Prenderla (dueños y administradores)\n\n1. Ve a Configuración → Fidelización (también desde la sección Fidelización del menú → Configurar).\n2. Prende Tarjeta de fidelidad.\n3. En Cómo suma, elige Sellos o Puntos (con puntos, completa Puntos por visita).\n4. Completa Cuánto hace falta para el premio.\n5. En El premio, escríbelo (por ejemplo, \"Un corte gratis\") y toca Guardar.\n6. Si quieres, deja prendido Avisarle cuando suma: al marcar que vino, le llega un WhatsApp con lo que sumó y el link de su tarjeta.\n\nCon la tarjeta prendida aparece Fidelización en el menú, debajo de Turnos (en el celular, en Más).\n\n### Cómo suma\n\n- Se suma sola cuando marcas que el cliente Vino.\n- Si prendiste Marcar \"vino\" solo (en Configurar turnos → Reglas y recordatorios), a las 2 horas de un turno confirmado sin \"No vino\" queda como que vino y suma.\n- También puedes sumar a mano desde Fidelización → Tarjetas con + Sumar.\n\nCuando un Vino le completa la tarjeta, Halyon te pregunta antes: \"Con esto Florencia completa su tarjeta y gana el premio. ¿Confirmás?\".\n\n### Canjear el premio\n\n1. Ve a Fidelización → Tarjetas.\n2. Filtra Con el premio listo o busca al cliente.\n3. Toca Canjear. Halyon te pregunta si le entregas el premio y cuánto se le descuenta: confirma.\n\nTambién lo ves en la ficha del cliente, con su tarjeta, lo que juntó y sus canjes. Si se corta internet justo al canjear y tocas de nuevo, no se descuenta dos veces.\n\n### Si marcaste \"vino\" por error\n\nCorrígelo en el turno (Corregir: no vino o Deshacer \"Vino\"): si todavía no usó el premio, se le descuenta lo que sumó esa visita; si ya lo usó, se respeta y la tarjeta nunca queda en negativo. La corrección queda anotada. Mira Corregir un turno o la asistencia.\n\n### De dónde salió cada sello\n\nEn la ficha, Fidelidad → Ver movimientos muestra cada visita con su turno (\"Vino: Corte del 2 oct.\"), los canjes, lo sumado a mano y las correcciones.\n\n### Pasar de sellos a puntos\n\nSi cambias Cómo suma y ya hay tarjetas con algo, Halyon te avisa antes: los saldos no se convierten (3 sellos pasan a ser 3 puntos).\n\n### La tarjeta del cliente\n\nCada cliente tiene un link a su tarjeta, siempre al día, con el botón Reservar mi próxima visita. Se puede guardar en la pantalla de inicio del celular. Guardarla en Google Wallet o Apple Wallet es Próximamente: los botones aparecen solos cuando Halyon los habilita.\n\n## Gift cards\n\nUna gift card es un regalo con un código: un monto en pesos o un servicio.\n\n### Crear una\n\n1. Ve a Fidelización → Gift cards y toca + Gift card.\n2. Elige Un monto o Un servicio.\n3. Completa Monto en pesos (o Qué regala), De parte de, Para, Mensaje y, si quieres, Vence (vacío = no vence).\n4. Toca Crear gift card. El link queda copiado para mandarlo.\n\nPara crear gift cards tiene que estar prendido Gift cards en Configuración → Fidelización.\n\n### Usarla en el mostrador\n\n1. En Fidelización → Gift cards, en el recuadro Usar en el mostrador, escribe el código (por ejemplo, GC-7K4M-92QX) y toca Buscar.\n2. Completa Cuánto usa ahora y En qué.\n3. Antes de confirmar, Halyon te dice cuánto le queda o si queda usada.\n4. Confirma. Una gift card usada no se puede volver a usar. Si se corta internet y tocas de nuevo, no se descuenta dos veces.\n\n### Estados\n\nActiva, Usada, Vencida o Anulada. Para anular una: Anular en su fila.\n\n## Buscar y filtrar\n\n- Tarjetas: busca por"
+ },
+ {
+  "titulo": "Corregir un turno o la asistencia",
+  "descripcion": "Cambiar o cancelar un turno que ya empezó, deshacer un \"Vino\" o un \"No vino\" puesto por error, y qué pasa con la tarjeta de fidelidad.",
+  "rubros": [
+   "turnos",
+   "clases",
+   "mesas"
+  ],
+  "palabras": [
+   "corregir",
+   "me equivoqué",
+   "deshacer",
+   "deshacer no vino",
+   "deshacer vino",
+   "corregir asistencia",
+   "marqué vino por error",
+   "turno empezado",
+   "cambiar un turno pasado",
+   "cancelar un turno pasado",
+   "sello de más",
+   "descontar sello",
+   "premio",
+   "confirmar premio",
+   "completa su tarjeta",
+   "canjear"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/turnos",
+  "link": "/rubros/turnos/corregir-asistencia",
+  "texto": "## Un turno que ya empezó\n\nEn el panel del turno, debajo de Vino y No vino, toca Se cargó mal: cambiarlo o cancelarlo:\n- Cambiar día u hora: elige el horario correcto (también uno que ya pasó, con Otro horario).\n- Cancelar el turno (en una clase fija, Avisó que falta).\n\n## Deshacer un \"Vino\" o un \"No vino\"\n\nAbre el turno. Abajo aparecen:\n- Corregir: no vino (si estaba en Vino) o Corregir: sí vino (si estaba en No vino).\n- Deshacer \"Vino\" o Deshacer \"No vino\": vuelve a quedar como antes, confirmado.\n- En un turno cancelado por error, Volver a confirmarlo.\n\nEn las reservas de mesa es igual: Corregir: no vinieron o Corregir: sí vinieron.\n\n## Qué pasa con la tarjeta de fidelidad\n\nSi marcaste Vino por error y eso sumó un sello (o puntos):\n- Si todavía no usó el premio: al corregirlo, se le descuenta lo que sumó esa visita.\n- Si ya canjeó el premio después: se respeta el premio y el negocio se hace cargo. La tarjeta nunca queda en negativo.\n\nEn los dos casos, en su ficha (Fidelidad → Ver movimientos) queda anotada la corrección, y la visita aparece tachada. Si después sí vino, al marcar Vino vuelve a sumar.\n\nBorrar un turno que estaba en Vino corrige la tarjeta de la misma forma.\n\n## Confirmar antes de dar un premio\n\nPara no equivocarse con lo más importante:\n- Cuando un Vino le completa la tarjeta, Halyon pregunta antes: \"Con esto Florencia completa su tarjeta y gana el premio. ¿Confirmás?\". Toca Sí, vino o No, me equivoqué.\n- Antes de Canjear un premio, también pregunta: \"¿Le entregás el premio a Florencia? Se le descuentan 10 sellos de la tarjeta.\"\n\nSi se corta internet justo al canjear o al usar una gift card y tocas de nuevo, no se descuenta dos veces.\n\n## Si el sello no se sumó\n\nSi al marcar Vino el sello no se pudo sumar en ese momento (por un corte), Halyon te avisa \"se reintenta solo\" y lo suma en unos minutos. No hace falta hacer nada."
+ },
+ {
+  "titulo": "Un cliente no recibió la confirmación del turno",
+  "descripcion": "Qué revisar si a un cliente no le llegó la confirmación o el recordatorio.",
+  "rubros": [
+   "turnos",
+   "clases",
+   "mesas"
+  ],
+  "palabras": [
+   "cliente no recibió confirmación",
+   "no le llegó el whatsapp",
+   "no le llegó el recordatorio",
+   "falta confirmarle",
+   "el recordatorio no salió",
+   "confirmación automática",
+   "no confirma solo",
+   "turno sin confirmar"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/turnos",
+  "link": "/rubros/turnos/cliente-sin-confirmacion",
+  "texto": "## Síntoma\n\nUn cliente sacó turno (o reservó) y dice que no le llegó la confirmación o el recordatorio. En el turno puede aparecer Escribió por WhatsApp: falta confirmarle, No le pudimos confirmar por WhatsApp (en rojo, con el motivo), El recordatorio no salió o Sin recordatorio: no hay WhatsApp ni mail para avisarle.\n\n## Causas posibles\n\n- El cliente no tocó \"Mandar el WhatsApp\" al terminar de reservar en tu página. La confirmación automática sale cuando ese WhatsApp llega.\n- Tu negocio confirma a mano (Los confirmo yo): Halyon le avisa que recibiste el pedido, pero la confirmación la haces tú. El turno queda Para confirmar.\n- Está apagado \"Confirmarle solo por WhatsApp\" en Configurar turnos.\n- Escribió desde otro teléfono que el que puso al reservar, o el número está escrito distinto.\n- No tiene teléfono cargado (\"No tiene un teléfono cargado.\").\n- Tu WhatsApp está desconectado (\"Tu WhatsApp no está conectado al CRM.\").\n- Pasaron más de 24 horas desde su último mensaje y no tienes la plantilla aprobada para eso.\n- El recordatorio no salió porque la plantilla \"Recordatorio de turno\" no está aprobada, o el turno era en menos de una hora.\n- El turno todavía está para confirmar y la plantilla Recordatorio de turno para confirmar no está aprobada: a un turno sin confirmar no se le manda \"¡Te esperamos!\", así que el recordatorio no sale hasta que lo confirmes o se apruebe esa plantilla.\n\n## Qué probar\n\n1. Abre el turno en Turnos y fíjate qué dice.\n2. Si está Para confirmar, toca Confirmar. Si el cliente ya te había escrito, se lo confirmamos solo en su charla.\n3. Si no, toca Confirmarle por WhatsApp y Mandar. Lee la línea de ayuda: te dice si sale como mensaje común o con plantilla.\n4. Si Halyon dice que no se puede mandar, toca Copiar el mensaje o Abrir en WhatsApp y mándalo tú.\n5. Si falta el teléfono, toca Ver su ficha y cárgalo.\n6. Revisa en Configuración → Canales que tu WhatsApp diga Conectada.\n7. Revisa en Configuración → Canales → Plantillas de WhatsApp que Turno confirmado, Recordatorio de turno y Recordatorio de turno para confirmar estén Aprobada. Si dicen Falta pedirla, toca Pedir las que faltan (dueños y administradores).\n8. Para que la próxima vez se confirme solo, revisa en Configurar turnos → Reglas y recordatorios que esté prendido Confirmarle solo por WhatsApp.\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon) con el nombre del cliente y el día del turno."
+ },
+ {
+  "titulo": "No aparece un feriado o quiero abrir un feriado",
+  "descripcion": "Cómo abrir un feriado o cargar uno que no está.",
+  "rubros": [
+   "turnos",
+   "clases",
+   "mesas"
+  ],
+  "palabras": [
+   "feriado no aparece",
+   "abrir un feriado",
+   "trabajo el feriado",
+   "feriado provincial",
+   "feriado local",
+   "día cerrado",
+   "no me dejan sacar turno",
+   "página dice cerrado",
+   "ese día está cerrado"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/turnos/configurar",
+  "link": "/rubros/turnos/abrir-un-feriado",
+  "texto": "## Síntoma\n\n- Quieres trabajar un feriado y tu página lo muestra feriado (gris, sin horarios).\n- Falta un feriado que en tu ciudad se respeta.\n- Al dar un turno a mano, aparece \"Ese día está cerrado (Feriado: …)\".\n\n## Causas posibles\n\n- Los feriados nacionales vienen cerrados: hay que marcar los que abres.\n- Solo vienen los feriados nacionales del país que elegiste (Argentina, si no elegiste otro). Los provinciales o locales no están: cárgalos como cierre.\n- Algunos feriados pueden moverse (dicen \"la fecha puede moverse\").\n- Un cierre cargado que se superpone con ese día.\n- El día no tiene horario en Horarios de atención.\n\n## Qué probar\n\n1. Ve a Configurar turnos → Horarios y feriados → Feriados, cierres y vacaciones (dueños y administradores).\n2. Para abrir un feriado: en Feriados, búscalo (o toca Ver los N que vienen) y prende el interruptor para que diga Abro.\n3. Para un feriado que no está: cárgalo en Cierres y vacaciones, con la fecha en Desde y un motivo (por ejemplo, \"Feriado local\"). Toca Agregar cierre.\n4. Si el gobierno movió un feriado: abre la fecha vieja (Abro) y carga la nueva como cierre.\n5. Revisa que no haya un cierre cargado ese día. Si sobra, sácalo con la ✕.\n6. Revisa en Horarios de atención que ese día de la semana tenga horario.\n7. Para dar un turno igual en un día cerrado, en + Turno toca Otro horario y elige la hora a mano.\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon) con la fecha."
+ },
+ {
+  "titulo": "Clases",
+  "descripcion": "Si tienes un estudio o un gimnasio con clases con cupo, esto es lo tuyo.",
+  "rubros": [
+   "clases"
+  ],
+  "palabras": [
+   "clases",
+   "estudio",
+   "yoga",
+   "pilates",
+   "gimnasio",
+   "taller",
+   "cupo",
+   "alumnos",
+   "alumnos fijos",
+   "planes por semana"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/turnos",
+  "link": "/rubros/clases",
+  "texto": "Para estudios de yoga, pilates, gimnasios, talleres y todo lo que se da en clases con cupo. En el menú de Halyon, tu sección se llama Clases.\n\n## Tus guías\n\n1. Clases con cupo: cargar las clases, anotar alumnos y mover o cancelar una clase entera.\n2. Clases fijas y planes por semana: alumnos que vienen siempre los mismos días y los planes de 1, 2 o 3 veces por semana.\n3. El link del alumno: desde donde cada alumno fijo avisa que falta o se da de baja.\n\n## Compartidas con turnos\n\nEstas guías están en Turnos y estética, pero valen igual para clases (donde dicen \"turno\", en tu Halyon dice \"clase\"):\n\n- Configurar turnos: en tu Halyon se llama Configurar clases.\n- Qué servicios hace cada profesional: para los servicios que se dan de a uno, no para las clases.\n- Feriados, cierres y vacaciones\n- Tu página para sacar turno: la tuya es Tu página para anotarse.\n- Confirmación y avisos por WhatsApp\n- Fidelización y gift cards\n- Corregir un turno o la asistencia\n\n## Problemas frecuentes de clases\n\n- No puedo anotar a alguien fijo en un horario\n- Un alumno no recibió la confirmación\n- No aparece un feriado o quiero abrir un feriado\n\nLo que sirve para todos (Chats, el agente, el equipo) está en Lo básico para todos."
+ },
+ {
+  "titulo": "Clases con cupo",
+  "descripcion": "Cargar las clases, anotar alumnos, mover o cancelar una clase entera y cuántas puede reservar cada uno.",
+  "rubros": [
+   "clases"
+  ],
+  "palabras": [
+   "clases",
+   "cupo",
+   "anotar a una clase",
+   "lugares",
+   "alumnos",
+   "clase completa",
+   "cancelar una clase",
+   "mover una clase",
+   "cambiar el horario de una clase",
+   "avisar a los alumnos"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/turnos",
+  "link": "/rubros/clases/clases-con-cupo",
+  "texto": "Si tu negocio es de Clases con cupo, la sección se llama Clases. Todo se configura en Configurar clases (mira Configurar turnos: es la misma pantalla para los tres tipos de negocio).\n\n## Cargar las clases (dueños y administradores)\n\n1. En Configurar clases → Clases y servicios, toca + Clase.\n2. Completa Nombre, Lugares por clase, Cuánto dura y Días y horas.\n3. Toca Guardar.\n\n## Anotar a alguien\n\n1. En Clases, toca + Anotar (arriba o en la tarjeta de la clase).\n2. Elige el alumno, el día y la clase. Solo aparecen las que tienen lugar.\n3. Toca Anotar.\n\nCada clase muestra cuántos van (\"8 de 10\", contando a los fijos), Quedan N lugares o Completa. Los alumnos también se anotan solos desde tu página.\n\nUna clase con alumnos anotados a futuro (o con alumnos fijos) no se puede dar de baja: primero pásalos a otra clase o cancela esas inscripciones y avísales.\n\n## Alumnos fijos y planes\n\nQuien viene siempre los mismos días queda anotado fijo y su lugar se guarda todas las semanas. Los planes de 1, 2 o 3 veces por semana los armas tú. Mira Clases fijas y planes por semana.\n\n## Mover o cancelar una clase entera\n\nSi una clase puntual no se da (la profe se enfermó) o cambia de horario:\n1. En la tarjeta de la clase, toca ⋯.\n2. Elige Cancelar esta clase o Cambiar el horario de esta clase (con el día y la hora nuevos).\n3. Deja prendido Avisarles por WhatsApp y, si quieres, escribe el motivo (va en el aviso).\n4. Toca Cancelar la clase o Mover la clase.\n\nCambia solo esa clase: las otras semanas siguen igual. Se mueven o se cancelan todos, sueltos y fijos. A quien escribió en las últimas 24 horas le llega un mensaje; al resto, con la plantilla aprobada (si la tienes). Si a alguien no le pudo llegar, Halyon te dice a quién y por qué, para que le avises tú. Si en el horario nuevo no entran todos, no se mueve y te lo dice.\n\n## Cuántas clases puede reservar cada uno\n\nDesde tu página, una misma persona puede tener hasta 10 clases sueltas por venir (lo cambias en Configurar clases → Reglas y recordatorios → Reservas por persona). Las clases fijas no cuentan."
+ },
+ {
+  "titulo": "Clases fijas y planes por semana",
+  "descripcion": "Alumnos que vienen siempre los mismos días, los planes de 1, 2 o 3 veces por semana y cómo se anotan solos desde tu página.",
+  "rubros": [
+   "clases"
+  ],
+  "palabras": [
+   "clases fijas",
+   "anotarse fijo",
+   "viene fijo",
+   "alumno fijo",
+   "plan",
+   "planes",
+   "veces por semana",
+   "3 veces por semana",
+   "lugar fijo",
+   "faltar",
+   "avisar que falta",
+   "no voy",
+   "darse de baja",
+   "baja del plan",
+   "feriado",
+   "escribinos",
+   "escríbenos",
+   "no encuentro horario",
+   "alumnos fijos",
+   "para confirmar"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/turnos?vista=fijos",
+  "link": "/rubros/clases/clases-fijas-y-planes",
+  "texto": "Un alumno fijo queda anotado todas las semanas en sus clases (por ejemplo, lunes, miércoles y viernes a las 18) sin tener que reservar cada una. Su lugar queda tomado en cada clase de esos días.\n\n## Dónde se ve\n\n- En Clases, cada clase muestra a los que vienen fijos con el ícono 🔁 y la palabra \"fijo\". Cuentan para el cupo: \"8 de 10\" ya incluye a los fijos.\n- En Clases → Alumnos fijos está la lista completa: los pedidos Para confirmar, los que Vienen fijos y los De baja, más Lugares fijos por horario (cuántos fijos hay en cada día y hora y cuántos lugares quedan).\n- En la ficha del alumno, Clases fijas dice a qué días viene, su plan y sus próximas clases.\n\n## Armar los planes (dueños y administradores)\n\n1. Ve a Configurar clases → Servicios y quién atiende → Planes por semana.\n2. Toca + Agregar un plan.\n3. Completa el nombre, cuántas veces por semana (1, 2, 3…), el precio y, si quieres, un detalle (\"Por mes, se paga en el estudio\").\n4. Toca Guardar los planes.\n\nEl precio es informativo: no se cobra nada online. Un plan apagado no se ve en tu página, pero quien ya lo tiene lo sigue teniendo.\n\n## Cómo se anotan solos desde tu página\n\nCon al menos un plan, tu página para anotarse muestra dos pestañas: Una clase suelta y Plan por semana.\n\n1. El alumno elige su plan.\n2. Elige sus días y horarios (tantos como veces tiene el plan). Los horarios completos no se pueden elegir.\n3. Deja su nombre y su WhatsApp y toca Pedir mi lugar fijo.\n4. Le aparece Mandar el WhatsApp con el pedido y su código (F-…), igual que con los turnos.\n\nEl pedido te entra Para confirmar: aparece en lo que entra, en el menú y en Alumnos fijos. Un pedido para confirmar ya guarda el lugar, así dos personas no piden el último.\n\nPara confirmarlo, en Alumnos fijos toca Confirmar (o Rechazar, con el motivo si quieres). Si el alumno ya te escribió con su código, se lo avisamos solo en su charla.\n\n### \"¿No encontrás horario?\"\n\nDebajo de los horarios hay un botón Escribinos: abre tu WhatsApp (el del negocio) con el pedido ya escrito, por ejemplo \"Quiero 3 veces por semana a la tarde y no encuentro lugar\". Si no tienes WhatsApp conectado, usa el teléfono o el mail de contacto que pusiste en Tu página (Configurar clases).\n\n## Anotar fijo desde Halyon\n\n1. En Clases → Alumnos fijos, toca + Anotar fijo (o, en la ficha del alumno, + Anotar fijo).\n2. Elige el alumno (o escribe su nombre y teléfono), el plan (o Sin plan) y sus días y horarios.\n3. Elige desde cuándo viene y toca Anotar fijo. Queda confirmado.\n\nPara cambiarle los días: en su fila, ⋯ → Cambiar los días.\n\n## Faltas, feriados y bajas\n\n- Avisar que falta: el alumno lo hace desde su link propio (Ese día no voy): su lugar queda libre solo esa clase. Desde Halyon, toca su nombre en la clase y Avisó que falta. Mira El link del alumno.\n- Feriados y cierres: esa semana no hay clase, no se le guarda el lugar y no se descuenta nada.\n- Baja: desde su link o desde ⋯ → Dar de baja. Sigue viniendo esta semana y desde la semana siguiente sus lugares quedan libres. Un pedido que todavía no confirmaste se cancela enseguida.\n\n## Marcar que vino\n\nToca su nombre en la clase: se abre su clase con Vino y No vino, como un turno. Si tienes la tarjeta de fidelidad prendida, suma igual que cualquier visita.\n\n## El cupo\n\nUna clase fija nunca se pasa del cupo: al anotar a alguien fijo, se revisan las próximas 12 semanas de ese día y hora. Si alguna ya está completa (por ejemplo, porque hay anotados sueltos esa semana), ese horario no se puede elegir. Tam"
+ },
+ {
+  "titulo": "El link del alumno",
+  "descripcion": "La página propia de cada alumno fijo, desde donde avisa que falta, dice que al final va o se da de baja.",
+  "rubros": [
+   "clases"
+  ],
+  "palabras": [
+   "link del alumno",
+   "link propio",
+   "avisar que falta",
+   "ese día no voy",
+   "al final voy",
+   "darme de baja",
+   "baja del plan",
+   "copiar su link",
+   "tus clases fijas",
+   "cambiar mis días"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/turnos?vista=fijos",
+  "link": "/rubros/clases/link-del-alumno",
+  "texto": "Cada alumno que viene fijo tiene un link propio. Ahí ve sus clases y avisa lo que le pasa, sin tener que escribirte.\n\n## Cómo le llega\n\n- Se lo mandamos cuando confirmas su lugar fijo.\n- Si lo perdió, en Clases → Alumnos fijos, en su fila, toca ⋯ → Copiar su link y mándaselo tú.\n\nLa página dice arriba si su lugar está confirmado, si su pedido te lo tienes que confirmar o si se dio de baja.\n\n## Qué puede hacer el alumno\n\n- Ver sus próximas clases, con lo que pasó en cada una (\"Viniste\", \"No viniste\", \"No hay clase\", \"Se canceló la clase\", \"Se pasó a otro horario\").\n- Ese día no voy: su lugar queda libre solo esa clase (lo puede avisar hasta que empieza).\n- Al final voy: si se arrepiente y todavía hay lugar.\n- Darme de baja → Sí, darme de baja: sigue viniendo esta semana y, desde la semana que viene, sus lugares quedan libres. Si el pedido todavía no estaba confirmado, se cancela enseguida.\n- ¿Querés cambiar tus días?: abre tu WhatsApp (o tu teléfono o mail de contacto) con el pedido ya escrito. Si no cargaste ninguno de los tres, no aparece.\n\nEn los feriados y cierres no hay clase y no se cuenta nada.\n\n## Lo mismo desde Halyon\n\n- Toca su nombre en la clase y Avisó que falta.\n- Para darlo de baja: en Alumnos fijos, ⋯ → Dar de baja.\n- Para cambiarle los días: ⋯ → Cambiar los días.\n\nEl link no muestra tus notas internas.\n\nMira también Clases fijas y planes por semana."
+ },
+ {
+  "titulo": "No puedo anotar a alguien fijo en un horario",
+  "descripcion": "Por qué un horario no se puede elegir para un alumno fijo y qué hacer.",
+  "rubros": [
+   "clases"
+  ],
+  "palabras": [
+   "no hay lugar fijo",
+   "horario completo",
+   "no puedo anotar fijo",
+   "ya viene fija",
+   "ya viene fijo",
+   "clase completa",
+   "no me deja elegir el horario",
+   "plan veces por semana",
+   "elegí otro horario",
+   "elige otro horario"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/turnos?vista=fijos",
+  "link": "/rubros/clases/no-puedo-anotar-fijo",
+  "texto": "## Síntoma\n\nAl anotar a un alumno fijo (desde Clases → Alumnos fijos o desde tu página), un horario aparece como completo o sale un mensaje como:\n- \"No hay lugar fijo…: esa clase ya está completa alguna de las próximas semanas. Elegí otro horario.\"\n- \"… ya viene fija (…). Cambiale los días desde su inscripción.\"\n- \"El plan \"…\" es de N veces por semana: elegí N…\"\n\n## Causas posibles\n\n- La clase está completa alguna de las próximas 12 semanas. Un lugar fijo tiene que entrar todas las semanas, así que se revisan 12 hacia adelante. Alcanza con que una semana esté llena (por ejemplo, por anotados sueltos).\n- Hay un pedido para confirmar en ese horario: un pedido sin confirmar ya guarda el lugar.\n- El alumno ya viene fijo: no puede tener dos inscripciones vigentes al mismo tiempo.\n- Elegiste menos o más horarios que las veces por semana de su plan.\n- Ese día y hora ya no es de una clase (se cambió el horario de la clase).\n\n## Qué probar\n\n1. En Clases → Alumnos fijos, mira Lugares fijos por horario: te dice cuántos fijos hay en cada día y hora y cuántos lugares quedan.\n2. Elige otro horario con lugar, o\n3. Si quieres que entre igual, sube los Lugares por clase en Configurar clases → Servicios y quién atiende → Clases y servicios (dueños y administradores).\n4. Revisa los pedidos Para confirmar: confirma o rechaza los que estén pendientes para liberar el lugar.\n5. Si el alumno ya viene fijo, en su fila toca ⋯ → Cambiar los días en vez de anotarlo de nuevo.\n6. Elige tantos horarios como veces por semana tiene el plan, o elige Sin plan.\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon) con la clase, el día y la hora."
+ },
+ {
+  "titulo": "Ventas y servicios",
+  "descripcion": "Si vendes productos o servicios y sigues cada consulta hasta cerrarla, esto es lo tuyo.",
+  "rubros": [
+   "ventas"
+  ],
+  "palabras": [
+   "ventas",
+   "servicios",
+   "embudo",
+   "oportunidades",
+   "productos",
+   "catálogo",
+   "presupuesto",
+   "vender"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/embudo",
+  "link": "/rubros/ventas",
+  "texto": "Para negocios que venden productos o servicios y siguen a cada interesado hasta cerrar la venta. En el menú de Halyon vas a ver el Embudo y, si administras el programa, Productos y Proyectos.\n\n## Tus guías\n\n1. El embudo de ventas: las etapas, el próximo paso, el semáforo y cómo cerrar.\n2. Productos y mandar el link: el catálogo y cómo mandarlo por WhatsApp.\n\n## Problemas frecuentes de ventas\n\n- Una oportunidad aparece fría o \"para poner al día\"\n\n## Lo que sirve para todos\n\n- Hoy: Para recuperar y Preparar seguimientos con Pipo.\n- Chats: mandar un producto desde la charla.\n- Prender el agente: el agente pregunta lo necesario y carga la oportunidad.\n- Días para reuniones: en qué días y horas el agente ofrece reuniones.\n- Plantillas de WhatsApp y la ventana de 24 horas: para retomar una consulta que no contestó.\n- Problemas frecuentes generales"
+ },
+ {
+  "titulo": "El embudo de ventas",
+  "descripcion": "Seguir cada oportunidad por sus etapas, con su próximo paso y su semáforo, hasta cerrarla.",
+  "rubros": [
+   "ventas",
+   "inmobiliaria"
+  ],
+  "palabras": [
+   "de dónde vino",
+   "canal",
+   "logo",
+   "sumar al embudo",
+   "pipo propone",
+   "etapas por defecto",
+   "embudo",
+   "oportunidades",
+   "etapas",
+   "nueva oportunidad",
+   "semáforo",
+   "próximo paso",
+   "para poner al día",
+   "para recuperar",
+   "se está enfriando",
+   "ganada",
+   "cerrar venta",
+   "descartar",
+   "reabrir",
+   "configurar embudo",
+   "consultas"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/embudo",
+  "link": "/rubros/ventas/embudo",
+  "texto": "El embudo muestra cada oportunidad (algo concreto que alguien podría comprarte) en la etapa en que está, desde que llega hasta que se cierra. En inmobiliaria se llama Consultas.\n\n## Las etapas\n\nUna empresa nueva arranca con las más comunes (se pueden cambiar y sumar más):\n\n- Ventas: Nuevo → Contactado → Interesado → Propuesta enviada → Ganado o Perdido.\n- Inmobiliaria: Consulta nueva → Contactado → Visita agendada → Oferta o reserva → Operación cerrada o Descartada.\n\nSi tu empresa ya existía, sigue con las etapas que tenía.\n\nCada etapa dice cuándo se pasa a la siguiente (por ejemplo, Contactado: \"Te respondió y sabés qué necesita.\").\n\nPara cambiarlas o sumar otras (por ejemplo, Reunión o Seguimiento), dueños y administradores tocan Configurar arriba: nombre, orden, cuándo se pasa a la siguiente y cuándo una oportunidad se considera fría.\n\n## De dónde vino\n\nCada tarjeta muestra, al lado del nombre, el logo del canal por donde llegó el cliente (WhatsApp, Instagram, Facebook, mail, la página o un referido), en todas las etapas. En Contactos y en la ficha también se ve.\n\n## Pipo te propone sumarla\n\nEn una charla que todavía no está en el embudo, si el cliente muestra interés (pide precio, un presupuesto o una visita), Pipo te lo dice abajo de la charla: \"Parece interesado: … ¿Lo sumo al embudo?\". Toca Sumar a Embudo (en inmobiliaria, Sumar a Consultas) y se crea la oportunidad con el título, el canal y lo que dijo el cliente, sin cargar nada a mano. Para eso, la persona tiene que estar en tus contactos.\n\n## Cargar una oportunidad\n\n1. Toca + Oportunidad.\n2. Completa Qué busca (por ejemplo, \"Web con catálogo para el pet shop\").\n3. En De quién, escribe un nombre y WhatsApp nuevos o busca uno que ya existe.\n4. Elige la Etapa y, si quieres, el monto.\n5. Toca Crear oportunidad.\n\n## El próximo paso\n\nCada oportunidad tiene que tener un próximo paso con fecha (\"Mandarle ejemplos de webs\", el lunes). Si no tiene, dice \"Sin próximo paso. Definilo para que no se enfríe.\" Cuando lo haces, márcalo Hecho y Halyon te pregunta cuál es el siguiente.\n\n## El semáforo\n\nEs cómo viene el interés. Lo pones tú (y el agente también lo puede poner):\n\n| Color | Dice | Qué hacer |\n|---|---|---|\n| Verde | Con interés | Hay necesidad e interés: avanzar. |\n| Amarillo | Más adelante | Puede servir, pero no ahora: seguimiento con fecha. |\n| Rojo | No encaja | No le interesa o no encaja: cerrar amable y seguir. |\n\nSe cambia desde la tarjeta: ¿Cómo viene el interés?\n\n## Se está enfriando\n\nUna oportunidad se enfría cuando pasó más días de los previstos en su etapa sin que nadie la toque. La tarjeta lo marca (\"Hace N días en …: se está enfriando\").\n\n## Filtros\n\n- Mías.\n- Para poner al día: con el próximo paso atrasado o sin próximo paso.\n- Para recuperar: presupuestos sin seguimiento, clientes que esperan respuesta y quietas hace más de 7 días.\n- Por semáforo (van aparte, después de una rayita). El filtro prendido se ve en negro.\n\nPuedes ver el embudo como Tablero o Lista.\n\n## Mover y cerrar\n\n- Arrastra la tarjeta a otra etapa, o ábrela y toca Pasar a ….\n- Ganada: toca la etapa ganada (con el trofeo), pon ¿Por cuánto se cerró? y toca Marcar como ganada. Si quieres, prende Crear el proyecto para seguir la entrega.\n- Descartar: elige el motivo y toca Descartar. Si vuelve a escribir, la puedes Reabrir."
+ },
+ {
+  "titulo": "Productos y mandar el link",
+  "descripcion": "Cargar tu catálogo y mandar el link de un producto por WhatsApp.",
+  "rubros": [
+   "ventas"
+  ],
+  "palabras": [
+   "productos",
+   "catálogo",
+   "cargar producto",
+   "precio",
+   "foto del producto",
+   "mandar producto",
+   "mandar link",
+   "link del producto",
+   "stock",
+   "categorías"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/productos",
+  "link": "/rubros/ventas/productos",
+  "texto": "El catálogo de lo que vendes. Cada producto tiene su página con foto y precio, para mandarla por WhatsApp.\n\n## Cargar un producto (dueños y administradores)\n\n1. Ve a Productos y toca Nuevo producto.\n2. Elige el tipo: Físico (con stock), Digital o Servicio.\n3. Completa Nombre, Precio (vacío = a consultar) y, si quieres, Categoría, Descripción y stock. Para la descripción puedes tocar ✨ Escribir con Pipo: la arma con el nombre, el precio y la foto, y la revisas antes de guardar.\n4. En Foto, toca Subir una foto (JPG, PNG o WebP, hasta 5 MB) o pega un link.\n5. Déjalo Activo y toca Crear producto.\n\nEl resto del equipo no ve la sección Productos, pero puede mandar productos desde cualquier chat.\n\n## Mandar un producto desde Productos\n\n1. En el producto (tiene que estar activo), toca Mandar.\n2. Ahí está el Link de la página del producto, con Copiar.\n3. En A quién, busca la charla.\n4. Revisa el Mensaje y toca Mandar.\n\nSi pasaron más de 24 horas desde el último mensaje de esa persona por WhatsApp, el botón dice Abrir la charla: te lleva a la charla con el mensaje listo, para mandarlo cuando conteste la plantilla. Mira Plantillas de WhatsApp y la ventana de 24 horas.\n\n## Mandar un producto desde una charla\n\nEn el cuadro de texto de la charla, toca el cubo (Mandar un producto), búscalo y elige Como link o Con la foto."
+ },
+ {
+  "titulo": "Una oportunidad aparece fría o \"para poner al día",
+  "descripcion": "Por qué el embudo marca una oportunidad como fría y cómo sacarla de ahí.",
+  "rubros": [
+   "ventas",
+   "inmobiliaria"
+  ],
+  "palabras": [
+   "oportunidad fría",
+   "se está enfriando",
+   "para poner al día",
+   "sin próximo paso",
+   "próximo paso atrasado",
+   "para recuperar",
+   "quietas",
+   "presupuesto sin seguimiento",
+   "oportunidad trabada"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/embudo",
+  "link": "/rubros/ventas/oportunidad-fria",
+  "texto": "## Síntoma\n\nEn el Embudo una tarjeta dice \"Hace N días en …: se está enfriando\", aparece en Para poner al día o en Para recuperar, o en Hoy figura entre las oportunidades para mover.\n\n## Causas posibles\n\n- Se enfrió: pasó en su etapa más días de los previstos sin que nadie la toque. Cada etapa tiene su límite (por ejemplo, en ventas, 1 día en Nuevo y 7 en Seguimiento).\n- No tiene próximo paso, o el próximo paso ya venció: por eso aparece en Para poner al día.\n- Para recuperar junta los presupuestos sin seguimiento, los clientes que esperan respuesta y las que están quietas hace más de 7 días.\n\n## Qué probar\n\n1. Abre la oportunidad.\n2. Si no tiene próximo paso, defínelo con fecha. Si ya lo hiciste, márcalo Hecho y carga el siguiente.\n3. Si avanzó, pásala a la etapa que corresponde con Pasar a ….\n4. Si ya no va, toca Descartar y elige el motivo. Si vuelve a escribir, la puedes reabrir.\n5. Para escribirle a varios de una vez, en Hoy toca Preparar seguimientos con Pipo: arma los borradores y tú decides qué mandar.\n6. Si los días de cada etapa no se ajustan a tu negocio, dueños y administradores los cambian en Configurar, arriba del Embudo.\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon)."
+ },
+ {
+  "titulo": "Inmobiliarias",
+  "descripcion": "Si tienes una inmobiliaria, esto es lo tuyo.",
+  "rubros": [
+   "inmobiliaria"
+  ],
+  "palabras": [
+   "inmobiliaria",
+   "propiedades",
+   "cartera",
+   "consultas",
+   "visitas",
+   "venta",
+   "alquiler",
+   "tasación"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/proyectos",
+  "link": "/rubros/inmobiliarias",
+  "texto": "Para inmobiliarias. En el menú de Halyon vas a ver Consultas (quienes buscan), Clientes y, si administras el programa, Propiedades (tu cartera). Las reuniones se llaman visitas.\n\n## Tus guías\n\n1. Cartera de propiedades: cargar propiedades, sus estados y el link para el dueño.\n2. El embudo de consultas: es el mismo embudo que en ventas, con sus propias etapas (Consulta nueva, Visita agendada, Oferta o reserva…).\n\n## Problemas frecuentes de inmobiliarias\n\n- Una propiedad no aparece en \"Quiénes la buscan\"\n- Una consulta aparece fría o \"para poner al día\"\n\n## Lo que sirve para todos\n\n- Chats y Agenda (para las visitas).\n- Días para reuniones: en qué días y horas el agente ofrece visitas.\n- Plantillas de WhatsApp y la ventana de 24 horas: hay plantillas para recordar una visita y avisar de una propiedad nueva.\n- Problemas frecuentes generales"
+ },
+ {
+  "titulo": "Cartera de propiedades",
+  "descripcion": "Cargar propiedades, sus estados internos y a quién le puede interesar cada una.",
+  "rubros": [
+   "inmobiliaria"
+  ],
+  "palabras": [
+   "propiedades",
+   "cartera",
+   "cargar propiedad",
+   "estados de la propiedad",
+   "en captación",
+   "tasación",
+   "publicada",
+   "reservada",
+   "vendida",
+   "alquilada",
+   "pausada",
+   "fotos",
+   "coincidencias",
+   "quiénes la buscan",
+   "link para el dueño",
+   "consultas"
+  ],
+  "solo_gestion": true,
+  "pantalla": "/crm/proyectos",
+  "link": "/rubros/inmobiliarias/cartera",
+  "texto": "En una inmobiliaria, Propiedades es tu cartera. Las personas que buscan están en Consultas (el embudo) y en Clientes.\n\nQuién puede: dueños y administradores (y quien tenga acceso a esa sección).\n\n## Cargar una propiedad\n\n1. Ve a Propiedades y toca + Propiedad.\n2. Completa Nombre (por ejemplo, \"Depto 3 ambientes en Centro\"), Operación (Venta, Alquiler o Alquiler temporario) y, si quieres, la dirección. Si sale de una consulta, elígela en ¿Sale de una consulta?.\n3. Toca Cargar propiedad.\n4. En su ficha completa el resto: precio, ambientes, fotos y dónde está publicada.\n\nPara las fotos: Subir fotos. La primera es la que se ve en la cartera; puedes cambiarla con Usar como principal.\n\n## Estados de la propiedad\n\nSon internos: no se ven en lo que ve el cliente ni el dueño.\n\n| Estado | Qué significa |\n|---|---|\n| En captación | Fotos, datos y documentación. |\n| Tasación | Definiendo el valor con el propietario. |\n| Publicada | En los portales y en la web. |\n| Reservada | Con seña o reserva. |\n| Vendida o alquilada | Operación terminada. |\n| Pausada | Retirada por ahora: no se ofrece. |\n\nPuedes ver la cartera como Cartera o por Etapas.\n\n## Quiénes la buscan\n\nEn la ficha de la propiedad, Quiénes la buscan muestra las consultas abiertas que coinciden (zona, ambientes, presupuesto), con el motivo. Y en cada consulta aparecen las propiedades que le pueden servir, con Mandársela por WhatsApp.\n\n## Link para el dueño\n\nEn la ficha, Link para el dueño: el propietario ve cómo va la venta o el alquiler, sin comisión ni notas. Toca Copiar y mándaselo por WhatsApp. Puedes elegir cuándo Vence.\n\n## Lo que viene\n\n## La descripción del aviso con Pipo\n\nEn la ficha de la propiedad, en Descripción del aviso, toca ✨ Escribir con Pipo. Pipo la arma con los datos cargados (tipo, operación, zona, ambientes, metros, detalles), sin inventar nada ni generar fotos, y queda guardada. Revísala y cámbiala si hace falta. La descripción también se ve en el link que le mandas a los clientes.\n\n## Lo que viene\n\nLa mini web de la inmobiliaria con la cartera publicada, el amoblado virtual y \"qué hay cerca\" son Próximamente."
+ },
+ {
+  "titulo": "Una propiedad no aparece en \"Quiénes la buscan",
+  "descripcion": "Por qué Halyon no cruza una propiedad con una consulta y qué completar para que lo haga.",
+  "rubros": [
+   "inmobiliaria"
+  ],
+  "palabras": [
+   "quiénes la buscan",
+   "coincidencias",
+   "no aparece",
+   "propiedades que le pueden servir",
+   "ninguna consulta busca algo así",
+   "cruzar propiedades",
+   "ofrecer propiedad"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/proyectos",
+  "link": "/rubros/inmobiliarias/no-aparece-quien-la-busca",
+  "texto": "## Síntoma\n\nEn la ficha de una propiedad, Quiénes la buscan dice \"Por ahora ninguna consulta abierta busca algo así.\" O una consulta no muestra una propiedad que le serviría.\n\n## Causas posibles\n\n- La operación no coincide: quien quiere comprar ve propiedades en Venta; quien quiere alquilar, en Alquiler o Alquiler temporario. Si la consulta no dice qué necesita (comprar o alquilar), no se cruza con nada.\n- La propiedad no se ofrece por su estado: las Reservadas, Vendidas o alquiladas y Pausadas no aparecen.\n- Faltan datos: el cruce usa la zona, los ambientes y el presupuesto de la consulta, y la dirección, la zona, los ambientes y el precio de la propiedad. Si la zona no coincide o se pasa mucho del presupuesto, baja en la lista o no entra.\n- El presupuesto y el precio están en monedas distintas (dólares y pesos): no se comparan.\n- Es la propiedad del mismo cliente de la consulta.\n- Se muestran las 5 que mejor coinciden: puede haber más.\n\n## Qué probar\n\n1. En la propiedad, revisa la Operación, la dirección o zona, los ambientes y el precio (con su moneda).\n2. Revisa su estado: si está Reservada o Pausada, no se ofrece.\n3. En la consulta, completa qué necesita (comprar o alquilar), la zona, los ambientes y el presupuesto.\n4. Vuelve a abrir la ficha: las coincidencias se calculan cada vez.\n\n## Si no se resuelve\n\nEscríbenos a {{soporte}} (soporte de Halyon) con el nombre de la propiedad y de la consulta."
+ },
+ {
+  "titulo": "Mesas y restaurantes",
+  "descripcion": "Si tienes un restaurante o un bar con reservas de mesa, esto es lo tuyo (en desarrollo).",
+  "rubros": [
+   "mesas"
+  ],
+  "palabras": [
+   "restaurante",
+   "bar",
+   "mesas",
+   "reservas",
+   "reservar una mesa",
+   "salón"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/turnos",
+  "link": "/rubros/mesas",
+  "texto": "> En desarrollo. Lo de restaurantes todavía se está armando. Acá está lo que ya anda hoy; el dibujo del salón con la mesa recomendada llega más adelante.\n\nPara restaurantes y bares que toman reservas de mesa. En el menú de Halyon, tu sección se llama Reservas.\n\n## Tus guías\n\n1. Reservas de mesa: cargar las mesas, tomar una reserva y seguirla.\n\n## Compartidas con turnos\n\nEstas guías están en Turnos y estética, pero valen igual para reservas (donde dicen \"turno\", en tu Halyon dice \"reserva\"):\n\n- Configurar turnos: en tu Halyon se llama Configurar reservas.\n- Feriados, cierres y vacaciones\n- Tu página para sacar turno: la tuya es Tu página para reservar.\n- Confirmación y avisos por WhatsApp\n- Fidelización y gift cards\n- Corregir un turno o la asistencia\n\n## Problemas frecuentes\n\n- Un cliente no recibió la confirmación\n- No aparece un feriado o quiero abrir un feriado\n\nLo que sirve para todos (Chats, el agente, el equipo) está en Lo básico para todos."
+ },
+ {
+  "titulo": "Reservas de mesa",
+  "descripcion": "Cargar las mesas, tomar una reserva y seguirla hasta que la mesa queda libre.",
+  "rubros": [
+   "mesas"
+  ],
+  "palabras": [
+   "reservas",
+   "mesas",
+   "reservar una mesa",
+   "salón",
+   "cuántos son",
+   "llegaron",
+   "vinieron",
+   "no vinieron",
+   "cancelar reserva",
+   "cambiar mesa"
+  ],
+  "solo_gestion": false,
+  "pantalla": "/crm/turnos",
+  "link": "/rubros/mesas/reservas-de-mesa",
+  "texto": "> En desarrollo. Lo de restaurantes todavía se está armando: esto es lo que ya anda hoy.\n\nSi tu negocio es de Reserva de mesas, la sección se llama Reservas. Todo se configura en Configurar reservas (mira Configurar turnos: es la misma pantalla para los tres tipos de negocio).\n\n## Cargar las mesas (dueños y administradores)\n\nEn Configurar reservas → Mesas, toca + Mesa por cada una. También elige Cuánto se guarda la mesa.\n\n## Tomar una reserva\n\n1. En Reservas, toca + Reserva.\n2. Completa A nombre de, Cuántos son, Día, Horario y Mesa.\n3. Toca Reservar.\n\nEl salón a las … muestra cuántas mesas están ocupadas a esa hora.\n\n## Estados de una reserva\n\nPara confirmar, Confirmada, En la mesa, Vinieron, No vinieron y Cancelada. En la reserva tienes Confirmar, Llegaron, Vinieron, No vinieron, Cambiar día, hora o mesa y Cancelar la reserva.\n\nEl dibujo del salón con la mesa recomendada es Próximamente."
+ }
+]

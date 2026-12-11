@@ -1,0 +1,194 @@
+{
+  "kind": "identitytoolkit#DownloadAccountResponse",
+  "users": [
+    {
+      "localId": "dev-demo",
+      "lastLoginAt": "1790301407706",
+      "displayName": "Carla (Demo)",
+      "emailVerified": true,
+      "email": "duena@demo.test",
+      "salt": "fakeSaltnsxW9R2NBEZJKZy5vrvE",
+      "passwordHash": "fakeHash:salt=fakeSaltnsxW9R2NBEZJKZy5vrvE:password=halyon-dev",
+      "passwordUpdatedAt": 1790301407706,
+      "validSince": "1790301407",
+      "createdAt": "1790301407706",
+      "providerUserInfo": [
+        {
+          "providerId": "password",
+          "email": "duena@demo.test",
+          "federatedId": "duena@demo.test",
+          "rawId": "duena@demo.test",
+          "displayName": "Carla (Demo)"
+        }
+      ]
+    },
+    {
+      "localId": "dev-invitado",
+      "lastLoginAt": "1790301407713",
+      "displayName": "Invitado",
+      "emailVerified": true,
+      "email": "invitado@halyon.test",
+      "salt": "fakeSaltBxX2kPtkFXVjGhbmWbDt",
+      "passwordHash": "fakeHash:salt=fakeSaltBxX2kPtkFXVjGhbmWbDt:password=halyon-dev",
+      "passwordUpdatedAt": 1790301407713,
+      "validSince": "1790301407",
+      "createdAt": "1790301407713",
+      "providerUserInfo": [
+        {
+          "providerId": "password",
+          "email": "invitado@halyon.test",
+          "federatedId": "invitado@halyon.test",
+          "rawId": "invitado@halyon.test",
+          "displayName": "Invitado"
+        }
+      ]
+    },
+    {
+      "localId": "dev-ventas",
+      "lastLoginAt": "1790301407697",
+      "displayName": "Vendedora",
+      "emailVerified": true,
+      "email": "ventas@halyon.test",
+      "salt": "fakeSalt16GZiykwpj7xeq2CiEOt",
+      "passwordHash": "fakeHash:salt=fakeSalt16GZiykwpj7xeq2CiEOt:password=halyon-dev",
+      "passwordUpdatedAt": 1790301407697,
+      "validSince": "1790301407",
+      "createdAt": "1790301407697",
+      "providerUserInfo": [
+        {
+          "providerId": "password",
+          "email": "ventas@halyon.test",
+          "federatedId": "ventas@halyon.test",
+          "rawId": "ventas@halyon.test",
+          "displayName": "Vendedora"
+        }
+      ]
+    },
+    {
+      "localId": "dev-dueno",
+      "lastLoginAt": "1790301407683",
+      "displayName": "Dueño",
+      "emailVerified": true,
+      "email": "dueno@halyon.test",
+      "salt": "fakeSaltDyEoplBpNEBRZfvkHTlN",
+      "passwordHash": "fakeHash:salt=fakeSaltDyEoplBpNEBRZfvkHTlN:password=halyon-dev",
+      "passwordUpdatedAt": 1790301407683,
+      "validSince": "1790301407",
+      "createdAt": "1790301407683",
+      "providerUserInfo": [
+        {
+          "providerId": "password",
+          "email": "dueno@halyon.test",
+          "federatedId": "dueno@halyon.test",
+          "rawId": "dueno@halyon.test",
+          "displayName": "Dueño"
+        }
+      ]
+    },
+    {
+      "localId": "dev-inmo",
+      "lastLoginAt": "1790301407706",
+      "displayName": "Laura (Inmobiliaria demo)",
+      "emailVerified": true,
+      "email": "inmo@demo.test",
+      "salt": "fakeSaltnsxW9R2NBEZJKZy5vrvE",
+      "passwordHash": "fakeHash:salt=fakeSaltnsxW9R2NBEZJKZy5vrvE:password=halyon-dev",
+      "passwordUpdatedAt": 1790301407706,
+      "validSince": "1790301407",
+      "createdAt": "1790301407706",
+      "providerUserInfo": [
+        {
+          "providerId": "password",
+          "email": "inmo@demo.test",
+          "federatedId": "inmo@demo.test",
+          "rawId": "inmo@demo.test",
+          "displayName": "Laura (Inmobiliaria demo)"
+        }
+      ]
+    },
+    {
+      "localId": "dev-nueva",
+      "lastLoginAt": "1790301407706",
+      "displayName": "Sofía (empresa nueva)",
+      "emailVerified": true,
+      "email": "nueva@demo.test",
+      "salt": "fakeSaltnsxW9R2NBEZJKZy5vrvE",
+      "passwordHash": "fakeHash:salt=fakeSaltnsxW9R2NBEZJKZy5vrvE:password=halyon-dev",
+      "passwordUpdatedAt": 1790301407706,
+      "validSince": "1790301407",
+      "createdAt": "1790301407706",
+      "providerUserInfo": [
+        {
+          "providerId": "password",
+          "email": "nueva@demo.test",
+          "federatedId": "nueva@demo.test",
+          "rawId": "nueva@demo.test",
+          "displayName": "Sofía (empresa nueva)"
+        }
+      ]
+    },
+    {
+      "localId": "dev-clases",
+      "lastLoginAt": "1790301407706",
+      "displayName": "Mica (Clases demo)",
+      "emailVerified": true,
+      "email": "clases@demo.test",
+      "salt": "fakeSaltnsxW9R2NBEZJKZy5vrvE",
+      "passwordHash": "fakeHash:salt=fakeSaltnsxW9R2NBEZJKZy5vrvE:password=halyon-dev",
+      "passwordUpdatedAt": 1790301407706,
+      "validSince": "1790301407",
+      "createdAt": "1790301407706",
+      "providerUserInfo": [
+        {
+          "providerId": "password",
+          "email": "clases@demo.test",
+          "federatedId": "clases@demo.test",
+          "rawId": "clases@demo.test",
+          "displayName": "Mica (Clases demo)"
+        }
+      ]
+    },
+    {
+      "localId": "dev-resto",
+      "lastLoginAt": "1790301407706",
+      "displayName": "Fede (Restaurante demo)",
+      "emailVerified": true,
+      "email": "resto@demo.test",
+      "salt": "fakeSaltnsxW9R2NBEZJKZy5vrvE",
+      "passwordHash": "fakeHash:salt=fakeSaltnsxW9R2NBEZJKZy5vrvE:password=halyon-dev",
+      "passwordUpdatedAt": 1790301407706,
+      "validSince": "1790301407",
+      "createdAt": "1790301407706",
+      "providerUserInfo": [
+        {
+          "providerId": "password",
+          "email": "resto@demo.test",
+          "federatedId": "resto@demo.test",
+          "rawId": "resto@demo.test",
+          "displayName": "Fede (Restaurante demo)"
+        }
+      ]
+    },
+    {
+      "localId": "y41crD636lP4ZJuxKBLGaMif2we6",
+      "lastLoginAt": "1790301407706",
+      "displayName": "Mariana (Lomada)",
+      "emailVerified": true,
+      "email": "duena@lomada.demo.example.com",
+      "salt": "fakeSaltnsxW9R2NBEZJKZy5vrvE",
+      "passwordHash": "fakeHash:salt=fakeSaltnsxW9R2NBEZJKZy5vrvE:password=halyon-dev",
+      "passwordUpdatedAt": 1790301407706,
+      "validSince": "1790301407",
+      "createdAt": "1790301407706",
+      "providerUserInfo": [
+        {
+          "providerId": "password",
+          "email": "duena@lomada.demo.example.com",
+          "federatedId": "duena@lomada.demo.example.com",
+          "rawId": "duena@lomada.demo.example.com",
+          "displayName": "Mariana (Lomada)"
+        }
+      ]
+    }
+  ]
+}

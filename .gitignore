@@ -1,0 +1,30 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Dependencias y builds (se regeneran con pnpm install / pnpm build)
+node_modules/
+dist/
+.turbo/
+.vercel/
+
+# Secretos: nunca al repo
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+service-account*.json
+
+# Editores y agentes (configuración local)
+.vscode/
+.idea/
+.claude/settings.local.json
+.claude/worktrees/
+
+# Registros del emulador de login
+firebase-debug.log
+*-debug.log
+
+# Copias de la base hechas con crm/db/scripts/backup.mjs (tienen datos de clientes)
+backups/

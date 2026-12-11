@@ -1,0 +1,4 @@
+# Cambiá este mail por el de quien atiende la seguridad de tu instalación.
+Contact: mailto:soporte@tudominio.com
+Expires: 2027-12-31T00:00:00.000Z
+Preferred-Languages: es, en

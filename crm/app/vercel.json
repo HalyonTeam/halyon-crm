@@ -1,0 +1,125 @@
+{
+  "rewrites": [
+    {
+      "source": "/__/auth/:path*",
+      "destination": "https://TU-PROYECTO-FIREBASE.firebaseapp.com/__/auth/:path*"
+    },
+    {
+      "source": "/__/firebase/:path*",
+      "destination": "https://TU-PROYECTO-FIREBASE.firebaseapp.com/__/firebase/:path*"
+    },
+    {
+      "source": "/reservar/:empresa/:servicio",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "(?i).*(whatsapp|facebookexternalhit|facebot|twitterbot|telegrambot|slackbot|linkedinbot|discordbot|googlebot|bingbot|applebot|skypeuripreview|pinterest|embedly|redditbot).*"
+        }
+      ],
+      "destination": "https://api.tudominio.com/api/public/vista-previa/reservar/:empresa/:servicio",
+      "missing": [
+        {
+          "type": "query",
+          "key": "ver"
+        }
+      ]
+    },
+    {
+      "source": "/reservar/:empresa",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "(?i).*(whatsapp|facebookexternalhit|facebot|twitterbot|telegrambot|slackbot|linkedinbot|discordbot|googlebot|bingbot|applebot|skypeuripreview|pinterest|embedly|redditbot).*"
+        }
+      ],
+      "destination": "https://api.tudominio.com/api/public/vista-previa/reservar/:empresa",
+      "missing": [
+        {
+          "type": "query",
+          "key": "ver"
+        }
+      ]
+    },
+    {
+      "source": "/:tipo(turno|reserva|fijo|tarjeta|regalo|producto)/:token",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "(?i).*(whatsapp|facebookexternalhit|facebot|twitterbot|telegrambot|slackbot|linkedinbot|discordbot|googlebot|bingbot|applebot|skypeuripreview|pinterest|embedly|redditbot).*"
+        }
+      ],
+      "destination": "https://api.tudominio.com/api/public/vista-previa/:tipo/:token",
+      "missing": [
+        {
+          "type": "query",
+          "key": "ver"
+        }
+      ]
+    },
+    {
+      "source": "/((?!assets/|fonts/).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/((?!__/).*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(self), microphone=(self), geolocation=(), interest-cohort=()"
+        }
+      ]
+    },
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        },
+        {
+          "key": "Service-Worker-Allowed",
+          "value": "/"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

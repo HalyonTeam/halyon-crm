@@ -1,0 +1,92 @@
+# Halyon CRM en tu servidor: la API y la app (servida por Caddy, con HTTPS).
+# Los datos van en Supabase y el login en Firebase (los dos en la nube).
+# Guía completa: INSTALAR.md. Todo se configura en el archivo .env de esta carpeta.
+#
+#   docker compose up -d --build      arma y prende todo
+#   docker compose logs -f api        ver qué pasa en la API
+
+services:
+  api:
+    build: ./crm/api
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      # Caddy está adelante: la IP real de quien llama viene en X-Forwarded-For
+      TRUST_PROXY_HOPS: "1"
+      APP_URL: https://${APP_DOMINIO}
+      API_PUBLIC_URL: https://${API_DOMINIO}
+      CORS_ORIGIN: https://${APP_DOMINIO}
+      FIREBASE_PROJECT_ID: ${FIREBASE_PROYECTO}
+      MARCA_EMPRESA: ${MARCA_EMPRESA:?Completá MARCA_EMPRESA en el .env (quién opera esta instalación)}
+      MARCA_SOPORTE: ${MARCA_SOPORTE:?Completá MARCA_SOPORTE en el .env (tu mail de soporte)}
+      MARCA_URL_EMPRESA: ${MARCA_URL_EMPRESA:-https://${APP_DOMINIO}}
+      # Sin estas dos no arranca: firman los permisos de Google y cifran las contraseñas guardadas
+      OAUTH_STATE_SECRET: ${OAUTH_STATE_SECRET:?Completá OAUTH_STATE_SECRET en el .env (openssl rand -base64 32)}
+      CLAVE_CIFRADO: ${CLAVE_CIFRADO:?Completá CLAVE_CIFRADO en el .env (openssl rand -base64 32)}
+
+  web:
+    build:
+      context: ./crm/app
+      args:
+        VITE_API_URL: https://${API_DOMINIO}
+        VITE_APP_URL: https://${APP_DOMINIO}
+        VITE_DOMINIOS_LOGIN_PROPIO: ${APP_DOMINIO}
+        VITE_DOMINIO_PAGINAS: ${DOMINIO_PAGINAS:-}
+        VITE_FIREBASE_API_KEY: ${VITE_FIREBASE_API_KEY:-}
+        VITE_FIREBASE_PROJECT_ID: ${FIREBASE_PROYECTO}
+        VITE_FIREBASE_AUTH_DOMAIN: ${FIREBASE_PROYECTO}.firebaseapp.com
+        VITE_FIREBASE_SENDER_ID: ${VITE_FIREBASE_SENDER_ID:-}
+        VITE_FIREBASE_APP_ID: ${VITE_FIREBASE_APP_ID:-}
+        VITE_TURNSTILE_SITE_KEY: ${VITE_TURNSTILE_SITE_KEY:-}
+        VITE_MARCA_NOMBRE: ${MARCA_NOMBRE:-}
+        VITE_MARCA_NOMBRE_CORTO: ${MARCA_NOMBRE_CORTO:-}
+        VITE_MARCA_EMPRESA: ${MARCA_EMPRESA:?Completá MARCA_EMPRESA en el .env}
+        VITE_MARCA_URL_EMPRESA: ${MARCA_URL_EMPRESA:-https://${APP_DOMINIO}}
+        VITE_MARCA_SOPORTE: ${MARCA_SOPORTE:?Completá MARCA_SOPORTE en el .env}
+        VITE_MARCA_WHATSAPP: ${MARCA_WHATSAPP:-}
+        VITE_MARCA_AYUDA: ${MARCA_AYUDA:-}
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      APP_DOMINIO: ${APP_DOMINIO}
+      API_DOMINIO: ${API_DOMINIO}
+      FIREBASE_PROYECTO: ${FIREBASE_PROYECTO}
+    volumes:
+      # Los certificados HTTPS: se guardan para no pedirlos de nuevo en cada arranque
+      - caddy_datos:/data
+      - caddy_config:/config
+
+  # Opcional: copia diaria de la base y los archivos a un bucket compatible con S3
+  # (Cloudflare R2, Backblaze B2, AWS…). Se prende con:
+  #   docker compose --profile backup up -d --build
+  # Variables en el .env: R2_ENDPOINT, R2_BUCKET, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY
+  # y, si querés, BACKUP_HORA (03:30) y BACKUP_PING_URL (healthchecks.io).
+  backup:
+    build: ./crm/db/backup
+    profiles: ["backup"]
+    restart: unless-stopped
+    # Solo lo que el backup usa (no todo el .env: ni las claves de IA, ni Firebase, ni los canales)
+    environment:
+      SUPABASE_URL: ${SUPABASE_URL:-}
+      SUPABASE_SERVICE_KEY: ${SUPABASE_SERVICE_KEY:-}
+      R2_ENDPOINT: ${R2_ENDPOINT:-}
+      R2_BUCKET: ${R2_BUCKET:-crm-backups}
+      R2_ACCESS_KEY_ID: ${R2_ACCESS_KEY_ID:-}
+      R2_SECRET_ACCESS_KEY: ${R2_SECRET_ACCESS_KEY:-}
+      BACKUP_NOMBRE: ${BACKUP_NOMBRE:-produccion}
+      BACKUP_HORA: ${BACKUP_HORA:-03:30}
+      BACKUP_AL_ARRANCAR: ${BACKUP_AL_ARRANCAR:-0}
+      BACKUP_BUCKET_MEDIOS: ${BACKUP_BUCKET_MEDIOS:-medios}
+      BACKUP_PING_URL: ${BACKUP_PING_URL:-}
+      HALYON_WORKSPACE_ID: ${HALYON_WORKSPACE_ID:-}
+
+volumes:
+  caddy_datos:
+  caddy_config:

@@ -1,0 +1,19 @@
+# El backup diario por separado (por ejemplo, en otro servidor).
+# Con la instalación de la raíz alcanza con: docker compose --profile backup up -d
+# Variables: SUPABASE_URL, SUPABASE_SERVICE_KEY, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY,
+# R2_ENDPOINT, R2_BUCKET y, opcional, HALYON_WORKSPACE_ID (empresa que recibe el aviso si falla).
+services:
+  crm-backup:
+    build: .
+    restart: unless-stopped
+    environment:
+      - SUPABASE_URL
+      - SUPABASE_SERVICE_KEY
+      - R2_ACCESS_KEY_ID
+      - R2_SECRET_ACCESS_KEY
+      - R2_ENDPOINT
+      - R2_BUCKET
+      - HALYON_WORKSPACE_ID
+      - BACKUP_NOMBRE=${BACKUP_NOMBRE:-produccion}
+      - BACKUP_HORA=${BACKUP_HORA:-03:30}
+      - BACKUP_AL_ARRANCAR=${BACKUP_AL_ARRANCAR:-0}

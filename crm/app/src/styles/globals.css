@@ -1,0 +1,868 @@
+/* ═══════════════════════════════════════════════════════════════════
+   HALYON CRM · sistema visual (rediseño del 04/10/2026)
+   La misma familia que la landing y el logo: gris claro, tinta con un toque
+   violeta y un solo violeta liso (#7D54FD). El violeta es el color de lo que
+   se toca (el botón principal, uno por zona, como el azul de Apple), de Pipo
+   y del logo. La tinta es para el texto: nada de botones ni selecciones negras.
+   Reglas: docs/diseno/auditoria-2026-10-04/sistema-visual.md (sección 3).
+   ═══════════════════════════════════════════════════════════════════ */
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+@custom-variant light (&:not(.dark *));
+
+/* Satoshi alojada en la app (la CSP no deja cargar fuentes de afuera) */
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/Satoshi-Variable.woff2') format('woff2');
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/Satoshi-VariableItalic.woff2') format('woff2');
+  font-weight: 300 900;
+  font-style: italic;
+  font-display: swap;
+}
+/* CV-114 (10/10, Maxi): toda la app en Nunito, redondeada e igual en todos los aparatos (antes solo los títulos,
+   y en Safari con la redondeada de Apple, que no se puede alojar). Solo letras latinas; todos los grosores. */
+@font-face {
+  font-family: 'Nunito';
+  src: url('/fonts/Nunito-Variable-latin.woff2') format('woff2');
+  font-weight: 200 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* CV-110 (09/10) · estilo nuevo, tipo Manus y Taskify (docs/diseno/plan-estilo-nuevo-detalle.md):
+     lienzo cremita (Maxi eligió #F8F6F1 el 10/10) → panel blanco → caja gris con renglones. Los nombres de
+     antes (--paper, --sheet, --ink, --line) quedan como atajos de estos. */
+  --lienzo: #f8f6f1; /* fondo de la app, bajo el menú */
+  --panel: #ffffff; /* el panel de contenido y las tarjetas */
+  --ventana: rgb(250 249 246 / 0.97); /* diálogos y hojas */
+  --caja: #f3f2ee; /* caja gris dentro del panel */
+  --caja-2: #ebe9e4; /* hover, carriles, buscador */
+  --presionado: #e3e1db;
+  --elegido: #ffffff; /* la píldora o el segmento elegido */
+
+  --tinta: #1a1a1a; /* 15,4 a 1 */
+  --tinta-2: #4a4945; /* ~9 a 1 sobre blanco */
+  --tinta-3: #686763; /* 5,7 sobre el panel, 5,4 sobre el lienzo; nunca sobre pastel */
+
+  --borde: rgb(26 26 20 / 0.09);
+  --borde-suave: rgb(26 26 20 / 0.06);
+  --borde-fuerte: rgb(26 26 20 / 0.14);
+
+  /* El botón principal: píldora negra (el violeta queda para Pipo y la IA) */
+  --primario: #1a1a1a;
+  --primario-texto: #ffffff;
+  --primario-hover: #333332;
+  --velo: rgb(20 20 20 / 0.42);
+  /* CV-110 · el marco de la compu: el contenido va en un panel blanco con 8 px de lienzo
+     arriba y abajo (16 en total). Las pantallas de alto fijo lo descuentan. */
+  --marco: 0px;
+
+  /* Atajos de los nombres de antes */
+  --paper: var(--lienzo);
+  --paper-2: var(--caja-2);
+  --paper-3: var(--presionado);
+  --sheet: var(--panel);
+  --ink: var(--tinta);
+  --ink-soft: var(--tinta-2);
+  --ink-faint: var(--tinta-3);
+  --line: var(--borde);
+  --line-soft: var(--borde-suave);
+  --line-strong: var(--borde-fuerte);
+
+  /* Violeta de la marca: Pipo, la IA, el logo y el plan recomendado */
+  --acento: #7d54fd; /* 4,6 a 1 con texto blanco */
+  --acento-hover: #6c41f5;
+  --acento-suave: rgba(125, 84, 253, 0.1);
+  --violet-ink: #6340e0;
+  --gradient: linear-gradient(var(--acento), var(--acento));
+
+  /* Estados en pastel: fondo, texto (≥5,3 a 1 sobre su fondo) y punto */
+  --verde: #1c6a39;
+  --verde-bg: #e5f4ea;
+  --verde-punto: #22a55a;
+  --azul: #2a55c4;
+  --azul-bg: #e8eefd;
+  --azul-punto: #3b74f0;
+  --ambar: #865100;
+  --ambar-bg: #fbefd6;
+  --ambar-punto: #e0a325;
+  --ambar-icono: #b5650a; /* el ícono en la baldosa ámbar: más naranja que el texto (4 a 1) */
+  --rojo: #b1301d;
+  --rojo-bg: #fde7e3;
+  --rojo-punto: #e5533d;
+  --violeta-estado: #6340e0;
+  --violeta-bg: #efeafe;
+  --violeta-punto: #7d54fd;
+  --gris-estado: #55544f;
+  --gris-bg: #f0eee9;
+  --gris-punto: #9a9993;
+  --amarillo: var(--ambar-punto);
+
+  /* Mapeo a los tokens de los componentes (shadcn) */
+  --background: var(--lienzo);
+  --foreground: var(--tinta);
+  --card: var(--panel);
+  --card-foreground: var(--tinta);
+  --popover: var(--panel);
+  --popover-foreground: var(--tinta);
+  --primary: var(--primario);
+  --primary-foreground: var(--primario-texto);
+  --secondary: var(--caja);
+  --secondary-foreground: var(--tinta);
+  --muted: var(--caja);
+  --muted-foreground: var(--tinta-2);
+  --accent: var(--caja);
+  --accent-foreground: var(--tinta);
+  --destructive: #c8321e;
+  --destructive-foreground: #ffffff;
+  --border: var(--borde);
+  --input: var(--borde-fuerte);
+  --ring: var(--tinta); /* el foco del teclado */
+  --radius: 0.625rem; /* CV-110: 10 px los campos; la escala completa va en @theme */
+
+  --chart-1: var(--tinta);
+  --chart-2: var(--acento);
+  --chart-3: var(--verde-punto);
+  --chart-4: var(--ambar-punto);
+  --chart-5: #a98bff;
+
+  /* Compatibilidad con tokens viejos usados en pantallas */
+  --success: var(--verde);
+  --success-dim: var(--verde-bg);
+  --warning: var(--ambar);
+  --warning-dim: var(--ambar-bg);
+  --danger: var(--rojo);
+  --danger-dim: var(--rojo-bg);
+  --violet: var(--violet-ink);
+  --text-subtle: var(--tinta-3);
+
+  /* Sombras en tres niveles: apoyado (lo elegido, chips), flotante (paneles,
+     menús) y ventana (diálogos, hojas) */
+  --sombra-apoyado: 0 1px 2px rgb(20 20 15 / 0.06), 0 4px 12px -6px rgb(20 20 15 / 0.12);
+  --sombra-flotante: 0 0 0 1px rgb(20 20 15 / 0.04), 0 2px 4px rgb(20 20 15 / 0.04), 0 12px 32px -12px rgb(20 20 15 / 0.14);
+  --sombra-ventana: 0 32px 80px -24px rgb(0 0 0 / 0.35), 0 8px 24px -12px rgb(0 0 0 / 0.12);
+  /* Tanda 2: el panel grande de la compu, con una sombra al nivel de las tarjetas chicas */
+  --sombra-panel: 0 1px 2px rgb(20 20 15 / 0.05), 0 4px 14px -4px rgb(20 20 15 / 0.1), 0 16px 40px -20px rgb(20 20 15 / 0.12);
+  --shadow-pop: var(--sombra-flotante);
+
+  /* Movimiento (B8): un solo juego de curvas y duraciones para toda la app.
+     Detalle y criterio en docs/crm-animaciones.md. */
+  --ease-salida: cubic-bezier(0.23, 1, 0.32, 1); /* entrar y salir: arranca rápido */
+  --ease-mover: cubic-bezier(0.77, 0, 0.175, 1); /* algo que se mueve en pantalla */
+  --ease-panel: cubic-bezier(0.32, 0.72, 0, 1); /* hojas y paneles, como en iOS */
+  --ease: var(--ease-salida);
+  --dur-toque: 160ms; /* apretar un botón */
+  --dur-rapida: 180ms; /* menús, popovers y selects al abrir */
+  --dur-cierre: 130ms; /* menús al cerrar (más rápido que al abrir) */
+  --dur-media: 240ms; /* algo que aparece: "Guardado", un sello, lo que entró */
+  --dur-hoja: 320ms; /* hojas y paneles al abrir */
+  --dur-hoja-cierre: 220ms; /* hojas y paneles al cerrar */
+
+  color-scheme: light;
+}
+
+.dark {
+  /* CV-110: las mismas capas en oscuro; las superficies se aclaran al subir */
+  --lienzo: #0f0f11;
+  --panel: #18181b;
+  --ventana: rgb(26 26 30 / 0.97);
+  --caja: #222227;
+  --caja-2: #2c2c32;
+  --presionado: #34343b;
+  --elegido: #34343b;
+
+  --tinta: #f4f4f5;
+  --tinta-2: #b4b4bb;
+  --tinta-3: #9d9da6;
+
+  --borde: rgb(255 255 255 / 0.08);
+  --borde-suave: rgb(255 255 255 / 0.05);
+  --borde-fuerte: rgb(255 255 255 / 0.16);
+
+  --primario: #f4f4f5;
+  --primario-texto: #18181b;
+  --primario-hover: #ffffff;
+  --velo: rgb(0 0 0 / 0.55);
+
+  --acento: #7d54fd;
+  --acento-hover: #8c68ff;
+  --acento-suave: rgba(160, 130, 255, 0.16);
+  --violet-ink: #c0abff;
+
+  --verde: #74d69c;
+  --verde-bg: #163122;
+  --verde-punto: #74d69c;
+  --azul: #9fb7ff;
+  --azul-bg: #1a2444;
+  --azul-punto: #9fb7ff;
+  --ambar: #f0bd62;
+  --ambar-bg: #382913;
+  --ambar-punto: #f0bd62;
+  --ambar-icono: var(--ambar);
+  --rojo: #ff9482;
+  --rojo-bg: #3d1c18;
+  --rojo-punto: #ff9482;
+  --violeta-estado: #c0abff;
+  --violeta-bg: #2b2246;
+  --violeta-punto: #c0abff;
+  --gris-estado: #c4c4cc;
+  --gris-bg: #2c2c32;
+  --gris-punto: #c4c4cc;
+
+  --destructive: #e5533d;
+  --chart-1: #f4f4f5;
+
+  --sombra-apoyado: 0 1px 2px rgb(0 0 0 / 0.5), inset 0 1px 0 rgb(255 255 255 / 0.05);
+  --sombra-flotante: 0 0 0 1px rgb(255 255 255 / 0.06), 0 16px 40px -12px rgb(0 0 0 / 0.7);
+  --sombra-ventana: 0 0 0 1px rgb(255 255 255 / 0.07), 0 32px 80px -20px rgb(0 0 0 / 0.8);
+  --sombra-panel: 0 0 0 1px rgb(255 255 255 / 0.05), 0 12px 32px -12px rgb(0 0 0 / 0.6);
+
+  /* Los atajos se vuelven a declarar acá para que un bloque suelto con .dark (la hoja de estilo) también los tome */
+  --paper: var(--lienzo);
+  --paper-2: var(--caja-2);
+  --paper-3: var(--presionado);
+  --sheet: var(--panel);
+  --ink: var(--tinta);
+  --ink-soft: var(--tinta-2);
+  --ink-faint: var(--tinta-3);
+  --line: var(--borde);
+  --line-soft: var(--borde-suave);
+  --line-strong: var(--borde-fuerte);
+  --amarillo: var(--ambar-punto);
+  --background: var(--lienzo);
+  --foreground: var(--tinta);
+  --card: var(--panel);
+  --card-foreground: var(--tinta);
+  --popover: var(--panel);
+  --popover-foreground: var(--tinta);
+  --primary: var(--primario);
+  --primary-foreground: var(--primario-texto);
+  --secondary: var(--caja);
+  --secondary-foreground: var(--tinta);
+  --muted: var(--caja);
+  --muted-foreground: var(--tinta-2);
+  --accent: var(--caja);
+  --accent-foreground: var(--tinta);
+  --border: var(--borde);
+  --input: var(--borde-fuerte);
+  --ring: var(--tinta);
+  --shadow-pop: var(--sombra-flotante);
+  --success: var(--verde);
+  --success-dim: var(--verde-bg);
+  --warning: var(--ambar);
+  --warning-dim: var(--ambar-bg);
+  --danger: var(--rojo);
+  --danger-dim: var(--rojo-bg);
+  --violet: var(--violet-ink);
+  --text-subtle: var(--tinta-3);
+
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-titulo: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* CV-110 · las capas y tintas nuevas, como clases de Tailwind */
+  --color-lienzo: var(--lienzo);
+  --color-panel: var(--panel);
+  --color-ventana: var(--ventana);
+  --color-caja: var(--caja);
+  --color-caja-2: var(--caja-2);
+  --color-presionado: var(--presionado);
+  --color-elegido: var(--elegido);
+  --color-tinta: var(--tinta);
+  --color-tinta-2: var(--tinta-2);
+  --color-tinta-3: var(--tinta-3);
+  --color-borde: var(--borde);
+  --color-borde-suave: var(--borde-suave);
+  --color-borde-fuerte: var(--borde-fuerte);
+  --color-primario: var(--primario);
+  --color-primario-texto: var(--primario-texto);
+  --color-primario-hover: var(--primario-hover);
+  --color-verde-punto: var(--verde-punto);
+  --color-azul-punto: var(--azul-punto);
+  --color-ambar-punto: var(--ambar-punto);
+  --color-rojo-punto: var(--rojo-punto);
+  --color-ambar-icono: var(--ambar-icono);
+  --color-violeta-estado: var(--violeta-estado);
+  --color-violeta-bg: var(--violeta-bg);
+  --color-violeta-punto: var(--violeta-punto);
+  --color-gris-estado: var(--gris-estado);
+  --color-gris-bg: var(--gris-bg);
+  --color-gris-punto: var(--gris-punto);
+
+  /* Colores propios de Halyon, como clases de Tailwind */
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-paper-3: var(--paper-3);
+  --color-sheet: var(--sheet);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-line: var(--line);
+  --color-line-soft: var(--line-soft);
+  --color-line-strong: var(--line-strong);
+  --color-violeta: var(--violet-ink);
+  --color-acento: var(--acento);
+  --color-acento-hover: var(--acento-hover);
+  --color-acento-suave: var(--acento-suave);
+  --color-verde: var(--verde);
+  --color-verde-bg: var(--verde-bg);
+  --color-ambar: var(--ambar);
+  --color-ambar-bg: var(--ambar-bg);
+  --color-amarillo: var(--amarillo);
+  --color-rojo: var(--rojo);
+  --color-rojo-bg: var(--rojo-bg);
+  --color-azul: var(--azul);
+  --color-azul-bg: var(--azul-bg);
+  --color-success: var(--verde);
+  --color-warning: var(--ambar);
+  --color-danger: var(--rojo);
+
+  /* CV-110 · radios escalonados como en las referencias: campos 10, renglones 13,
+     cajas y paneles 18, panel de contenido 22, ventanas 26; botones y chips en píldora */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 13px;
+  --radius-xl: 18px;
+  --radius-2xl: 22px;
+  --radius-3xl: 26px;
+
+  --shadow-apoyado: var(--sombra-apoyado);
+  --shadow-flotante: var(--sombra-flotante);
+  --shadow-panel: var(--sombra-panel);
+  --shadow-ventana: var(--sombra-ventana);
+  --shadow-pop: var(--shadow-pop);
+  --ease-halyon: var(--ease);
+
+  /* Las clases ease-out y ease-in-out de Tailwind usan las curvas de la app */
+  --ease-out: var(--ease-salida);
+  --ease-in-out: var(--ease-mover);
+  --ease-hoja: var(--ease-panel);
+}
+
+/*
+ * Escala tipográfica (04/10): siete tamaños, cada uno con su interlineado y su
+ * espaciado (el espaciado cambia con el tamaño: más apretado cuanto más grande).
+ *   text-cifra 28/34 · números grandes de resumen (sin caja)
+ *   text-titulo 22/28 · título de un bloque grande ("Para avanzar hoy")
+ *   text-2xl   26/32 · título de página, uno solo y siempre este
+ *   text-xl    20/26 · título de hoja o diálogo, nombre en una ficha
+ *   text-lg    17/24 · título de sección
+ *   text-base  15/22 · lectura: mensajes, notas, párrafos
+ *   text-sm    14/20 · controles, filas, la mayoría del texto de trabajo
+ *   text-2sm   13/18 · segunda línea, etiquetas de campo, títulos de grupo
+ *   text-2xs   12/16 · detalles, fechas, chips
+ * Solo pesos 400, 500 y 600. Excepción: la barra de abajo del celular (10–11 px, como iOS).
+ */
+@theme {
+  --text-2xs: 0.75rem;
+  --text-2xs--line-height: 1rem;
+  --text-2xs--letter-spacing: 0.01em;
+  --text-2sm: 0.8125rem;
+  --text-2sm--line-height: 1.125rem;
+  --text-2sm--letter-spacing: 0em;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-sm--letter-spacing: 0em;
+  --text-base: 0.9375rem;
+  --text-base--line-height: 1.375rem;
+  --text-base--letter-spacing: -0.005em;
+  --text-lg: 1.0625rem;
+  --text-lg--line-height: 1.5rem;
+  --text-lg--letter-spacing: -0.01em;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.625rem;
+  --text-xl--letter-spacing: -0.02em;
+  --text-2xl: 1.625rem;
+  --text-2xl--line-height: 2rem;
+  --text-2xl--letter-spacing: -0.025em;
+  --text-cifra: 1.75rem;
+  --text-cifra--line-height: 2.125rem;
+  --text-cifra--letter-spacing: -0.03em;
+  --text-titulo: 1.375rem;
+  --text-titulo--line-height: 1.75rem;
+  --text-titulo--letter-spacing: -0.02em;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-size: 14px;
+    line-height: 1.4286; /* 20 px, el de text-sm */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: rgba(125, 84, 253, 0.22);
+  }
+  /* Íconos: un solo grosor en toda la app (1,75). Los que piden otro a mano
+     (strokeWidth distinto de 2) lo conservan. */
+  svg.lucide[stroke-width='2'] {
+    stroke-width: 1.75;
+  }
+  /* Foco visible y consistente para teclado */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  /* Números parejos en montos, horas y tablas */
+  .tabular,
+  table,
+  time,
+  [data-num] {
+    font-variant-numeric: tabular-nums;
+  }
+  /*
+   * T12: los selects del navegador con el mismo estilo que los campos: sin la
+   * flecha de cada sistema, con la nuestra. Se queda el nativo (en el celular
+   * abre la rueda del iPhone). El lugar de la flecha no lo pisa ningún px-*.
+   */
+  select:not([multiple]):not([size]) {
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2367647a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.625rem center;
+    background-size: 1rem;
+    padding-inline-end: 2rem !important;
+    text-overflow: ellipsis;
+    cursor: pointer;
+  }
+  .dark select:not([multiple]):not([size]) {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a8aab5' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  }
+  select:disabled {
+    cursor: not-allowed;
+  }
+  /* Inputs de 16px en celular: iOS no hace zoom al tocarlos */
+  @media (max-width: 767px) {
+    input,
+    select,
+    textarea {
+      font-size: 16px !important;
+    }
+  }
+}
+
+/* Barra de scroll discreta */
+@layer base {
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--line);
+    border-radius: 8px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--line) transparent;
+  }
+}
+
+/* Reducir movimiento: se respeta en toda la app */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@utility container {
+  @apply mx-auto w-full max-w-[1280px] px-4 lg:px-6;
+}
+/* 04/10 (Maxi): pegado a la izquierda, junto al menú; las pantallas con ancho máximo ya no quedan en el medio */
+@utility container-fluid {
+  @apply me-auto w-full px-4 lg:px-6;
+}
+
+/* El eclipse se retiró: lo que lo usaba queda en el violeta liso de la marca */
+@utility text-eclipse {
+  color: var(--acento);
+}
+@utility bg-eclipse {
+  background: var(--acento);
+}
+
+/* Lo elegido en una opción (un horario, un día, una cantidad): sutil, con el
+   borde y un fondo apenas violeta. Mismo peso de letra, sin relleno negro. */
+/* Un filtro en pastilla elegido ("Mías", "Esta semana"): fondo apenas violeta */
+/* CV-110: la pastilla elegida (filtros, chips que se tocan) en negro, como en las referencias */
+@utility pastilla-elegida {
+  background-color: var(--primario) !important;
+  color: var(--primario-texto) !important;
+}
+/* El segmento elegido dentro de un segmentado gris: blanco con un borde fino,
+   sin sombra ni negrita (lo elegido, sutil) */
+/* CV-110: el segmento elegido, blanco y apoyado sobre el carril gris */
+@utility segmento-elegido {
+  background-color: var(--elegido) !important;
+  color: var(--tinta) !important;
+  box-shadow: var(--sombra-apoyado);
+}
+@utility opcion-elegida {
+  border-color: var(--tinta) !important;
+  background-color: var(--panel) !important;
+  color: var(--tinta) !important;
+  box-shadow: var(--sombra-apoyado);
+}
+
+/* T14: el área para tocar mide al menos 44 pt (lo que pide Apple), aunque
+   el dibujo sea más chico. Es un borde invisible alrededor. */
+@utility toque-44 {
+  position: relative;
+  &::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: max(100%, 44px);
+    height: max(100%, 44px);
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Área segura del iPhone (barra inferior) */
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* UI2 (Bloque 17): la barra de abajo del celular mide lo de iOS, 49 pt, más
+   el margen de la rayita de inicio (env). Lo que flota encima (el botón
+   "Nueva" de Chats y Correo) y el aire al final de cada pantalla salen de acá. */
+:root {
+  --barra-abajo: 72px; /* CV-110: la barra flotante (56) y su aire (8 abajo, 8 arriba) */
+}
+
+/* UI1 (Bloque 17): el saludo chico de Pipo las primeras veces, que aparece
+   desde la pastilla (arriba a la derecha) y se va solo */
+.pipo-saludo {
+  transform-origin: top right;
+  animation: pipo-saludo-entra 220ms var(--ease-salida) both;
+}
+@keyframes pipo-saludo-entra {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.96);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pipo-saludo {
+    animation: pipo-saludo-aparece 160ms ease both;
+  }
+  @keyframes pipo-saludo-aparece {
+    from {
+      opacity: 0;
+    }
+  }
+}
+
+[data-slot='card-title'] {
+  @apply font-semibold;
+}
+
+/* ── Movimiento (B8) ─────────────────────────────────────────────────
+   Todo con transform y opacity (en el celular no se anima nada que mueva el
+   diseño). Con "reducir movimiento" la regla de arriba deja todo quieto. */
+
+/* Pestañas: el cambio de color acompaña, sin mover nada */
+@layer base {
+  [role='tab'] {
+    transition-property: color, background-color, border-color, box-shadow;
+    transition-duration: 150ms;
+    transition-timing-function: ease;
+  }
+}
+
+/* Algo que aparece mientras mirás: "Guardado", lo que entró, la respuesta de Pipo */
+.animar-entrada {
+  animation: animar-entrada var(--dur-media) var(--ease-salida) both;
+}
+@keyframes animar-entrada {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+.animar-entrada-arriba {
+  animation: animar-entrada-arriba var(--dur-media) var(--ease-salida) both;
+}
+@keyframes animar-entrada-arriba {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+
+/* El contador del menú cuando sube (entró algo nuevo) */
+.animar-latido {
+  animation: animar-latido 320ms var(--ease-salida);
+}
+@keyframes animar-latido {
+  40% {
+    transform: scale(1.18);
+  }
+}
+
+/* Un sello nuevo en la tarjeta, o el tilde de algo confirmado */
+.animar-sello {
+  animation: animar-sello 380ms var(--ease-salida) both;
+}
+@keyframes animar-sello {
+  0% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Barras de avance: se llenan con transform (no con el ancho) */
+.barra-avance {
+  transition: transform var(--dur-media) var(--ease-salida);
+}
+
+@media (min-width: 1024px) {
+  :root {
+    /* 8 px de lienzo arriba y abajo, más el borde de 1 px del panel */
+    --marco: calc(1rem + 2px);
+  }
+}
+
+/* CV-10 · Chats en el celular: la página no se mueve. El armazón mide justo
+   la pantalla (100dvh), la barra de arriba y la de abajo quedan quietas y
+   Chats llena el espacio del medio (los avisos, si hay, arriba). Scrollea solo
+   la lista ([data-charlas], con overscroll contain) o, con una charla
+   abierta, solo los mensajes. Como el documento nunca scrollea, Safari no
+   esconde sus barras y el alto no cambia mientras se scrollea (temblor, C2). */
+@media (max-width: 1023px) {
+  html.chats-fijo,
+  html.chats-fijo body {
+    height: 100%;
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+  html.chats-fijo [data-app-shell] {
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+  }
+  /* CV-21: con el armazón trabado, el encabezado no necesita quedar pegado (no
+     hay nada que scrollee debajo). Pegado, sumaba dos veces el alto de la barra
+     de soporte: quedaba un hueco arriba y tapaba el título de Chats. */
+  html.chats-fijo [data-barra-arriba] {
+    position: relative;
+    top: 0;
+  }
+  html.chats-fijo #contenido {
+    flex: 1 1 0%;
+    min-height: 0;
+    /* solo el alto de la barra de abajo (sin el aire extra de las otras pantallas) */
+    padding-bottom: calc(var(--barra-abajo) + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* Charla abierta a pantalla completa en el celular: el fondo no scrollea (P31) */
+@media (max-width: 1023px) {
+  html.charla-abierta,
+  html.charla-abierta body {
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+}
+
+/* T10 (auditoría): en el celular, todo botón responde al tocarlo (un leve
+   oscurecido al apretar, sin moverse: sirve igual para filas de listas). */
+@media (hover: none) {
+  button:not(:disabled),
+  [role='button'],
+  a[href] {
+    transition: filter 120ms ease-out;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button:not(:disabled):active,
+  [role='button']:active,
+  a[href]:active {
+    filter: brightness(0.94);
+  }
+}
+
+/* CV-76: el primer ingreso pasa de un paso al otro con un deslizamiento corto
+   (hacia la izquierda al avanzar, hacia la derecha al volver). Se ve una sola
+   vez por paso, así que puede tener un poco más de cuerpo que un menú. */
+.paso-entra-adelante {
+  animation: paso-entra-adelante 280ms var(--ease-salida) both;
+}
+.paso-entra-atras {
+  animation: paso-entra-atras 280ms var(--ease-salida) both;
+}
+@keyframes paso-entra-adelante {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+}
+@keyframes paso-entra-atras {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+}
+
+/* CV-76: el alta (registro, código y los pasos del negocio) usa el mismo
+   deslizamiento. "Recibimos tu alta" entra escalonada como el final del
+   primer ingreso (.listo-entra). Con "reducir movimiento" los pasos y el final
+   no se mueven: solo aparecen con un fundido corto, que ayuda a notar que
+   cambió la pantalla (la regla general de arriba los dejaría instantáneos). */
+@media (prefers-reduced-motion: reduce) {
+  .paso-entra-adelante,
+  .paso-entra-atras,
+  .listo-pipo,
+  .listo-entra {
+    animation-name: paso-aparece !important;
+    animation-duration: 160ms !important;
+    animation-timing-function: ease !important;
+    animation-delay: 0ms !important;
+  }
+}
+@keyframes paso-aparece {
+  from {
+    opacity: 0;
+  }
+}
+
+/* CV-108: la ventana de primeros pasos (adentro del CRM). Se ve una sola vez:
+   el fondo se oscurece y la ventana sube apenas desde abajo, sin rebote. En el
+   celular entra como una hoja desde abajo. */
+.ventana-fondo {
+  animation: paso-aparece var(--dur-hoja) var(--ease-salida) both;
+}
+.ventana-entra {
+  animation: ventana-entra var(--dur-hoja) var(--ease-panel) both;
+}
+@keyframes ventana-entra {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.985);
+  }
+}
+@media (max-width: 639px) {
+  .ventana-entra {
+    animation-name: ventana-entra-hoja;
+  }
+  @keyframes ventana-entra-hoja {
+    from {
+      transform: translateY(32px);
+      opacity: 0;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ventana-entra,
+  .ventana-fondo {
+    animation-name: paso-aparece !important;
+    animation-duration: 160ms !important;
+    animation-timing-function: ease !important;
+  }
+}
+
+/* CV-75: la pantalla final del primer ingreso. Pipo aparece desde un poco más
+   chico (nunca desde cero) y después el saludo y el botón, escalonados. */
+.listo-pipo {
+  animation: listo-pipo 560ms var(--ease-salida) both;
+}
+@keyframes listo-pipo {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.92);
+  }
+}
+.listo-entra {
+  animation: animar-entrada 360ms var(--ease-salida) both;
+  animation-delay: var(--retraso, 0ms);
+}
+
+
+/* La carita de Pipo que parpadea (barra del celular) */
+.pipo-cara-flota {
+  transform-origin: 50% 85%;
+}
+
+/* Propiedades (04/10): el "¡Listo!" de la consulta entra con un poco de desenfoque */
+@keyframes aparece {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+    filter: blur(2px);
+  }
+}
+
+/* Tienda del negocio (rediseño 13/10): el anillo punteado alrededor del logo
+   de la portada gira muy lento. Con "reducir movimiento", quieto. */
+.tienda-anillo {
+  animation: tienda-anillo 60s linear infinite;
+}
+@keyframes tienda-anillo {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tienda-anillo {
+    animation: none !important;
+  }
+}

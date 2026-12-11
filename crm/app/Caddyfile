@@ -1,0 +1,68 @@
+# Caddy sirve la app y le pasa a la API lo que es de la API. Pide y renueva
+# solo los certificados HTTPS de los dos dominios (Let's Encrypt).
+# Los dominios salen del .env de la raíz (APP_DOMINIO y API_DOMINIO).
+# Para probar en la compu: APP_DOMINIO=localhost y API_DOMINIO=api.localhost.
+
+{$API_DOMINIO} {
+	encode gzip
+	reverse_proxy api:3000
+}
+
+{$APP_DOMINIO} {
+	encode gzip
+
+	# Login con Google en Safari y el iPhone: el login termina en este mismo
+	# dominio y Caddy se lo pasa a Firebase (VITE_DOMINIOS_LOGIN_PROPIO).
+	handle /__/auth/* {
+		reverse_proxy https://{$FIREBASE_PROYECTO}.firebaseapp.com {
+			header_up Host {upstream_hostport}
+		}
+	}
+	handle /__/firebase/* {
+		reverse_proxy https://{$FIREBASE_PROYECTO}.firebaseapp.com {
+			header_up Host {upstream_hostport}
+		}
+	}
+
+	# Vista previa de los links (WhatsApp, Instagram, Google…): a los robots se
+	# les manda la página con foto y descripción que arma la API.
+	@vista_previa {
+		header_regexp robot User-Agent (?i)(whatsapp|facebookexternalhit|facebot|twitterbot|telegrambot|slackbot|linkedinbot|discordbot|googlebot|bingbot|applebot|skypeuripreview|pinterest|embedly|redditbot)
+		path_regexp ^/(reservar/[^/]+(/[^/]+)?|(turno|reserva|fijo|tarjeta|regalo|producto)/[^/]+)$
+		not query ver=*
+	}
+	handle @vista_previa {
+		rewrite * /api/public/vista-previa{path}
+		reverse_proxy api:3000
+	}
+
+	# La app es de una sola página: toda ruta que no es un archivo va a index.html.
+	# Lo de /assets y /fonts no: si falta, es un 404 de verdad.
+	handle {
+		root * /srv
+		@spa {
+			not path /assets/* /fonts/*
+			file {
+				try_files {path} /index.html
+			}
+		}
+		rewrite @spa {file_match.relative}
+		file_server
+	}
+
+	header {
+		Strict-Transport-Security "max-age=63072000; includeSubDomains"
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		Permissions-Policy "camera=(self), microphone=(self), geolocation=(), interest-cohort=()"
+		-Server
+	}
+	@sin_marcos not path /__/*
+	header @sin_marcos X-Frame-Options DENY
+	header /sw.js {
+		Cache-Control no-cache
+		Service-Worker-Allowed /
+	}
+	@para_siempre path /assets/* /fonts/*
+	header @para_siempre Cache-Control "public, max-age=31536000, immutable"
+}
